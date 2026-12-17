@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Fixture Tech Feed</title>
+    <link>https://news.example.test/</link>
+    <description>Synthetic feed for unit tests (fictional companies only)</description>
+    <item>
+      <title>Acme Silicon unveils the Falcon 3 accelerator</title>
+      <link>https://www.news.example.test/2026/12/14/acme-falcon-3/?utm_source=rss&amp;utm_medium=feed#comments</link>
+      <pubDate>Mon, 14 Dec 2026 09:30:00 +0000</pubDate>
+      <description><![CDATA[<p>Acme Silicon &amp; partners announced the <b>Falcon 3</b> accelerator on Monday.</p><p>The post Acme Silicon unveils the Falcon 3 accelerator appeared first on Example News.</p>]]></description>
+      <content:encoded><![CDATA[<p>FULLTEXT-MARKER the complete article body that must never be read or stored.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nimbus Cloud posts record quarterly revenue</title>
+      <link>https://news.example.test/2026/12/15/nimbus-revenue</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 -0500</pubDate>
+      <description>Nimbus Cloud reported revenue growth of 40 percent year over year.</description>
+    </item>
+    <item>
+      <title>Long summary item</title>
+      <link>https://news.example.test/2026/12/13/long-summary</link>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum</description>
+    </item>
+    <item>
+      <title>Item without a date or description</title>
+      <link>https://news.example.test/2026/12/12/no-date</link>
+    </item>
+    <item>
+      <title></title>
+      <link>https://news.example.test/2026/12/12/no-title</link>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,564 @@
+{
+  "author_agreement": null,
+  "author_agreement_corrected": null,
+  "deltas": [
+    {
+      "e2e_part": "all",
+      "f1_end_to_end": {
+        "high": 0.2236,
+        "low": -0.0293,
+        "point": 0.0833
+      },
+      "f1_model_only": {
+        "high": 0.2222,
+        "low": -0.0412,
+        "point": 0.08
+      },
+      "minuend": "sonnet-4-6",
+      "significant": false,
+      "subtrahend": "haiku-4-5"
+    }
+  ],
+  "gate_views": [
+    {
+      "backtest": {
+        "dropped": 5,
+        "dropped_pct": 0.125,
+        "lost": [
+          {
+            "article": {
+              "article_id": "fx0027",
+              "canonical_url": "https://news.example.test/fx0027",
+              "description": "Synthetic summary for item 27.",
+              "domain": "news.example.test",
+              "fetched_at": "2026-12-17T00:00:00Z",
+              "published_at": "2026-11-20T09:00:00Z",
+              "source": "hn",
+              "source_ref": "fx0027",
+              "title": "Nimbus Cloud delays new fab as equipment shipments slip",
+              "url": "https://news.example.test/fx0027"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "nimbus",
+            "judge_category": "operations_supply",
+            "judge_rationale": "Synthetic fixture label.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "fx0027:nimbus"
+          }
+        ],
+        "n": 40,
+        "per_gate": {
+          "date": [
+            3,
+            1
+          ],
+          "entity": [
+            2,
+            0
+          ],
+          "source": [
+            0,
+            0
+          ]
+        },
+        "relevant_lost": 1,
+        "relevant_total": 26
+      },
+      "part": "all",
+      "version": "v1"
+    }
+  ],
+  "gates": {
+    "dropped": 5,
+    "dropped_pct": 0.125,
+    "lost": [
+      {
+        "article": {
+          "article_id": "fx0027",
+          "canonical_url": "https://news.example.test/fx0027",
+          "description": "Synthetic summary for item 27.",
+          "domain": "news.example.test",
+          "fetched_at": "2026-12-17T00:00:00Z",
+          "published_at": "2026-11-20T09:00:00Z",
+          "source": "hn",
+          "source_ref": "fx0027",
+          "title": "Nimbus Cloud delays new fab as equipment shipments slip",
+          "url": "https://news.example.test/fx0027"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "operations_supply",
+        "company_id": "nimbus",
+        "judge_category": "operations_supply",
+        "judge_rationale": "Synthetic fixture label.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "fx0027:nimbus"
+      }
+    ],
+    "n": 40,
+    "per_gate": {
+      "date": [
+        3,
+        1
+      ],
+      "entity": [
+        2,
+        0
+      ],
+      "source": [
+        0,
+        0
+      ]
+    },
+    "relevant_lost": 1,
+    "relevant_total": 26
+  },
+  "gates_version": "v1",
+  "labeler_agreement": null,
+  "models": [
+    {
+      "alias": "haiku-4-5",
+      "author_subset": {
+        "f1": {
+          "high": 1.0,
+          "low": 1.0,
+          "point": 1.0
+        },
+        "fn": 0,
+        "fp": 0,
+        "n": 10,
+        "precision": {
+          "high": 1.0,
+          "low": 1.0,
+          "point": 1.0
+        },
+        "recall": {
+          "high": 1.0,
+          "low": 1.0,
+          "point": 1.0
+        },
+        "tn": 2,
+        "tp": 8,
+        "undefined": false
+      },
+      "cost_per_1k_usd": 1.1477,
+      "cost_per_run_usd": 0.0402,
+      "end_to_end": {
+        "f1": {
+          "high": 0.931,
+          "low": 0.6977,
+          "point": 0.8333
+        },
+        "fn": 6,
+        "fp": 2,
+        "n": 40,
+        "precision": {
+          "high": 1.0,
+          "low": 0.7826,
+          "point": 0.9091
+        },
+        "recall": {
+          "high": 0.92,
+          "low": 0.5909,
+          "point": 0.7692
+        },
+        "tn": 12,
+        "tp": 20,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "acme": 2,
+            "nimbus": 3
+          },
+          "by_gold_category": {
+            "financial_results": 1,
+            "leadership_org": 1,
+            "legal_regulatory": 2,
+            "product_business": 1
+          },
+          "by_has_description": {
+            "no": 1,
+            "yes": 4
+          },
+          "by_source": {
+            "hn": 1,
+            "rss": 4
+          }
+        },
+        "fn_fail_closed": 1,
+        "fn_total": 5,
+        "fp": {
+          "by_company": {
+            "acme": 2,
+            "nimbus": 1
+          },
+          "by_gold_category": {
+            "consumer_content": 1,
+            "opinion_no_news": 1,
+            "stale_rehash": 1
+          },
+          "by_has_description": {
+            "yes": 3
+          },
+          "by_source": {
+            "hn": 1,
+            "rss": 2
+          }
+        },
+        "fp_total": 3,
+        "n_scored": 38,
+        "n_unscored": 2,
+        "worst_fn": [
+          {
+            "company_id": "acme",
+            "gold_category": "legal_regulatory",
+            "pair_id": "fx0006:acme",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Regulator opens antitrust probe into Acme Silicon"
+          },
+          {
+            "company_id": "acme",
+            "gold_category": "financial_results",
+            "pair_id": "fx0014:acme",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Acme Silicon quarterly revenue misses estimates on weak demand"
+          },
+          {
+            "company_id": "nimbus",
+            "gold_category": "leadership_org",
+            "pair_id": "fx0023:nimbus",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Nimbus Cloud names new chief financial officer"
+          },
+          {
+            "company_id": "nimbus",
+            "gold_category": "product_business",
+            "pair_id": "fx0024:nimbus",
+            "predicted_category": "none (refused)",
+            "rationale": "No valid judgment; fail-closed.",
+            "source": "hn",
+            "title": "Nimbus Cloud unveils next-generation accelerator for data centers"
+          },
+          {
+            "company_id": "nimbus",
+            "gold_category": "legal_regulatory",
+            "pair_id": "fx0026:nimbus",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Regulator opens antitrust probe into Nimbus Cloud"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "acme",
+            "gold_category": "consumer_content",
+            "pair_id": "fx0010:acme",
+            "predicted_category": "product_business",
+            "rationale": "Synthetic output.",
+            "source": "hn",
+            "title": "Best Acme Silicon deals this weekend, plus a hands-on review"
+          },
+          {
+            "company_id": "acme",
+            "gold_category": "opinion_no_news",
+            "pair_id": "fx0020:acme",
+            "predicted_category": "product_business",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Rumors swirl about Acme Silicon plans, no sources named"
+          },
+          {
+            "company_id": "nimbus",
+            "gold_category": "stale_rehash",
+            "pair_id": "fx0032:nimbus",
+            "predicted_category": "product_business",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Looking back: Nimbus Cloud and the 2012 downturn"
+          }
+        ]
+      },
+      "format_fail_rate": 0.05,
+      "latency_p50_ms": 614.5,
+      "latency_p95_ms": 861.55,
+      "model_only": {
+        "f1": {
+          "high": 0.9333,
+          "low": 0.7143,
+          "point": 0.84
+        },
+        "fn": 5,
+        "fp": 3,
+        "n": 40,
+        "precision": {
+          "high": 1.0,
+          "low": 0.7308,
+          "point": 0.875
+        },
+        "recall": {
+          "high": 0.9583,
+          "low": 0.64,
+          "point": 0.8077
+        },
+        "tn": 11,
+        "tp": 21,
+        "undefined": false
+      },
+      "n_failed": 2,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 1,
+        "ok": 38,
+        "refused": 1
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.931,
+              "low": 0.6977,
+              "point": 0.8333
+            },
+            "fn": 6,
+            "fp": 2,
+            "n": 40,
+            "precision": {
+              "high": 1.0,
+              "low": 0.7826,
+              "point": 0.9091
+            },
+            "recall": {
+              "high": 0.92,
+              "low": 0.5909,
+              "point": 0.7692
+            },
+            "tn": 12,
+            "tp": 20,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        }
+      ]
+    },
+    {
+      "alias": "sonnet-4-6",
+      "author_subset": {
+        "f1": {
+          "high": 1.0,
+          "low": 0.7692,
+          "point": 0.9333
+        },
+        "fn": 1,
+        "fp": 0,
+        "n": 10,
+        "precision": {
+          "high": 1.0,
+          "low": 1.0,
+          "point": 1.0
+        },
+        "recall": {
+          "high": 1.0,
+          "low": 0.625,
+          "point": 0.875
+        },
+        "tn": 2,
+        "tp": 7,
+        "undefined": false
+      },
+      "cost_per_1k_usd": 3.4648,
+      "cost_per_run_usd": 0.1213,
+      "end_to_end": {
+        "f1": {
+          "high": 0.9818,
+          "low": 0.8235,
+          "point": 0.9167
+        },
+        "fn": 4,
+        "fp": 0,
+        "n": 40,
+        "precision": {
+          "high": 1.0,
+          "low": 1.0,
+          "point": 1.0
+        },
+        "recall": {
+          "high": 0.9643,
+          "low": 0.7,
+          "point": 0.8462
+        },
+        "tn": 14,
+        "tp": 22,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "acme": 2,
+            "nimbus": 1
+          },
+          "by_gold_category": {
+            "leadership_org": 1,
+            "legal_regulatory": 1,
+            "product_business": 1
+          },
+          "by_has_description": {
+            "no": 1,
+            "yes": 2
+          },
+          "by_source": {
+            "hn": 1,
+            "rss": 2
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 3,
+        "fp": {
+          "by_company": {
+            "nimbus": 1
+          },
+          "by_gold_category": {
+            "other_not_relevant": 1
+          },
+          "by_has_description": {
+            "yes": 1
+          },
+          "by_source": {
+            "hn": 1
+          }
+        },
+        "fp_total": 1,
+        "n_scored": 40,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "acme",
+            "gold_category": "leadership_org",
+            "pair_id": "fx0003:acme",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Acme Silicon names new chief financial officer"
+          },
+          {
+            "company_id": "acme",
+            "gold_category": "legal_regulatory",
+            "pair_id": "fx0017:acme",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "rss",
+            "title": "Acme Silicon settles patent lawsuit for an undisclosed sum"
+          },
+          {
+            "company_id": "nimbus",
+            "gold_category": "product_business",
+            "pair_id": "fx0024:nimbus",
+            "predicted_category": "passing_mention",
+            "rationale": "Synthetic output.",
+            "source": "hn",
+            "title": "Nimbus Cloud unveils next-generation accelerator for data centers"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "nimbus",
+            "gold_category": "other_not_relevant",
+            "pair_id": "fx0036:nimbus",
+            "predicted_category": "product_business",
+            "rationale": "Synthetic output.",
+            "source": "hn",
+            "title": "Industry roundup: what the week meant for chips"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "latency_p50_ms": 1629.0,
+      "latency_p95_ms": 2030.4,
+      "model_only": {
+        "f1": {
+          "high": 0.9818,
+          "low": 0.8293,
+          "point": 0.92
+        },
+        "fn": 3,
+        "fp": 1,
+        "n": 40,
+        "precision": {
+          "high": 1.0,
+          "low": 0.8636,
+          "point": 0.9583
+        },
+        "recall": {
+          "high": 1.0,
+          "low": 0.75,
+          "point": 0.8846
+        },
+        "tn": 13,
+        "tp": 23,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 40,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9818,
+              "low": 0.8235,
+              "point": 0.9167
+            },
+            "fn": 4,
+            "fp": 0,
+            "n": 40,
+            "precision": {
+              "high": 1.0,
+              "low": 1.0,
+              "point": 1.0
+            },
+            "recall": {
+              "high": 0.9643,
+              "low": 0.7,
+              "point": 0.8462
+            },
+            "tn": 14,
+            "tp": 22,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        }
+      ]
+    }
+  ],
+  "n_author_corrections": 0,
+  "n_author_labeled": 10,
+  "n_golden": 40,
+  "n_relevant": 26,
+  "prompt_version": "f3302713",
+  "run_pairs": 35,
+  "run_pairs_basis": "the fixture golden pairs that pass the gates (no snapshot in the fixture)",
+  "snapshot_gate_drop_pct": null,
+  "snapshot_gates": [],
+  "split_counts": {},
+  "synthetic": true
+}

@@ -1,0 +1,41 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Private clean-room terms (author-only; CI reads a repo secret instead)
+.cleanroom.local.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# Local pipeline runs (live/record mode scratch output)
+runs/
+.cache/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+.terraform.lock.hcl.bak
+*.auto.tfvars
+terraform.tfvars
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

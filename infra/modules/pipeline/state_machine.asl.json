@@ -1,0 +1,75 @@
+{
+  "Comment": "news-relevance daily run: Ingest, Gate, Map(Score chunks), Finalize. Any failure goes to MarkFailed.",
+  "StartAt": "Ingest",
+  "States": {
+    "Ingest": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": { "FunctionName": "${ingest_arn}", "Payload.$": "$" },
+      "ResultSelector": { "run_date.$": "$.Payload.run_date" },
+      "ResultPath": "$.ingest",
+      "Retry": [
+        { "ErrorEquals": ["Lambda.TooManyRequestsException", "Lambda.ServiceException", "States.Timeout"], "IntervalSeconds": 10, "MaxAttempts": 3, "BackoffRate": 2.0 }
+      ],
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed" }],
+      "Next": "Gate"
+    },
+    "Gate": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": { "FunctionName": "${gate_arn}", "Payload.$": "$" },
+      "ResultSelector": { "chunks.$": "$.Payload.chunks" },
+      "ResultPath": "$.gate",
+      "Retry": [
+        { "ErrorEquals": ["Lambda.TooManyRequestsException", "Lambda.ServiceException", "States.Timeout"], "IntervalSeconds": 10, "MaxAttempts": 3, "BackoffRate": 2.0 }
+      ],
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed" }],
+      "Next": "ScoreChunks"
+    },
+    "ScoreChunks": {
+      "Type": "Map",
+      "ItemsPath": "$.gate.chunks",
+      "MaxConcurrency": 2,
+      "ItemSelector": { "run_date.$": "$.run_date", "chunk.$": "$$.Map.Item.Value" },
+      "ItemProcessor": {
+        "ProcessorConfig": { "Mode": "INLINE" },
+        "StartAt": "Score",
+        "States": {
+          "Score": {
+            "Type": "Task",
+            "Resource": "arn:aws:states:::lambda:invoke",
+            "Parameters": { "FunctionName": "${score_arn}", "Payload.$": "$" },
+            "ResultSelector": { "chunk.$": "$.Payload.chunk" },
+            "Retry": [
+              { "ErrorEquals": ["Lambda.TooManyRequestsException", "States.Timeout"], "IntervalSeconds": 20, "MaxAttempts": 4, "BackoffRate": 2.0, "JitterStrategy": "FULL" }
+            ],
+            "End": true
+          }
+        }
+      },
+      "ResultPath": "$.scored",
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed" }],
+      "Next": "Finalize"
+    },
+    "Finalize": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": { "FunctionName": "${finalize_arn}", "Payload": { "run_date.$": "$.run_date" } },
+      "ResultPath": "$.finalize",
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed" }],
+      "End": true
+    },
+    "MarkFailed": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": { "FunctionName": "${mark_failed_arn}", "Payload.$": "$" },
+      "ResultPath": "$.marked",
+      "Next": "Fail"
+    },
+    "Fail": {
+      "Type": "Fail",
+      "Error": "RunFailed",
+      "Cause": "See the MarkFailed output and the run manifest in S3."
+    }
+  }
+}

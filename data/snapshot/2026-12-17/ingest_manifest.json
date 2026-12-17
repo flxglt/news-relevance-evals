@@ -1,0 +1,1997 @@
+{
+  "config_hash": "0eb24b97078611f72d90c3b4c1300e8039121e842d0d8e5950741668d654a847",
+  "counts": {
+    "articles": 913,
+    "fetched": 1037
+  },
+  "counts_extra": {
+    "duplicates": 5,
+    "pairs": 822
+  },
+  "duplicates_dropped": [
+    {
+      "dropped_id": "6a3430da9838e37b",
+      "kept_id": "24b258017cbf9e59",
+      "reason": "title"
+    },
+    {
+      "dropped_id": "4073d8f98cd63fc4",
+      "kept_id": "4bd9524cc85096d1",
+      "reason": "title"
+    },
+    {
+      "dropped_id": "600a23833d165e9f",
+      "kept_id": "b748c53634729aa6",
+      "reason": "title"
+    },
+    {
+      "dropped_id": "e4e18af39e09aae6",
+      "kept_id": "b59446408e1e9d74",
+      "reason": "title"
+    },
+    {
+      "dropped_id": "60bcbe325b34b81d",
+      "kept_id": "8f6ced94dcc215a4",
+      "reason": "title"
+    }
+  ],
+  "feeds_failed": [],
+  "feeds_ok": 9,
+  "hn_query_company": {
+    "0007466636968caa": [
+      "intel"
+    ],
+    "00f089eb41ec371c": [
+      "amazon"
+    ],
+    "019ab5ad34c8b2f7": [
+      "nvidia"
+    ],
+    "02ffae9d18c91110": [
+      "nvidia"
+    ],
+    "030d01ec575c28f3": [
+      "intel"
+    ],
+    "032180f87f6f4ed6": [
+      "intel"
+    ],
+    "0340f6f75532fb21": [
+      "byd"
+    ],
+    "03fe7199101ec6f0": [
+      "amd"
+    ],
+    "0511796ebb606c02": [
+      "amazon"
+    ],
+    "057aecf9d54fd4a8": [
+      "micron",
+      "microsoft"
+    ],
+    "060f6beb063b405e": [
+      "byd",
+      "micron",
+      "microsoft"
+    ],
+    "0631d544536a2c2f": [
+      "amd"
+    ],
+    "0669b2baf9c6d00c": [
+      "micron",
+      "microsoft"
+    ],
+    "06712b3e798950cd": [
+      "amazon"
+    ],
+    "06a497c36f273d61": [
+      "byd"
+    ],
+    "0743f7277f4899ce": [
+      "cloudflare"
+    ],
+    "076a31435fcbbde2": [
+      "amazon"
+    ],
+    "0779379bd84fb704": [
+      "amd",
+      "cloudflare"
+    ],
+    "082cc3ddbda7232c": [
+      "micron",
+      "microsoft"
+    ],
+    "08493342556f25b1": [
+      "byd",
+      "intel"
+    ],
+    "0874437a4db276cc": [
+      "intel"
+    ],
+    "088d52da4619913b": [
+      "micron"
+    ],
+    "089c5c3ee10f4d31": [
+      "nvidia"
+    ],
+    "0964b1ecb7345bae": [
+      "amazon"
+    ],
+    "0987d5e024e9873c": [
+      "byd"
+    ],
+    "0a3b110157f9f7d5": [
+      "intel"
+    ],
+    "0adbb641abe08942": [
+      "nvidia"
+    ],
+    "0b024b7f0129667a": [
+      "micron",
+      "microsoft"
+    ],
+    "0b10d6d6cbfc1ee5": [
+      "intel"
+    ],
+    "0b758d97cc0f6214": [
+      "amd"
+    ],
+    "0c003fc01055d622": [
+      "micron"
+    ],
+    "0d13cc44e3715ecf": [
+      "cloudflare"
+    ],
+    "0da5b4cfb3f87b6b": [
+      "nvidia"
+    ],
+    "0de69c4881b2c376": [
+      "microsoft"
+    ],
+    "0e0b96699e0cca54": [
+      "amd"
+    ],
+    "0e6525780b25591f": [
+      "amd"
+    ],
+    "0f02b9f6a8a18f15": [
+      "byd"
+    ],
+    "0f1d5456f255d62d": [
+      "amazon"
+    ],
+    "0f1f3859357e8044": [
+      "amazon",
+      "amd"
+    ],
+    "0f22736b990a05ab": [
+      "rivian"
+    ],
+    "100c6e0e0100fd93": [
+      "amazon"
+    ],
+    "104a03b7cb05b910": [
+      "intel"
+    ],
+    "108e5fbac7b03522": [
+      "amazon"
+    ],
+    "109231b963fc887d": [
+      "microsoft"
+    ],
+    "11945199da060cb9": [
+      "byd"
+    ],
+    "11e85af25c56b43f": [
+      "intel"
+    ],
+    "124a5707b903a8bd": [
+      "amazon"
+    ],
+    "12a416c2cf600d44": [
+      "oracle"
+    ],
+    "12b7670c29fa76a8": [
+      "micron",
+      "microsoft",
+      "oracle"
+    ],
+    "130cf11e532d887e": [
+      "intel"
+    ],
+    "13c93b82b11d92ba": [
+      "micron",
+      "microsoft"
+    ],
+    "13d84a0fbee44558": [
+      "asml"
+    ],
+    "14b41d0e63512b3f": [
+      "byd"
+    ],
+    "152f965aeb235bb3": [
+      "cloudflare"
+    ],
+    "155ae42259e7c523": [
+      "microsoft"
+    ],
+    "158c238cec9486f4": [
+      "amd"
+    ],
+    "15c8ea96fae173ce": [
+      "amd",
+      "nvidia"
+    ],
+    "1629b13b6b6debc5": [
+      "intel"
+    ],
+    "162a3d80c732a39c": [
+      "byd"
+    ],
+    "16493aae54c8b7e6": [
+      "nvidia"
+    ],
+    "16551943aee097d8": [
+      "amazon"
+    ],
+    "1721fa4853b437b0": [
+      "micron"
+    ],
+    "17eccf3fc360023c": [
+      "asml"
+    ],
+    "1868313c1684a18f": [
+      "amd"
+    ],
+    "186f727486d615ea": [
+      "amd"
+    ],
+    "18d18ae73233f2ae": [
+      "amazon"
+    ],
+    "19990dcfbd0a8f28": [
+      "byd"
+    ],
+    "1b484011dfb422a2": [
+      "amd"
+    ],
+    "1b61f1688c13977e": [
+      "amazon",
+      "amd"
+    ],
+    "1b730bea4b2f69d8": [
+      "nvidia"
+    ],
+    "1b8a2295f2d86aa3": [
+      "micron"
+    ],
+    "1c47e052d72edc5b": [
+      "microsoft"
+    ],
+    "1c60f8b9f5360909": [
+      "intel"
+    ],
+    "1d037546543a7f5d": [
+      "byd"
+    ],
+    "1dd0f765fb44e312": [
+      "amazon"
+    ],
+    "1deaf44de6009425": [
+      "amd"
+    ],
+    "1e29550d4d05dfd7": [
+      "micron",
+      "microsoft"
+    ],
+    "1e9ecacea6772368": [
+      "oracle"
+    ],
+    "200d7e2d77175a9d": [
+      "amd",
+      "micron",
+      "microsoft"
+    ],
+    "2012b529e3c76ae1": [
+      "amd"
+    ],
+    "210b01b3f922352d": [
+      "amd"
+    ],
+    "2149673ee66ed300": [
+      "rivian"
+    ],
+    "22b1e59833f78c2d": [
+      "cloudflare"
+    ],
+    "23352133ea1ace8f": [
+      "intel"
+    ],
+    "24127c506e5c1517": [
+      "nvidia"
+    ],
+    "24b258017cbf9e59": [
+      "amazon",
+      "nvidia"
+    ],
+    "25266d8ec63b1511": [
+      "cloudflare"
+    ],
+    "2545352db2d5eb33": [
+      "tesla"
+    ],
+    "25c073bb0bc72d42": [
+      "amazon"
+    ],
+    "26103b27fa735e52": [
+      "intel"
+    ],
+    "2638f9461edafe8f": [
+      "amazon"
+    ],
+    "26fd9119a58a41fa": [
+      "byd"
+    ],
+    "276c02a08aa1f760": [
+      "amazon",
+      "arm"
+    ],
+    "27708954f5de8129": [
+      "byd"
+    ],
+    "27a003b179fc12a4": [
+      "intel"
+    ],
+    "28549444dadeffae": [
+      "intel"
+    ],
+    "28d7b94c3a8b7ef8": [
+      "amazon"
+    ],
+    "29393316dca1bd60": [
+      "micron"
+    ],
+    "294e277fb97e4b23": [
+      "byd"
+    ],
+    "29791394e945087d": [
+      "byd"
+    ],
+    "29951db1a645e20c": [
+      "microsoft"
+    ],
+    "299878feb3990aaf": [
+      "micron",
+      "microsoft"
+    ],
+    "29d917116395f900": [
+      "amd"
+    ],
+    "29e27485fff71996": [
+      "snowflake"
+    ],
+    "2c5f6163b496f493": [
+      "micron"
+    ],
+    "2cf155673fe251a6": [
+      "amd"
+    ],
+    "2d4264c2aceb6155": [
+      "byd"
+    ],
+    "2d4cb141579f5e5e": [
+      "amd",
+      "oracle"
+    ],
+    "2e2d7e1af6c7b1a5": [
+      "intel"
+    ],
+    "2e6019f965e717db": [
+      "byd"
+    ],
+    "2eeb861102b852ee": [
+      "amd"
+    ],
+    "2ef40527a5ec27a6": [
+      "microsoft"
+    ],
+    "2eff0a45181ecbdf": [
+      "byd"
+    ],
+    "2f70b30b8db99acf": [
+      "amd"
+    ],
+    "2fa64973a8d81e17": [
+      "byd"
+    ],
+    "2fd915230d0c0454": [
+      "amazon"
+    ],
+    "301318ee1a7f08c7": [
+      "intel"
+    ],
+    "304b18688354c0b5": [
+      "amazon"
+    ],
+    "30b48a486d20b1fd": [
+      "intel"
+    ],
+    "30ddf89cd3a9c5a4": [
+      "micron"
+    ],
+    "3107fa80529611a7": [
+      "amazon",
+      "tesla"
+    ],
+    "3131a23fdf21a8f7": [
+      "asml",
+      "intel"
+    ],
+    "315791bbbce701dd": [
+      "micron",
+      "microsoft"
+    ],
+    "31b5ef00f05aa952": [
+      "byd",
+      "intel"
+    ],
+    "31d16ae865d1418f": [
+      "amd"
+    ],
+    "31ef69aabf5a8279": [
+      "amazon"
+    ],
+    "325b377b5db680f2": [
+      "intel"
+    ],
+    "326d10602cdc9674": [
+      "intel"
+    ],
+    "32bd4ffb02394fef": [
+      "micron"
+    ],
+    "32dddbb452e365c7": [
+      "oracle"
+    ],
+    "33045bd4fe102d75": [
+      "oracle"
+    ],
+    "332bacf1bf748bbe": [
+      "byd",
+      "tsmc"
+    ],
+    "34606cb711c9bf65": [
+      "byd"
+    ],
+    "34b0637004b53bfb": [
+      "micron"
+    ],
+    "350b77caa0bafbd7": [
+      "amd"
+    ],
+    "35b9079d1ef66c4c": [
+      "microsoft"
+    ],
+    "36c11dbbac0235b9": [
+      "intel"
+    ],
+    "36f69b9bba569b80": [
+      "amazon",
+      "amd"
+    ],
+    "37b7f01f48b55fd9": [
+      "byd"
+    ],
+    "380bc4d2aa70c1e8": [
+      "intel"
+    ],
+    "3869d8bfad24fb71": [
+      "amazon",
+      "nvidia"
+    ],
+    "38a899336c1baf23": [
+      "tesla"
+    ],
+    "3930e8dede7666d8": [
+      "amd"
+    ],
+    "393a324e0483bddc": [
+      "amd"
+    ],
+    "39657930b0997383": [
+      "nvidia"
+    ],
+    "39db13a2f90c3567": [
+      "amazon"
+    ],
+    "39f9069d84f30b75": [
+      "byd"
+    ],
+    "3b4a005225e619d8": [
+      "byd"
+    ],
+    "3b76751c7775fdb5": [
+      "oracle"
+    ],
+    "3be465fa3ea1ec81": [
+      "micron"
+    ],
+    "3f0b7d2726330abb": [
+      "micron",
+      "microsoft"
+    ],
+    "3f2ae2b1f277eed9": [
+      "byd"
+    ],
+    "3f5330383881f826": [
+      "tesla"
+    ],
+    "3f7a10165d80a481": [
+      "cloudflare"
+    ],
+    "3f7e57db48865fd2": [
+      "tesla"
+    ],
+    "404391a986af0821": [
+      "micron",
+      "microsoft"
+    ],
+    "406c59295526989a": [
+      "nvidia"
+    ],
+    "4137a94ad9418cd7": [
+      "nvidia"
+    ],
+    "413991a54afca56a": [
+      "nvidia"
+    ],
+    "41f119c03c126366": [
+      "amazon"
+    ],
+    "42135f7934388ac9": [
+      "amazon"
+    ],
+    "4322c835ab15fb33": [
+      "amazon"
+    ],
+    "43392893bf7fa317": [
+      "amd"
+    ],
+    "437e575b481400d7": [
+      "tesla"
+    ],
+    "43aa00fdcc799848": [
+      "nvidia"
+    ],
+    "43db0b181d3180c6": [
+      "intel"
+    ],
+    "44b144d0cf7f4b91": [
+      "amd"
+    ],
+    "44d0785c764cec04": [
+      "amazon"
+    ],
+    "450cbd4d4c1ceb62": [
+      "tsmc"
+    ],
+    "45285bd661254576": [
+      "micron",
+      "microsoft"
+    ],
+    "45b75725e68439e5": [
+      "nvidia"
+    ],
+    "45e0fadbcd468f06": [
+      "cloudflare"
+    ],
+    "48cb0549aa17d70d": [
+      "amd"
+    ],
+    "49df305af12e6f14": [
+      "amazon"
+    ],
+    "4a357a34d0059560": [
+      "snowflake"
+    ],
+    "4a5aa8a7e4e0f1c9": [
+      "byd"
+    ],
+    "4a7524707dc66d7d": [
+      "amazon"
+    ],
+    "4af50813de96ee39": [
+      "byd"
+    ],
+    "4bd05a44d495c62f": [
+      "amd"
+    ],
+    "4bd9524cc85096d1": [
+      "intel"
+    ],
+    "4c14398d6654db7f": [
+      "tesla"
+    ],
+    "4c635ea3eda686d0": [
+      "amazon"
+    ],
+    "4c9c9672b8777ee5": [
+      "intel"
+    ],
+    "4cbda5b18373b2b7": [
+      "micron",
+      "microsoft"
+    ],
+    "4d54108d4890b603": [
+      "byd"
+    ],
+    "4d7e5b28c5e90841": [
+      "byd"
+    ],
+    "4ddf4a243eef8113": [
+      "intel"
+    ],
+    "4e14e42669133c4d": [
+      "nvidia"
+    ],
+    "4e1ff987743c74c3": [
+      "byd"
+    ],
+    "4e632d897e816d35": [
+      "byd"
+    ],
+    "4e79770863c806b1": [
+      "amazon",
+      "micron",
+      "microsoft"
+    ],
+    "4f352acfe5e20c04": [
+      "amazon",
+      "amd"
+    ],
+    "501879353eb15e53": [
+      "amd"
+    ],
+    "5063ca409b8d3d1f": [
+      "amd"
+    ],
+    "50befede4f8e1cf5": [
+      "byd"
+    ],
+    "51bc85bf0daec861": [
+      "amd"
+    ],
+    "52c474376d852415": [
+      "byd"
+    ],
+    "5362987c547149c8": [
+      "micron",
+      "microsoft"
+    ],
+    "541fd20e95598b3b": [
+      "micron",
+      "microsoft"
+    ],
+    "54c9973894e46eee": [
+      "amazon"
+    ],
+    "55f807137f10996a": [
+      "micron",
+      "microsoft"
+    ],
+    "5683edcb42735904": [
+      "intel"
+    ],
+    "56f4d4282585ae19": [
+      "cloudflare"
+    ],
+    "572c3f967bcd1ff7": [
+      "rivian"
+    ],
+    "574f47b53eea5106": [
+      "microsoft"
+    ],
+    "576878a3242eadc8": [
+      "micron"
+    ],
+    "57c5482f4f22c644": [
+      "byd"
+    ],
+    "587dfd30185426c9": [
+      "tsmc"
+    ],
+    "58d7fa41be5817fe": [
+      "cloudflare"
+    ],
+    "59143b3a6617a216": [
+      "intel"
+    ],
+    "5a14c9488f5f8fba": [
+      "micron",
+      "microsoft"
+    ],
+    "5ac80c669cadec6f": [
+      "nvidia"
+    ],
+    "5b2baa7f386f0684": [
+      "byd"
+    ],
+    "5b3a37f2f5f1bde4": [
+      "amd"
+    ],
+    "5bcd3829ab33b3ee": [
+      "amd"
+    ],
+    "5bdaa1b0cd2d1a30": [
+      "byd"
+    ],
+    "5bf15b5adcb7da22": [
+      "nvidia"
+    ],
+    "5c7e4546b5c17659": [
+      "nvidia"
+    ],
+    "5c99b62df7ecdc0d": [
+      "amazon"
+    ],
+    "5cff83e4a1f18a6e": [
+      "amd"
+    ],
+    "5dc9e910908e852c": [
+      "amazon"
+    ],
+    "5ed00a3222b1ad43": [
+      "byd"
+    ],
+    "5f0e8a274bd8fd76": [
+      "asml"
+    ],
+    "5fce3c914fe93bcc": [
+      "intel"
+    ],
+    "5fd375bb3021461b": [
+      "tesla"
+    ],
+    "60ba6a349bce8290": [
+      "asml"
+    ],
+    "60c06f6b5b0015b5": [
+      "micron",
+      "microsoft"
+    ],
+    "61ac9ccbbc3cb6e4": [
+      "byd"
+    ],
+    "61efaa6403fb25da": [
+      "microsoft"
+    ],
+    "628be10afa6662ea": [
+      "amazon"
+    ],
+    "62c23997cc2efbf8": [
+      "intel",
+      "tsmc"
+    ],
+    "6363bc920f6ecb5d": [
+      "intel"
+    ],
+    "63959e9a6aa98a50": [
+      "byd"
+    ],
+    "6413fae7d821b859": [
+      "snowflake"
+    ],
+    "641ea44c8e81fdca": [
+      "nvidia"
+    ],
+    "6451d018def01c1f": [
+      "amd"
+    ],
+    "64e0ede81259b6fd": [
+      "nvidia"
+    ],
+    "6505aad08da8149e": [
+      "amd",
+      "micron"
+    ],
+    "651830608a0f73a4": [
+      "amd"
+    ],
+    "65611885f06e786d": [
+      "byd"
+    ],
+    "6568c038da475ac8": [
+      "byd"
+    ],
+    "6569caf74a534ca6": [
+      "amd"
+    ],
+    "65813f7641660250": [
+      "amd"
+    ],
+    "6845ec5d489f48c7": [
+      "micron",
+      "microsoft"
+    ],
+    "68dc811e56235ea2": [
+      "amd"
+    ],
+    "6946ee3607c0dbe6": [
+      "nvidia"
+    ],
+    "6980bac3b8d66d21": [
+      "micron"
+    ],
+    "6a091ce167a2134a": [
+      "micron"
+    ],
+    "6a5e43f2bb72d015": [
+      "byd"
+    ],
+    "6b33e52b8a78748b": [
+      "byd"
+    ],
+    "6c2e4ad3655e2c29": [
+      "intel"
+    ],
+    "6c3241ee4cbd7700": [
+      "cloudflare"
+    ],
+    "6cc2f319c585910e": [
+      "amd",
+      "micron",
+      "microsoft"
+    ],
+    "6cddb8e61fd2dd9e": [
+      "byd"
+    ],
+    "6d06edd1b98d5991": [
+      "amazon"
+    ],
+    "6d81cb44fc410980": [
+      "amazon"
+    ],
+    "6df2723263852351": [
+      "nvidia"
+    ],
+    "6e315db9bc868bf9": [
+      "amd"
+    ],
+    "6e427a13085d639f": [
+      "micron",
+      "microsoft"
+    ],
+    "6ee52f0e15b2a2d1": [
+      "intel"
+    ],
+    "6f062be56844816d": [
+      "amd"
+    ],
+    "6fe2a346c5ee503c": [
+      "nvidia"
+    ],
+    "701c5422e8e1830c": [
+      "byd"
+    ],
+    "701f06a8f7e3c3f2": [
+      "nvidia"
+    ],
+    "7044d4cffefc65a9": [
+      "amd"
+    ],
+    "70d8d7603377213f": [
+      "amd"
+    ],
+    "710b148518c6db43": [
+      "intel"
+    ],
+    "712b69fea97241b7": [
+      "micron",
+      "microsoft"
+    ],
+    "712d90cd3a2ba315": [
+      "nvidia"
+    ],
+    "71681940c7026186": [
+      "asml"
+    ],
+    "71b097f3623f51b2": [
+      "micron",
+      "microsoft"
+    ],
+    "72538a39b794657e": [
+      "snowflake"
+    ],
+    "7287fea705a9f86a": [
+      "micron",
+      "microsoft"
+    ],
+    "72cbe76f31d6f15a": [
+      "amazon"
+    ],
+    "731b4c9f913acd1f": [
+      "tesla"
+    ],
+    "7360c747c2204a8b": [
+      "nvidia"
+    ],
+    "7424ace8590aa13e": [
+      "micron",
+      "microsoft"
+    ],
+    "757435713f7fc693": [
+      "amd"
+    ],
+    "75a1fed7e3f1a092": [
+      "micron"
+    ],
+    "75d6de282218cbff": [
+      "amazon"
+    ],
+    "75e0d005d5bc8d74": [
+      "byd"
+    ],
+    "75ff4be922ef8944": [
+      "byd"
+    ],
+    "7652143af59bfc6e": [
+      "amd"
+    ],
+    "768bcbfa009d105e": [
+      "intel"
+    ],
+    "76ade1129cc0817d": [
+      "nvidia"
+    ],
+    "76b20a45316b1548": [
+      "oracle"
+    ],
+    "77adb69c9f3b2b20": [
+      "nvidia"
+    ],
+    "78248e0124ea0bf0": [
+      "byd"
+    ],
+    "782b58ece152f0e7": [
+      "amd"
+    ],
+    "78a7223dc1d3d337": [
+      "amazon"
+    ],
+    "78daa5ff80d40180": [
+      "nvidia"
+    ],
+    "790e26051a1aa9f2": [
+      "cloudflare"
+    ],
+    "7918e14c7f3aec75": [
+      "nvidia"
+    ],
+    "79686cbad7213d93": [
+      "amd"
+    ],
+    "79af6f7bc2dde0c6": [
+      "amd"
+    ],
+    "79cab44a6720461a": [
+      "cloudflare"
+    ],
+    "7a71eb860225f907": [
+      "nvidia"
+    ],
+    "7c151556a51876df": [
+      "intel"
+    ],
+    "7c1c473fdfce4249": [
+      "micron",
+      "microsoft"
+    ],
+    "7c303870f66e8b3e": [
+      "byd"
+    ],
+    "7cf24077b251ffee": [
+      "tesla"
+    ],
+    "7ddaabbe59fefd84": [
+      "nvidia"
+    ],
+    "7e1248d54b459d20": [
+      "micron",
+      "microsoft"
+    ],
+    "7ea8c7c92c72c9d8": [
+      "cloudflare"
+    ],
+    "7eb73fa0ba397c9d": [
+      "amd"
+    ],
+    "7f1940e2a6e65010": [
+      "intel"
+    ],
+    "7fbc61661acb517d": [
+      "amazon"
+    ],
+    "809793e91760465e": [
+      "amazon"
+    ],
+    "81dc7c221160c76a": [
+      "amazon"
+    ],
+    "81f3a8b6cf080ce3": [
+      "amd",
+      "intel"
+    ],
+    "820531d304a310f0": [
+      "micron",
+      "microsoft"
+    ],
+    "827d5e7f303dac5d": [
+      "intel"
+    ],
+    "828d6df6d5f25170": [
+      "microsoft"
+    ],
+    "82bd340449247ae8": [
+      "amazon",
+      "amd"
+    ],
+    "82e815bf99f9b7e4": [
+      "cloudflare"
+    ],
+    "8381cb32f38d18d6": [
+      "amazon"
+    ],
+    "83a160a7b7419540": [
+      "intel"
+    ],
+    "83ceedde72886e2b": [
+      "intel"
+    ],
+    "83cfd7ce507b6680": [
+      "nvidia"
+    ],
+    "83dba6e835ce87b0": [
+      "amd"
+    ],
+    "8463e5603fdc0723": [
+      "amazon"
+    ],
+    "84fc7c1fbb1e6908": [
+      "nvidia"
+    ],
+    "8567445bd6de84d0": [
+      "micron"
+    ],
+    "86163f5338f77bef": [
+      "amd"
+    ],
+    "86b2b8355fa81b51": [
+      "snowflake"
+    ],
+    "86bb65f520907382": [
+      "nvidia"
+    ],
+    "87d64e08ad9e1ac6": [
+      "cloudflare"
+    ],
+    "88066eee8094a546": [
+      "byd"
+    ],
+    "885ad815d7ad0fea": [
+      "amazon"
+    ],
+    "88632367bb351023": [
+      "amazon"
+    ],
+    "887fd371e8fb36f7": [
+      "amd"
+    ],
+    "888236b63c75eb79": [
+      "intel"
+    ],
+    "88dd9a508520f887": [
+      "byd",
+      "micron",
+      "microsoft"
+    ],
+    "88e6bdc6f2d37ae6": [
+      "byd"
+    ],
+    "8a353e5e68e827f5": [
+      "amd"
+    ],
+    "8b1c0be985b7791e": [
+      "amd"
+    ],
+    "8b5128877485ede4": [
+      "micron",
+      "microsoft"
+    ],
+    "8bf536821d67253f": [
+      "nvidia"
+    ],
+    "8c4408d9cd533abd": [
+      "byd"
+    ],
+    "8cb6b6a4d1d1c7e3": [
+      "byd"
+    ],
+    "8cbeda015bfe2b84": [
+      "nvidia"
+    ],
+    "8ceabb68dec61f9f": [
+      "byd"
+    ],
+    "8d113c63fd535b67": [
+      "amd"
+    ],
+    "8d22fe15593f0d0a": [
+      "amd"
+    ],
+    "8e1a03ace3c7e284": [
+      "micron",
+      "microsoft"
+    ],
+    "8e4d0a4c263932b3": [
+      "intel"
+    ],
+    "8e79fa555efa7d41": [
+      "amazon",
+      "amd"
+    ],
+    "8f02912c44664508": [
+      "amd"
+    ],
+    "8f6ced94dcc215a4": [
+      "cloudflare"
+    ],
+    "905328ac1bde7dec": [
+      "cloudflare"
+    ],
+    "90898f1b32ce1893": [
+      "micron",
+      "microsoft"
+    ],
+    "90939adc60574dc0": [
+      "tesla"
+    ],
+    "9094088f0280eeca": [
+      "intel"
+    ],
+    "92445f10b369699f": [
+      "micron",
+      "microsoft"
+    ],
+    "93dd2e8fc7ed9ea8": [
+      "nvidia"
+    ],
+    "947d01eabb0d3a36": [
+      "asml"
+    ],
+    "95be22d2ce41c4bb": [
+      "byd"
+    ],
+    "965607b760f5598d": [
+      "cloudflare"
+    ],
+    "968ebaabd0e8b9ab": [
+      "amazon",
+      "byd"
+    ],
+    "96c460261f7ae2b7": [
+      "byd"
+    ],
+    "970642d8707510f4": [
+      "rivian"
+    ],
+    "970894cd3880d7bb": [
+      "cloudflare"
+    ],
+    "9719629b158ddae7": [
+      "micron",
+      "microsoft"
+    ],
+    "973b9debc73d218c": [
+      "amazon"
+    ],
+    "9741b6eccdc45027": [
+      "amazon"
+    ],
+    "9774443038af2285": [
+      "intel"
+    ],
+    "97d020c59d2969e6": [
+      "micron",
+      "microsoft"
+    ],
+    "98d34cf014cc08a5": [
+      "micron"
+    ],
+    "993634218a19fe4c": [
+      "amd"
+    ],
+    "99bd5c62b6a48c05": [
+      "micron"
+    ],
+    "9b78875e85d4d429": [
+      "micron"
+    ],
+    "9b8dde9f3fc41b0e": [
+      "nvidia"
+    ],
+    "9b90278a0a43c634": [
+      "byd"
+    ],
+    "9c14dfb1b0033f85": [
+      "micron"
+    ],
+    "9c22a75030608b3a": [
+      "intel"
+    ],
+    "9cee081caa08e3ef": [
+      "nvidia"
+    ],
+    "9d74d4adc3349eac": [
+      "byd"
+    ],
+    "9e43816306499c94": [
+      "intel"
+    ],
+    "9ea90e8f748faf89": [
+      "byd"
+    ],
+    "9ee377241f5c9699": [
+      "byd"
+    ],
+    "9f00fca3b1b26eb9": [
+      "amazon"
+    ],
+    "a0eacb2d38065be3": [
+      "amd"
+    ],
+    "a0ede755ae060cfb": [
+      "micron",
+      "microsoft"
+    ],
+    "a10b8a8c8a6e1962": [
+      "amd"
+    ],
+    "a10c9fc2a3fe0e61": [
+      "amd",
+      "nvidia"
+    ],
+    "a1aefcd4113511c6": [
+      "nvidia"
+    ],
+    "a267ba131f99642e": [
+      "intel",
+      "nvidia"
+    ],
+    "a28923dd279ff9eb": [
+      "microsoft"
+    ],
+    "a2d7aae7275331e0": [
+      "tesla"
+    ],
+    "a2d9702059e7e9d3": [
+      "byd"
+    ],
+    "a2f1976123af71d2": [
+      "micron",
+      "microsoft"
+    ],
+    "a31a550b7fe080ec": [
+      "cloudflare"
+    ],
+    "a37425802ff17d41": [
+      "intel"
+    ],
+    "a3abb4b8530f110c": [
+      "amazon"
+    ],
+    "a3d048902c90a837": [
+      "tsmc"
+    ],
+    "a417409200e19dcb": [
+      "byd"
+    ],
+    "a4e3712f33cf4f6d": [
+      "intel"
+    ],
+    "a5d2413de4f4855e": [
+      "amazon"
+    ],
+    "a608c88e4beb581c": [
+      "intel"
+    ],
+    "a6e6f6a415b60f17": [
+      "intel"
+    ],
+    "a784a5303c5054c8": [
+      "amazon",
+      "intel"
+    ],
+    "a93fa8450ba3ec71": [
+      "nvidia"
+    ],
+    "aaad0062b6c5af23": [
+      "nvidia"
+    ],
+    "aaeb047958c9b00a": [
+      "byd"
+    ],
+    "ab905b0e396b7033": [
+      "byd"
+    ],
+    "abfedef9cc033807": [
+      "intel"
+    ],
+    "ac3741bc970e9278": [
+      "intel"
+    ],
+    "aca19848d698d837": [
+      "amd"
+    ],
+    "ad60b30226fade5a": [
+      "amd",
+      "micron",
+      "microsoft"
+    ],
+    "addcc9fbc4cade5f": [
+      "intel"
+    ],
+    "ade62c7f7a8398fd": [
+      "amazon"
+    ],
+    "aea6c7dc3883b230": [
+      "intel"
+    ],
+    "aed25e06f761dd5d": [
+      "byd"
+    ],
+    "afa3a6258494d33b": [
+      "cloudflare"
+    ],
+    "b019c73f8edd32f8": [
+      "oracle"
+    ],
+    "b0a8bc63a0c9a9b9": [
+      "byd"
+    ],
+    "b106cfa46216c044": [
+      "byd"
+    ],
+    "b1698d0be1ad416d": [
+      "amd"
+    ],
+    "b2005e6dc67c0887": [
+      "nvidia"
+    ],
+    "b437b2a26bb9d751": [
+      "amazon",
+      "cloudflare"
+    ],
+    "b43cb15c57b930ca": [
+      "cloudflare",
+      "nvidia"
+    ],
+    "b46fa7066a9bb06a": [
+      "amazon"
+    ],
+    "b4df39cab1b621dd": [
+      "amd"
+    ],
+    "b558081cf2d6f7b6": [
+      "amd"
+    ],
+    "b59446408e1e9d74": [
+      "micron",
+      "microsoft"
+    ],
+    "b5f58e271363ceb1": [
+      "nvidia"
+    ],
+    "b64a2f0d323abb84": [
+      "byd"
+    ],
+    "b6fd21b072f490e6": [
+      "amd"
+    ],
+    "b7002088fb36fda4": [
+      "byd"
+    ],
+    "b70ff9d709fbb21a": [
+      "byd"
+    ],
+    "b748c53634729aa6": [
+      "amazon",
+      "intel"
+    ],
+    "b77fc520090cd575": [
+      "oracle"
+    ],
+    "b787afdf54ab2070": [
+      "nvidia"
+    ],
+    "b8a1288f129e5185": [
+      "intel"
+    ],
+    "b8e6d8ebccdc0e56": [
+      "micron",
+      "microsoft"
+    ],
+    "b96ae86f7e969d62": [
+      "byd"
+    ],
+    "b96af9a137df1b5c": [
+      "nvidia"
+    ],
+    "ba01f53b8599ecc9": [
+      "intel"
+    ],
+    "ba4a241fd9a33b7e": [
+      "nvidia"
+    ],
+    "ba50a6f9ecdb5e31": [
+      "micron"
+    ],
+    "ba78ac3e9627a71a": [
+      "amd"
+    ],
+    "bb0a4bb573543d22": [
+      "rivian",
+      "tesla"
+    ],
+    "bb7f8b99cbe13939": [
+      "cloudflare"
+    ],
+    "bbca157462792c02": [
+      "nvidia"
+    ],
+    "bce6dd6c99d3ff76": [
+      "amazon"
+    ],
+    "be3b138a25bcf880": [
+      "amazon"
+    ],
+    "beac06150c5c0f1d": [
+      "amd"
+    ],
+    "bf4ec425b6e7872a": [
+      "micron",
+      "microsoft"
+    ],
+    "bf55f7b40c2f3483": [
+      "cloudflare"
+    ],
+    "c14fbb32bfccb816": [
+      "intel"
+    ],
+    "c1a8d9bfb3d34708": [
+      "tsmc"
+    ],
+    "c1d738d73939720e": [
+      "intel"
+    ],
+    "c22b29feb1af97b1": [
+      "amazon"
+    ],
+    "c2d6b8c8ee9fe99b": [
+      "amazon"
+    ],
+    "c33e269d932f012d": [
+      "intel"
+    ],
+    "c3eaf095e632ce6a": [
+      "byd"
+    ],
+    "c3f752bebe336867": [
+      "amazon"
+    ],
+    "c530ccf1893932c2": [
+      "amazon"
+    ],
+    "c68f196bbb83db4e": [
+      "intel"
+    ],
+    "c6a55e88de0b2239": [
+      "amd"
+    ],
+    "c70b075d4ce698f9": [
+      "micron"
+    ],
+    "c82806f3a4fcbedf": [
+      "micron",
+      "microsoft"
+    ],
+    "c8551e47a54cc13a": [
+      "nvidia"
+    ],
+    "c85be09746bd476b": [
+      "rivian",
+      "tesla"
+    ],
+    "c899de196bad0d93": [
+      "byd"
+    ],
+    "c8b01c97c2853823": [
+      "amd",
+      "micron",
+      "microsoft",
+      "nvidia"
+    ],
+    "c9034a82157a12cd": [
+      "intel",
+      "tsmc"
+    ],
+    "c92db8aa5d6ab274": [
+      "byd"
+    ],
+    "c9a5ebc75dd76d11": [
+      "tesla"
+    ],
+    "cb85e0e543c7141f": [
+      "asml"
+    ],
+    "cbde062acd31551c": [
+      "intel"
+    ],
+    "ccdc942860560ba3": [
+      "intel"
+    ],
+    "cd2a8b9a13476cde": [
+      "amd"
+    ],
+    "cd66e8f6c6463808": [
+      "cloudflare"
+    ],
+    "cde4142287dc7cfd": [
+      "intel"
+    ],
+    "cdfe04df1b39d5a3": [
+      "nvidia"
+    ],
+    "ce7d6ecc6fbcc4ba": [
+      "tesla"
+    ],
+    "cebed84bb9cb790d": [
+      "amazon"
+    ],
+    "cfe5c696b16ca3e8": [
+      "micron"
+    ],
+    "d052abb69075fffe": [
+      "intel"
+    ],
+    "d0f3fd9927752727": [
+      "intel"
+    ],
+    "d138cd12d36a278e": [
+      "amazon"
+    ],
+    "d177ecd8a92ae447": [
+      "amazon"
+    ],
+    "d3256807f0f23910": [
+      "amd"
+    ],
+    "d37a862fc5cf5cf8": [
+      "micron",
+      "microsoft"
+    ],
+    "d3847646d2da3e9b": [
+      "nvidia"
+    ],
+    "d38e35dda15b91a6": [
+      "intel"
+    ],
+    "d3b19072b1cbd37e": [
+      "nvidia"
+    ],
+    "d3e281f418413eda": [
+      "byd"
+    ],
+    "d42c2a9d799a81d5": [
+      "nvidia"
+    ],
+    "d479feff988b9c5b": [
+      "amd"
+    ],
+    "d535653f78b269b0": [
+      "intel"
+    ],
+    "d54896ca92356257": [
+      "byd"
+    ],
+    "d57c64593f1e91f8": [
+      "amazon"
+    ],
+    "d61d1f8e192c4d30": [
+      "intel"
+    ],
+    "d64048636a391c42": [
+      "amazon"
+    ],
+    "d6eb38f829842641": [
+      "byd"
+    ],
+    "d947cdcd13b953a2": [
+      "intel"
+    ],
+    "d95abbf1aba7c72e": [
+      "amazon"
+    ],
+    "d9beaad94c9eedb9": [
+      "amazon",
+      "amd"
+    ],
+    "d9bff991b43b39ef": [
+      "tesla"
+    ],
+    "da2b2ad689c4194a": [
+      "amd"
+    ],
+    "dbb53dc85fcc30d5": [
+      "micron",
+      "microsoft"
+    ],
+    "dbf3928613ef6775": [
+      "micron",
+      "microsoft"
+    ],
+    "dc17832f75d7b921": [
+      "intel"
+    ],
+    "ddaaf9106a6cc173": [
+      "cloudflare"
+    ],
+    "de6f1af641f125c0": [
+      "arm"
+    ],
+    "de709ae2e6c6d8c3": [
+      "amazon"
+    ],
+    "df396c266c73a361": [
+      "amd"
+    ],
+    "dff0fb0f68653cbf": [
+      "intel"
+    ],
+    "e0932f882f97c0f7": [
+      "cloudflare"
+    ],
+    "e0b820f12fcf6e8d": [
+      "cloudflare"
+    ],
+    "e188c649ace586c0": [
+      "cloudflare"
+    ],
+    "e1d46c87d7f1efae": [
+      "cloudflare"
+    ],
+    "e204299f86666df9": [
+      "intel"
+    ],
+    "e21150abc9112db1": [
+      "intel",
+      "tsmc"
+    ],
+    "e25cdd6dd60ded4f": [
+      "micron"
+    ],
+    "e299d0d08e0a30d4": [
+      "micron",
+      "microsoft"
+    ],
+    "e41b46d0b0e251f9": [
+      "asml"
+    ],
+    "e41c93718b9f593c": [
+      "amd"
+    ],
+    "e47307d5f94fac4b": [
+      "tesla"
+    ],
+    "e4fc83576ffb85d5": [
+      "amd"
+    ],
+    "e55bc781637aa882": [
+      "amd"
+    ],
+    "e5ac974b4f743a90": [
+      "byd"
+    ],
+    "e774a935449a403f": [
+      "cloudflare"
+    ],
+    "e7c6aca4bd314530": [
+      "byd"
+    ],
+    "e80182b19e9dfabb": [
+      "arm",
+      "intel",
+      "micron",
+      "microsoft"
+    ],
+    "e85aea555c0c07a6": [
+      "byd"
+    ],
+    "e933f9273697ed19": [
+      "cloudflare"
+    ],
+    "e983179155560109": [
+      "cloudflare"
+    ],
+    "e9d565ed8673e095": [
+      "tsmc"
+    ],
+    "ea3c6ade9d2e4171": [
+      "micron",
+      "microsoft"
+    ],
+    "ebdaebc3f1af2431": [
+      "amd",
+      "byd"
+    ],
+    "ebede6a1747e9ac0": [
+      "amazon"
+    ],
+    "ec3cb05c3696a14c": [
+      "nvidia"
+    ],
+    "ecf974ce2821765b": [
+      "amazon"
+    ],
+    "ed050e88b968ec0e": [
+      "cloudflare"
+    ],
+    "ed31e642bebe07b1": [
+      "micron"
+    ],
+    "ed7d35ecdf747f80": [
+      "intel"
+    ],
+    "edb0b29268ef81cc": [
+      "amazon",
+      "cloudflare"
+    ],
+    "ee0596a2b980609f": [
+      "byd"
+    ],
+    "ee9be2052e50fbc8": [
+      "byd",
+      "nvidia"
+    ],
+    "eec522902ca1bc88": [
+      "micron",
+      "microsoft"
+    ],
+    "ef2e1c20af460a0e": [
+      "byd",
+      "tesla"
+    ],
+    "ef85f3562cd20fb9": [
+      "amd"
+    ],
+    "f00fa2b80229c398": [
+      "byd"
+    ],
+    "f06848fb304b0360": [
+      "tesla"
+    ],
+    "f085c49204ec9ef9": [
+      "amazon"
+    ],
+    "f0a0eca8351c556f": [
+      "micron"
+    ],
+    "f0da49c2f70f6f4c": [
+      "micron"
+    ],
+    "f1622b489d28f6ba": [
+      "asml"
+    ],
+    "f188832aa8aeae78": [
+      "micron"
+    ],
+    "f1c9c998a68e16db": [
+      "cloudflare"
+    ],
+    "f1d19e7b1090c7c9": [
+      "microsoft"
+    ],
+    "f2d237270b092926": [
+      "amazon"
+    ],
+    "f30dd16fe3c0ac42": [
+      "nvidia"
+    ],
+    "f3b1cb7a9a76808e": [
+      "amd"
+    ],
+    "f3b27f98a270bb0d": [
+      "micron",
+      "microsoft"
+    ],
+    "f4514215c97e7e7f": [
+      "asml"
+    ],
+    "f46ef39f7be4dbbe": [
+      "byd"
+    ],
+    "f555c5fb997d1907": [
+      "amd"
+    ],
+    "f6060e22e28b473b": [
+      "amazon"
+    ],
+    "f61b2fba93882b22": [
+      "micron",
+      "microsoft"
+    ],
+    "f63135ef16a9f087": [
+      "byd"
+    ],
+    "f6496d01a137267a": [
+      "intel"
+    ],
+    "f68e9bcfdcf4ab9b": [
+      "nvidia"
+    ],
+    "f6a2d6a569eeeee7": [
+      "micron"
+    ],
+    "f6cd9ebc61c1dad4": [
+      "amd"
+    ],
+    "f70c2bcbe43db695": [
+      "cloudflare"
+    ],
+    "f8534d67c10bfa4c": [
+      "tsmc"
+    ],
+    "f8584d4613552151": [
+      "nvidia"
+    ],
+    "f8a27c0f01cb39bb": [
+      "micron",
+      "microsoft"
+    ],
+    "f8a5830bad6dab70": [
+      "tsmc"
+    ],
+    "f8a9e42eb59039c6": [
+      "micron",
+      "microsoft"
+    ],
+    "f8c15cd964f20b3f": [
+      "micron",
+      "microsoft"
+    ],
+    "f93cf8ca45ab5de8": [
+      "byd"
+    ],
+    "f9943b7be973826a": [
+      "byd"
+    ],
+    "fa89f8efae111276": [
+      "arm"
+    ],
+    "faa313674758991e": [
+      "nvidia"
+    ],
+    "fad613e4a1692a51": [
+      "tesla"
+    ],
+    "fb8a6252d10cb8d9": [
+      "intel"
+    ],
+    "fc4b0a3193a32c91": [
+      "byd"
+    ],
+    "fc7482073d4cb443": [
+      "tesla"
+    ],
+    "fc780f88ccb19149": [
+      "micron"
+    ],
+    "fc7dd26312f27ac8": [
+      "amd"
+    ],
+    "fcc530ee1acf08bb": [
+      "microsoft"
+    ],
+    "fccc924671da4ca8": [
+      "micron",
+      "microsoft"
+    ],
+    "fd0231e5b2dec323": [
+      "tesla"
+    ],
+    "fdcc489496ddd4c4": [
+      "nvidia"
+    ],
+    "fe8c72c73b8b07c9": [
+      "cloudflare"
+    ],
+    "fec49a11119163b3": [
+      "amd"
+    ],
+    "ff1493ca54bba429": [
+      "tsmc"
+    ],
+    "ff5432ff1ab8b4d6": [
+      "amd"
+    ],
+    "ff9fa2704546ad6c": [
+      "amazon"
+    ]
+  },
+  "run_date": "2026-12-17",
+  "statuses": [
+    {
+      "error": null,
+      "items": 20,
+      "ok": true,
+      "source_id": "arstechnica"
+    },
+    {
+      "error": null,
+      "items": 20,
+      "ok": true,
+      "source_id": "techcrunch"
+    },
+    {
+      "error": null,
+      "items": 10,
+      "ok": true,
+      "source_id": "theverge"
+    },
+    {
+      "error": null,
+      "items": 30,
+      "ok": true,
+      "source_id": "cnbc_tech"
+    },
+    {
+      "error": null,
+      "items": 150,
+      "ok": true,
+      "source_id": "electrek"
+    },
+    {
+      "error": null,
+      "items": 50,
+      "ok": true,
+      "source_id": "tomshardware"
+    },
+    {
+      "error": null,
+      "items": 20,
+      "ok": true,
+      "source_id": "dcd"
+    },
+    {
+      "error": null,
+      "items": 10,
+      "ok": true,
+      "source_id": "eetimes"
+    },
+    {
+      "error": null,
+      "items": 20,
+      "ok": true,
+      "source_id": "insideevs"
+    },
+    {
+      "error": null,
+      "items": 707,
+      "ok": true,
+      "source_id": "hn"
+    }
+  ],
+  "window": {
+    "end": "2026-12-18T00:00:00+00:00",
+    "start": "2026-12-11T00:00:00+00:00"
+  }
+}

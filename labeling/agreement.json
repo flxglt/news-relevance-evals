@@ -1,0 +1,94 @@
+{
+  "kappa_binary": 0.9589603283173733,
+  "kappa_category": 0.843850906532237,
+  "n": 360,
+  "n_binary_disagreements": 6,
+  "per_company": {
+    "amazon": {
+      "kappa_binary": 1.0,
+      "n": 31,
+      "raw_binary": 1.0
+    },
+    "amd": {
+      "kappa_binary": 1.0,
+      "n": 32,
+      "raw_binary": 1.0
+    },
+    "arm": {
+      "kappa_binary": 1.0,
+      "n": 23,
+      "raw_binary": 1.0
+    },
+    "asml": {
+      "kappa_binary": 1.0,
+      "n": 11,
+      "raw_binary": 1.0
+    },
+    "byd": {
+      "kappa_binary": 1.0,
+      "n": 31,
+      "raw_binary": 1.0
+    },
+    "cloudflare": {
+      "kappa_binary": 0.9309576837416481,
+      "n": 31,
+      "raw_binary": 0.967741935483871
+    },
+    "intel": {
+      "kappa_binary": 1.0,
+      "n": 31,
+      "raw_binary": 1.0
+    },
+    "lucid": {
+      "kappa_binary": 1.0,
+      "n": 4,
+      "raw_binary": 1.0
+    },
+    "micron": {
+      "kappa_binary": 1.0,
+      "n": 31,
+      "raw_binary": 1.0
+    },
+    "microsoft": {
+      "kappa_binary": 0.9330453563714903,
+      "n": 31,
+      "raw_binary": 0.967741935483871
+    },
+    "nvidia": {
+      "kappa_binary": 0.9344608879492601,
+      "n": 31,
+      "raw_binary": 0.967741935483871
+    },
+    "oracle": {
+      "kappa_binary": 0.5833333333333334,
+      "n": 10,
+      "raw_binary": 0.8
+    },
+    "rivian": {
+      "kappa_binary": 0.8311688311688313,
+      "n": 13,
+      "raw_binary": 0.9230769230769231
+    },
+    "snowflake": {
+      "kappa_binary": 1.0,
+      "n": 5,
+      "raw_binary": 1.0
+    },
+    "tesla": {
+      "kappa_binary": 1.0,
+      "n": 31,
+      "raw_binary": 1.0
+    },
+    "tsmc": {
+      "kappa_binary": 1.0,
+      "n": 14,
+      "raw_binary": 1.0
+    }
+  },
+  "raw_binary": 0.9833333333333333,
+  "raw_binary_ci": [
+    0.9641203655690618,
+    0.9923398083088015
+  ],
+  "raw_category": 0.875
+}

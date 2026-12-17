@@ -1,0 +1,10 @@
+gates:
+  version: v2   # v1 = original rules (still selectable); v2 tuned on the dev split only
+  window_days: 7
+  lookback_grace_days: 7   # v2: RSS feeds carry items up to ~2 weeks old
+  future_slack_hours: 24
+  stale_year_tag: true
+max_failure_rate: 0.05
+min_sources_ok: 0.5
+score_chunk_size: 100
+concurrency: 4

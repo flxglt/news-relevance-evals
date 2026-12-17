@@ -1,0 +1,17 @@
+# Fictional companies only: test fixtures never carry made-up headlines about real companies.
+companies:
+  - company_id: acme
+    name: Acme Silicon
+    ticker: ACME
+    sector: semiconductors
+    profile: "Acme Silicon: fictional fabless chip designer."
+    aliases: [acme silicon]
+    cs_aliases: [Acme]
+    require_context: [chip, accelerator]
+    negative_contexts: ['acme (road runner|anvil)']
+  - company_id: nimbus
+    name: Nimbus Cloud
+    ticker: NMBS
+    sector: cloud
+    profile: "Nimbus Cloud: fictional cloud provider."
+    aliases: [nimbus cloud]

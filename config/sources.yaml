@@ -1,0 +1,51 @@
+feeds:
+  - {id: arstechnica, url: "https://feeds.arstechnica.com/arstechnica/index"}
+  - {id: techcrunch, url: "https://techcrunch.com/feed/"}
+  - {id: theverge, url: "https://www.theverge.com/rss/index.xml"}
+  - {id: cnbc_tech, url: "https://www.cnbc.com/id/19854910/device/rss/rss.html"}
+  - {id: electrek, url: "https://electrek.co/feed/"}
+  - {id: tomshardware, url: "https://www.tomshardware.com/feeds/all"}
+  - {id: dcd, url: "https://www.datacenterdynamics.com/en/rss/"}
+  - {id: eetimes, url: "https://www.eetimes.com/feed/"}
+  - {id: insideevs, url: "https://insideevs.com/rss/news/all/"}
+hn:
+  hits_per_page: 100
+  requests_per_minute: 30
+  # HN search terms per company_id (default: the company name).
+  queries:
+    nvidia: [Nvidia]
+    amd: [AMD]
+    intel: [Intel]
+    tsmc: [TSMC]
+    asml: [ASML]
+    arm: [Arm Holdings]
+    micron: [Micron]
+    microsoft: [Microsoft]
+    amazon: [Amazon, AWS]
+    oracle: [Oracle]
+    snowflake: [Snowflake]
+    cloudflare: [Cloudflare]
+    tesla: [Tesla]
+    rivian: [Rivian]
+    lucid: [Lucid Motors]
+    byd: [BYD]
+source_gate:
+  # v2: for Hacker News submissions these hosts are not denied; the title is the headline.
+  hn_title_domains: [x.com, twitter.com, youtube.com, youtu.be]
+  # Social, code-hosting and reference sites are not news publishers.
+  deny_domains:
+    - youtube.com
+    - youtu.be
+    - x.com
+    - twitter.com
+    - reddit.com
+    - github.com
+    - arxiv.org
+    - news.ycombinator.com
+    - wikipedia.org
+    - linkedin.com
+    - facebook.com
+    - stackoverflow.com
+  deny_url_patterns:
+    - '\.pdf($|\?)'
+    - '/(jobs|careers)/'

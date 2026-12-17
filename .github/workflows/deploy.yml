@@ -1,0 +1,41 @@
+name: deploy
+
+# Manual only. Demonstrates the OIDC wiring; nothing is deployed by default.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    timeout-minutes: 15
+    env:
+      AWS_REGION: us-east-1
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - name: Build Lambda package
+        run: |
+          mkdir -p dist build
+          uv export --no-dev --no-emit-project --locked -o build/requirements.txt
+          uv pip install --target build/pkg --python-platform aarch64-manylinux2014 --python-version 3.12 -r build/requirements.txt
+          cp -r src/newsrel build/pkg/newsrel
+          cp -r config prompts build/pkg/
+          (cd build/pkg && zip -qr ../../dist/lambda.zip .)
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: Update functions
+        env:
+          NAME_PREFIX: ${{ vars.NAME_PREFIX }}
+        run: |
+          for fn in ingest gate score finalize mark_failed; do
+            aws lambda update-function-code \
+              --function-name "${NAME_PREFIX}-${fn}" \
+              --zip-file fileb://dist/lambda.zip >/dev/null
+          done

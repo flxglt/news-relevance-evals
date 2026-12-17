@@ -1,0 +1,24 @@
+{
+  "hits": [
+    {
+      "objectID": "9000001",
+      "title": "Acme Silicon ships Falcon 3",
+      "url": "https://www.news.example.test/2026/12/14/acme-falcon-3/?utm_source=hn",
+      "created_at_i": 1797256800,
+      "points": 120,
+      "num_comments": 45
+    },
+    {
+      "objectID": "9000002",
+      "title": "Ask HN: Is Nimbus Cloud any good?",
+      "url": null,
+      "created_at_i": 1797343200
+    },
+    {
+      "objectID": "9000003",
+      "title": "Nimbus Cloud outage postmortem",
+      "url": "https://blog.example.test/nimbus-postmortem",
+      "created_at_i": 1797429600
+    }
+  ]
+}

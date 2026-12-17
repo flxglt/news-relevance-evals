@@ -1,0 +1,3403 @@
+{
+  "author_agreement": {
+    "kappa_binary": 0.5135,
+    "kappa_category": 0.171,
+    "n": 60,
+    "raw_binary": 0.8,
+    "raw_binary_ci": [
+      0.6822,
+      0.8817
+    ],
+    "raw_category": 0.25
+  },
+  "author_agreement_corrected": {
+    "kappa_binary": 0.6098,
+    "kappa_category": 0.212,
+    "n": 60,
+    "raw_binary": 0.85,
+    "raw_binary_ci": [
+      0.7389,
+      0.919
+    ],
+    "raw_category": 0.3
+  },
+  "deltas": [
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1937,
+        "low": -0.0251,
+        "point": 0.078
+      },
+      "f1_model_only": {
+        "high": 0.1885,
+        "low": 0.0581,
+        "point": 0.1218
+      },
+      "minuend": "sonnet-4-6",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
+    }
+  ],
+  "gate_views": [
+    {
+      "backtest": {
+        "dropped": 237,
+        "dropped_pct": 0.6583,
+        "lost": [
+          {
+            "article": {
+              "article_id": "03a3ad24f354e6fe",
+              "canonical_url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc",
+              "description": "California\u2019s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla\u2019s argument that this information is a trade secret. But Tesla doesn\u2019t have to publish anything. Nearly two years after getting a ride-hailing\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-10T17:24:38Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla loses California robotaxi secrecy fight, but the rules don\u2019t even apply to it yet",
+              "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "tesla",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "California regulator ruling rejects Tesla's trade-secret argument on robotaxi disclosure rules.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "03a3ad24f354e6fe:tesla"
+          },
+          {
+            "article": {
+              "article_id": "0743f7277f4899ce",
+              "canonical_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
+              "description": null,
+              "domain": "developers.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T18:58:34Z",
+              "source": "hn",
+              "source_ref": "50857446",
+              "title": "Clef 2",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Cloudflare developer docs page likely announcing a new product version.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "0743f7277f4899ce:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "12b7670c29fa76a8",
+              "canonical_url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
+              "description": null,
+              "domain": "techcrunch.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-15T06:10:31Z",
+              "source": "hn",
+              "source_ref": "50901512",
+              "title": "Oracle said it sold Microsoft's abandoned GPUs",
+              "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "oracle",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Title-only, ambiguous: Oracle selling GPUs Microsoft abandoned reads as a customer/supply deal.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "12b7670c29fa76a8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "15c8ea96fae173ce",
+              "canonical_url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+              "description": null,
+              "domain": "nytimes.com",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-16T00:22:37Z",
+              "source": "hn",
+              "source_ref": "50912915",
+              "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "leadership_org",
+            "company_id": "nvidia",
+            "judge_category": "leadership_org",
+            "judge_rationale": "Title-only: CEO Jensen Huang personal conduct revelation raising concerns is a leadership issue.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "15c8ea96fae173ce:nvidia"
+          },
+          {
+            "article": {
+              "article_id": "24c0e66554d90698",
+              "canonical_url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology",
+              "description": "BYD is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its latest \u201ccutting-edge\u201d technologies. Here\u2019s our first look at the new Dolphin. more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-10T22:02:18Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD is overhauling the Dolphin with \u2018cutting-edge\u2019 technology",
+              "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "byd",
+            "judge_category": "product_business",
+            "judge_rationale": "BYD refreshes Dolphin model with new tech; vehicle model update fits product_business.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "24c0e66554d90698:byd"
+          },
+          {
+            "article": {
+              "article_id": "2545352db2d5eb33",
+              "canonical_url": "https://youtube.com/watch?v=ttP8a-bwyMs",
+              "description": null,
+              "domain": "youtube.com",
+              "fetched_at": "2026-12-17T17:55:19.760354Z",
+              "published_at": "2026-12-12T18:53:49Z",
+              "source": "hn",
+              "source_ref": "50868312",
+              "title": "Introducing Powercore | Tesla Megapack",
+              "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only: Tesla introduces Powercore for Megapack, a new energy product.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "2545352db2d5eb33:tesla"
+          },
+          {
+            "article": {
+              "article_id": "29951db1a645e20c",
+              "canonical_url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+              "description": null,
+              "domain": "microsoft.com",
+              "fetched_at": "2026-12-17T17:55:07.985927Z",
+              "published_at": "2026-12-11T14:54:38Z",
+              "source": "hn",
+              "source_ref": "50853890",
+              "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519",
+              "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "other_not_relevant",
+            "judge_rationale": "Routine Microsoft security patch guidance; no relevant category fits, fails event test.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "29951db1a645e20c:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "33045bd4fe102d75",
+              "canonical_url": "https://ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+              "description": null,
+              "domain": "ft.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-16T06:22:35Z",
+              "source": "hn",
+              "source_ref": "50915677",
+              "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+              "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "oracle",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Oracle refund directly caused by tightened AI chip export rules; classify by the regulatory cause.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "33045bd4fe102d75:oracle"
+          },
+          {
+            "article": {
+              "article_id": "3b76751c7775fdb5",
+              "canonical_url": "https://bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+              "description": null,
+              "domain": "bleepingcomputer.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-16T18:24:53Z",
+              "source": "hn",
+              "source_ref": "50923645",
+              "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+              "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "other_not_relevant",
+            "judge_rationale": "Title-only, ambiguous: Oracle database vulnerability disclosure; no relevant category fits.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "3b76751c7775fdb5:oracle"
+          },
+          {
+            "article": {
+              "article_id": "4322c835ab15fb33",
+              "canonical_url": "https://twitter.com/theinformation/status/2131871749402755167",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:10.255559Z",
+              "published_at": "2026-12-13T13:30:59Z",
+              "source": "hn",
+              "source_ref": "50876188",
+              "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
+              "url": "https://twitter.com/theinformation/status/2131871749402755167"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "amazon",
+            "judge_category": "operations_supply",
+            "judge_rationale": "Title-only, ambiguous: Amazon rewriting software to Rust amid memory shortage reads as supply-driven operations change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "4322c835ab15fb33:amazon"
+          },
+          {
+            "article": {
+              "article_id": "6363bc920f6ecb5d",
+              "canonical_url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+              "description": null,
+              "domain": "techpowerup.com",
+              "fetched_at": "2026-12-17T17:54:57.908167Z",
+              "published_at": "2026-12-11T11:05:47Z",
+              "source": "hn",
+              "source_ref": "50851374",
+              "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+              "url": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "financial_results",
+            "company_id": "intel",
+            "judge_category": "financial_results",
+            "judge_rationale": "Intel guides to double-digit PC decline in 2027, an outlook disclosure.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "6363bc920f6ecb5d:intel"
+          },
+          {
+            "article": {
+              "article_id": "6e1c13041794456b",
+              "canonical_url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd",
+              "description": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use. Today we learned that Point to Point is here now, and it is really good\u2026 more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-09T16:48:51Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Rivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD",
+              "url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "rivian",
+            "judge_category": "consumer_content",
+            "judge_rationale": "Evaluative first-impression of Rivian's driver-assist software, consumer product content without business signal.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "6e1c13041794456b:rivian"
+          },
+          {
+            "article": {
+              "article_id": "76b20a45316b1548",
+              "canonical_url": "https://oracle24shell.com",
+              "description": null,
+              "domain": "oracle24shell.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-17T11:52:10Z",
+              "source": "hn",
+              "source_ref": "50934411",
+              "title": "Oracle24Shell by Xint",
+              "url": "https://oracle24shell.com/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "operations_supply",
+            "judge_rationale": "Title-only, ambiguous: likely disclosure of Oracle Database security flaw, a direct product security exposure for Oracle.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "76b20a45316b1548:oracle"
+          },
+          {
+            "article": {
+              "article_id": "78b140974ca37a56",
+              "canonical_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027",
+              "description": "BYD founder and chairman Wang Chuanfu met Hungary\u2019s new prime minister, P\u00e9ter Magyar, in Budapest on Wednesday to reaffirm the company\u2019s \u201csolid commitment\u201d to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn\u2019t have yet is production. After the\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T18:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+              "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "byd",
+            "judge_category": "operations_supply",
+            "judge_rationale": "BYD Hungary factory production slips to 2027, a factory timeline change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "78b140974ca37a56:byd"
+          },
+          {
+            "article": {
+              "article_id": "80e0ca047fef0471",
+              "canonical_url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028",
+              "description": "Today at Rivian\u2019s Autonomy Day, Rivian is taking its next big step beyond building electric trucks and SUVs. The company has unveiled the D2, a purpose-built driverless rideshare vehicle developed in partnership with Uber, with plans to put it into service in 2028. more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-09T16:50:50Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+              "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "rivian",
+            "judge_category": "product_business",
+            "judge_rationale": "Rivian unveils D2 driverless rideshare vehicle with Uber for 2028; new product roadmap.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "80e0ca047fef0471:rivian"
+          },
+          {
+            "article": {
+              "article_id": "87d64e08ad9e1ac6",
+              "canonical_url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T16:46:00Z",
+              "source": "hn",
+              "source_ref": "50855521",
+              "title": "Cloud Workload Security: A policy check before cloud changes",
+              "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare blog introduces Cloud Workload Security policy-check feature, a new product capability.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "87d64e08ad9e1ac6:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "88dd9a508520f887",
+              "canonical_url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+              "description": null,
+              "domain": "support.microsoft.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T10:03:56Z",
+              "source": "hn",
+              "source_ref": "50917281",
+              "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
+              "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Windows 11 dropping legacy BIOS boot is a platform roadmap change ending unsupported upgrades.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "88dd9a508520f887:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "9b28d66c056692a8",
+              "canonical_url": "https://tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+              "description": "Micron sells billions worth of LPDDR5X memory made on outdated process technology for Apple's modems, other devices.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T15:50:06Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+              "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "micron",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Apple to buy US-made memory from Micron; named major customer supply agreement.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "9b28d66c056692a8:micron"
+          },
+          {
+            "article": {
+              "article_id": "a31a550b7fe080ec",
+              "canonical_url": "https://blog.cloudflare.com/open-sourcing-infire",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T16:07:35Z",
+              "source": "hn",
+              "source_ref": "50854982",
+              "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+              "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare open-sources its Infire inference engine, a new product/engineering release.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "a31a550b7fe080ec:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "aaf1c15718c6b3c0",
+              "canonical_url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer",
+              "description": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla \u201cHoliday offer\u201d for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla\u2019s board is in the middle of negotiating\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-06T17:06:30Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla now markets SpaceX\u2019s Starlink to owners with a $99 Mini deal",
+              "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Tesla selling SpaceX Starlink to its owner list is a named related-party commercial arrangement, not mere consumer deal.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "aaf1c15718c6b3c0:tesla"
+          },
+          {
+            "article": {
+              "article_id": "ac76a8b6ce33d8cb",
+              "canonical_url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler",
+              "description": "Lucid flew us out to Silicon Valley to brief us on some upcoming developments and then put us into their new flagship SUV: The Gravity Grand Touring S, or GT-S. The new Supercar/SuperSUV/SuperMiniVan/SuperStationWagon has a silly amount of speed, an impressive amount of room, and a unique look that\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-07T14:00:13Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "First Drive: Lucid\u2019s 1070hp Gravity GT-S is a gorgeous supercar family hauler",
+              "url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "lucid",
+            "judge_category": "consumer_content",
+            "judge_rationale": "First-drive review of Lucid Gravity GT-S is consumer review content.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "ac76a8b6ce33d8cb:lucid"
+          },
+          {
+            "article": {
+              "article_id": "afa3a6258494d33b",
+              "canonical_url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-15T04:34:04Z",
+              "source": "hn",
+              "source_ref": "50900996",
+              "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+              "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare blog introduces Programmable Flow Protection for UDP traffic, a new product feature.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "afa3a6258494d33b:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "b019c73f8edd32f8",
+              "canonical_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+              "description": null,
+              "domain": "phoronix.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-15T02:37:39Z",
+              "source": "hn",
+              "source_ref": "50900215",
+              "title": "End of the Road for Oracle VirtualBox",
+              "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Oracle ending VirtualBox is a product discontinuation/roadmap change.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "b019c73f8edd32f8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "c1566fffb15882e9",
+              "canonical_url": "https://tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+              "description": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T11:05:00Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+              "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "micron",
+            "judge_category": "product_business",
+            "judge_rationale": "Micron named; firmware defect in its enterprise SSD line with Dell advisory has business impact, recall-like.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "c1566fffb15882e9:micron"
+          },
+          {
+            "article": {
+              "article_id": "d25009dd949340d7",
+              "canonical_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it",
+              "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It\u2019s going to be a busy one, too \u2013 because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-05T14:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
+              "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Port of Oakland confirms 300-unit Tesla Semi order, a named major customer win.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d25009dd949340d7:tesla"
+          },
+          {
+            "article": {
+              "article_id": "d37a862fc5cf5cf8",
+              "canonical_url": "https://reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035",
+              "description": null,
+              "domain": "reddit.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T19:54:12Z",
+              "source": "hn",
+              "source_ref": "50925086",
+              "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+              "url": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Microsoft extends Classic Outlook support to 2035, a product roadmap change; reddit repost.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d37a862fc5cf5cf8:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "e188c649ace586c0",
+              "canonical_url": "https://twitter.com/eastdakota/status/2131261145428435240",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T12:19:37Z",
+              "source": "hn",
+              "source_ref": "50851935",
+              "title": "Cloudflare CEO comments on Cloudflare sending C&D to a meme poster",
+              "url": "https://twitter.com/eastdakota/status/2131261145428435240"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "cloudflare",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Title-only: Cloudflare sent a cease-and-desist; CEO comments on that legal action.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "e188c649ace586c0:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "e47307d5f94fac4b",
+              "canonical_url": "https://twitter.com/Tesla_Megapack/status/2122738271256211706",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:19.760354Z",
+              "published_at": "2026-12-13T15:03:00Z",
+              "source": "hn",
+              "source_ref": "50877216",
+              "title": "Tesla Powercore",
+              "url": "https://twitter.com/Tesla_Megapack/status/2122738271256211706"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: 'Tesla Powercore' most likely a new Tesla product announcement.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "e47307d5f94fac4b:tesla"
+          },
+          {
+            "article": {
+              "article_id": "ebdc21a172165a47",
+              "canonical_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end",
+              "description": "Tesla (TSLA) stock is down roughly 10% in premarket trading after the automaker disclosed that its SpaceX merger talks are dead. The two companies\u2019 special committees couldn\u2019t agree on terms, including valuation. That\u2019s more than $150 billion of Tesla\u2019s market value gone before the opening bell on\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-07T14:27:36Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+              "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "strategy_ma",
+            "company_id": "tesla",
+            "judge_category": "strategy_ma",
+            "judge_rationale": "Stock-move headline names its cause, collapsed SpaceX merger talks; classify by cause as M&A.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ebdc21a172165a47:tesla"
+          },
+          {
+            "article": {
+              "article_id": "ed5a5f31e58794f2",
+              "canonical_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+              "description": "Elon Musk said \u201cyes\u201d at Tesla\u2019s 2026 annual shareholder meeting today when asked if HW3 owners who bought \u201cFull Self-Driving\u201d would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It\u2019s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T21:59:06Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+              "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Tesla commits to HW3 FSD transfer discount for ~4M owners; pricing policy with business impact.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ed5a5f31e58794f2:tesla"
+          },
+          {
+            "article": {
+              "article_id": "f8584d4613552151",
+              "canonical_url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+              "description": null,
+              "domain": "democrats-financialservices.house.gov",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-11T23:13:25Z",
+              "source": "hn",
+              "source_ref": "50860600",
+              "title": "Maxine Waters questions timeline on some Nvidia disclosures in SEC filings [pdf]",
+              "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "nvidia",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Congresswoman questions timeline of Nvidia SEC disclosures; regulatory scrutiny of the company.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "f8584d4613552151:nvidia"
+          },
+          {
+            "article": {
+              "article_id": "fbcf718e6085637e",
+              "canonical_url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd",
+              "description": "Tesla started pushing its \u201cFull Self-Driving\u201d software to owners in China today, selling it as \u201cTesla Assisted Driving\u201d for \u00a564,000 ($9,600). Only 10 vehicle configurations qualify, all with Tesla\u2019s AI4 computer. A China-based Tesla representative told Bloomberg the company has \u201cpartial approval\u201d\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-04T15:04:42Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla\u2019s \u2018partial\u2019 China approval: $9,600 for hands-on, older FSD v14",
+              "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "tesla",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Tesla FSD gets partial China regulatory approval and goes on sale; headline centers the approval.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "fbcf718e6085637e:tesla"
+          }
+        ],
+        "n": 360,
+        "per_gate": {
+          "date": [
+            28,
+            11
+          ],
+          "entity": [
+            208,
+            17
+          ],
+          "source": [
+            32,
+            6
+          ]
+        },
+        "relevant_lost": 32,
+        "relevant_total": 107
+      },
+      "part": "all",
+      "version": "v1"
+    },
+    {
+      "backtest": {
+        "dropped": 119,
+        "dropped_pct": 0.6611,
+        "lost": [
+          {
+            "article": {
+              "article_id": "12b7670c29fa76a8",
+              "canonical_url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
+              "description": null,
+              "domain": "techcrunch.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-15T06:10:31Z",
+              "source": "hn",
+              "source_ref": "50901512",
+              "title": "Oracle said it sold Microsoft's abandoned GPUs",
+              "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "oracle",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Title-only, ambiguous: Oracle selling GPUs Microsoft abandoned reads as a customer/supply deal.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "12b7670c29fa76a8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "15c8ea96fae173ce",
+              "canonical_url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+              "description": null,
+              "domain": "nytimes.com",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-16T00:22:37Z",
+              "source": "hn",
+              "source_ref": "50912915",
+              "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "leadership_org",
+            "company_id": "nvidia",
+            "judge_category": "leadership_org",
+            "judge_rationale": "Title-only: CEO Jensen Huang personal conduct revelation raising concerns is a leadership issue.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "15c8ea96fae173ce:nvidia"
+          },
+          {
+            "article": {
+              "article_id": "2545352db2d5eb33",
+              "canonical_url": "https://youtube.com/watch?v=ttP8a-bwyMs",
+              "description": null,
+              "domain": "youtube.com",
+              "fetched_at": "2026-12-17T17:55:19.760354Z",
+              "published_at": "2026-12-12T18:53:49Z",
+              "source": "hn",
+              "source_ref": "50868312",
+              "title": "Introducing Powercore | Tesla Megapack",
+              "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only: Tesla introduces Powercore for Megapack, a new energy product.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "2545352db2d5eb33:tesla"
+          },
+          {
+            "article": {
+              "article_id": "33045bd4fe102d75",
+              "canonical_url": "https://ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+              "description": null,
+              "domain": "ft.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-16T06:22:35Z",
+              "source": "hn",
+              "source_ref": "50915677",
+              "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+              "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "oracle",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Oracle refund directly caused by tightened AI chip export rules; classify by the regulatory cause.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "33045bd4fe102d75:oracle"
+          },
+          {
+            "article": {
+              "article_id": "4322c835ab15fb33",
+              "canonical_url": "https://twitter.com/theinformation/status/2131871749402755167",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:10.255559Z",
+              "published_at": "2026-12-13T13:30:59Z",
+              "source": "hn",
+              "source_ref": "50876188",
+              "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
+              "url": "https://twitter.com/theinformation/status/2131871749402755167"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "amazon",
+            "judge_category": "operations_supply",
+            "judge_rationale": "Title-only, ambiguous: Amazon rewriting software to Rust amid memory shortage reads as supply-driven operations change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "4322c835ab15fb33:amazon"
+          },
+          {
+            "article": {
+              "article_id": "76b20a45316b1548",
+              "canonical_url": "https://oracle24shell.com",
+              "description": null,
+              "domain": "oracle24shell.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-17T11:52:10Z",
+              "source": "hn",
+              "source_ref": "50934411",
+              "title": "Oracle24Shell by Xint",
+              "url": "https://oracle24shell.com/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "operations_supply",
+            "judge_rationale": "Title-only, ambiguous: likely disclosure of Oracle Database security flaw, a direct product security exposure for Oracle.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "76b20a45316b1548:oracle"
+          },
+          {
+            "article": {
+              "article_id": "80e0ca047fef0471",
+              "canonical_url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028",
+              "description": "Today at Rivian\u2019s Autonomy Day, Rivian is taking its next big step beyond building electric trucks and SUVs. The company has unveiled the D2, a purpose-built driverless rideshare vehicle developed in partnership with Uber, with plans to put it into service in 2028. more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-09T16:50:50Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+              "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "rivian",
+            "judge_category": "product_business",
+            "judge_rationale": "Rivian unveils D2 driverless rideshare vehicle with Uber for 2028; new product roadmap.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "80e0ca047fef0471:rivian"
+          },
+          {
+            "article": {
+              "article_id": "87d64e08ad9e1ac6",
+              "canonical_url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T16:46:00Z",
+              "source": "hn",
+              "source_ref": "50855521",
+              "title": "Cloud Workload Security: A policy check before cloud changes",
+              "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare blog introduces Cloud Workload Security policy-check feature, a new product capability.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "87d64e08ad9e1ac6:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "9b28d66c056692a8",
+              "canonical_url": "https://tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+              "description": "Micron sells billions worth of LPDDR5X memory made on outdated process technology for Apple's modems, other devices.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T15:50:06Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+              "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "micron",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Apple to buy US-made memory from Micron; named major customer supply agreement.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "9b28d66c056692a8:micron"
+          },
+          {
+            "article": {
+              "article_id": "aaf1c15718c6b3c0",
+              "canonical_url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer",
+              "description": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla \u201cHoliday offer\u201d for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla\u2019s board is in the middle of negotiating\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-06T17:06:30Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla now markets SpaceX\u2019s Starlink to owners with a $99 Mini deal",
+              "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Tesla selling SpaceX Starlink to its owner list is a named related-party commercial arrangement, not mere consumer deal.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "aaf1c15718c6b3c0:tesla"
+          },
+          {
+            "article": {
+              "article_id": "ac76a8b6ce33d8cb",
+              "canonical_url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler",
+              "description": "Lucid flew us out to Silicon Valley to brief us on some upcoming developments and then put us into their new flagship SUV: The Gravity Grand Touring S, or GT-S. The new Supercar/SuperSUV/SuperMiniVan/SuperStationWagon has a silly amount of speed, an impressive amount of room, and a unique look that\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-07T14:00:13Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "First Drive: Lucid\u2019s 1070hp Gravity GT-S is a gorgeous supercar family hauler",
+              "url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "lucid",
+            "judge_category": "consumer_content",
+            "judge_rationale": "First-drive review of Lucid Gravity GT-S is consumer review content.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "ac76a8b6ce33d8cb:lucid"
+          },
+          {
+            "article": {
+              "article_id": "afa3a6258494d33b",
+              "canonical_url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-15T04:34:04Z",
+              "source": "hn",
+              "source_ref": "50900996",
+              "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+              "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare blog introduces Programmable Flow Protection for UDP traffic, a new product feature.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "afa3a6258494d33b:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "e188c649ace586c0",
+              "canonical_url": "https://twitter.com/eastdakota/status/2131261145428435240",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T12:19:37Z",
+              "source": "hn",
+              "source_ref": "50851935",
+              "title": "Cloudflare CEO comments on Cloudflare sending C&D to a meme poster",
+              "url": "https://twitter.com/eastdakota/status/2131261145428435240"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "cloudflare",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Title-only: Cloudflare sent a cease-and-desist; CEO comments on that legal action.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "e188c649ace586c0:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "ed5a5f31e58794f2",
+              "canonical_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+              "description": "Elon Musk said \u201cyes\u201d at Tesla\u2019s 2026 annual shareholder meeting today when asked if HW3 owners who bought \u201cFull Self-Driving\u201d would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It\u2019s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T21:59:06Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+              "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Tesla commits to HW3 FSD transfer discount for ~4M owners; pricing policy with business impact.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ed5a5f31e58794f2:tesla"
+          },
+          {
+            "article": {
+              "article_id": "fbcf718e6085637e",
+              "canonical_url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd",
+              "description": "Tesla started pushing its \u201cFull Self-Driving\u201d software to owners in China today, selling it as \u201cTesla Assisted Driving\u201d for \u00a564,000 ($9,600). Only 10 vehicle configurations qualify, all with Tesla\u2019s AI4 computer. A China-based Tesla representative told Bloomberg the company has \u201cpartial approval\u201d\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-04T15:04:42Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla\u2019s \u2018partial\u2019 China approval: $9,600 for hands-on, older FSD v14",
+              "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "tesla",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Tesla FSD gets partial China regulatory approval and goes on sale; headline centers the approval.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "fbcf718e6085637e:tesla"
+          }
+        ],
+        "n": 180,
+        "per_gate": {
+          "date": [
+            12,
+            5
+          ],
+          "entity": [
+            107,
+            8
+          ],
+          "source": [
+            14,
+            3
+          ]
+        },
+        "relevant_lost": 15,
+        "relevant_total": 52
+      },
+      "part": "dev",
+      "version": "v1"
+    },
+    {
+      "backtest": {
+        "dropped": 118,
+        "dropped_pct": 0.6556,
+        "lost": [
+          {
+            "article": {
+              "article_id": "03a3ad24f354e6fe",
+              "canonical_url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc",
+              "description": "California\u2019s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla\u2019s argument that this information is a trade secret. But Tesla doesn\u2019t have to publish anything. Nearly two years after getting a ride-hailing\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-10T17:24:38Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla loses California robotaxi secrecy fight, but the rules don\u2019t even apply to it yet",
+              "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "tesla",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "California regulator ruling rejects Tesla's trade-secret argument on robotaxi disclosure rules.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "03a3ad24f354e6fe:tesla"
+          },
+          {
+            "article": {
+              "article_id": "0743f7277f4899ce",
+              "canonical_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
+              "description": null,
+              "domain": "developers.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T18:58:34Z",
+              "source": "hn",
+              "source_ref": "50857446",
+              "title": "Clef 2",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Cloudflare developer docs page likely announcing a new product version.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "0743f7277f4899ce:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "24c0e66554d90698",
+              "canonical_url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology",
+              "description": "BYD is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its latest \u201ccutting-edge\u201d technologies. Here\u2019s our first look at the new Dolphin. more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-10T22:02:18Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD is overhauling the Dolphin with \u2018cutting-edge\u2019 technology",
+              "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "byd",
+            "judge_category": "product_business",
+            "judge_rationale": "BYD refreshes Dolphin model with new tech; vehicle model update fits product_business.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "24c0e66554d90698:byd"
+          },
+          {
+            "article": {
+              "article_id": "29951db1a645e20c",
+              "canonical_url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+              "description": null,
+              "domain": "microsoft.com",
+              "fetched_at": "2026-12-17T17:55:07.985927Z",
+              "published_at": "2026-12-11T14:54:38Z",
+              "source": "hn",
+              "source_ref": "50853890",
+              "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519",
+              "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "other_not_relevant",
+            "judge_rationale": "Routine Microsoft security patch guidance; no relevant category fits, fails event test.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "29951db1a645e20c:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "3b76751c7775fdb5",
+              "canonical_url": "https://bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+              "description": null,
+              "domain": "bleepingcomputer.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-16T18:24:53Z",
+              "source": "hn",
+              "source_ref": "50923645",
+              "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+              "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "other_not_relevant",
+            "judge_rationale": "Title-only, ambiguous: Oracle database vulnerability disclosure; no relevant category fits.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "3b76751c7775fdb5:oracle"
+          },
+          {
+            "article": {
+              "article_id": "6363bc920f6ecb5d",
+              "canonical_url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+              "description": null,
+              "domain": "techpowerup.com",
+              "fetched_at": "2026-12-17T17:54:57.908167Z",
+              "published_at": "2026-12-11T11:05:47Z",
+              "source": "hn",
+              "source_ref": "50851374",
+              "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+              "url": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "financial_results",
+            "company_id": "intel",
+            "judge_category": "financial_results",
+            "judge_rationale": "Intel guides to double-digit PC decline in 2027, an outlook disclosure.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "6363bc920f6ecb5d:intel"
+          },
+          {
+            "article": {
+              "article_id": "6e1c13041794456b",
+              "canonical_url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd",
+              "description": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use. Today we learned that Point to Point is here now, and it is really good\u2026 more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-09T16:48:51Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Rivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD",
+              "url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "rivian",
+            "judge_category": "consumer_content",
+            "judge_rationale": "Evaluative first-impression of Rivian's driver-assist software, consumer product content without business signal.",
+            "label": true,
+            "label_source": "author_overridden",
+            "pair_id": "6e1c13041794456b:rivian"
+          },
+          {
+            "article": {
+              "article_id": "78b140974ca37a56",
+              "canonical_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027",
+              "description": "BYD founder and chairman Wang Chuanfu met Hungary\u2019s new prime minister, P\u00e9ter Magyar, in Budapest on Wednesday to reaffirm the company\u2019s \u201csolid commitment\u201d to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn\u2019t have yet is production. After the\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T18:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+              "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "byd",
+            "judge_category": "operations_supply",
+            "judge_rationale": "BYD Hungary factory production slips to 2027, a factory timeline change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "78b140974ca37a56:byd"
+          },
+          {
+            "article": {
+              "article_id": "88dd9a508520f887",
+              "canonical_url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+              "description": null,
+              "domain": "support.microsoft.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T10:03:56Z",
+              "source": "hn",
+              "source_ref": "50917281",
+              "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
+              "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Windows 11 dropping legacy BIOS boot is a platform roadmap change ending unsupported upgrades.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "88dd9a508520f887:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "a31a550b7fe080ec",
+              "canonical_url": "https://blog.cloudflare.com/open-sourcing-infire",
+              "description": null,
+              "domain": "blog.cloudflare.com",
+              "fetched_at": "2026-12-17T17:55:17.961050Z",
+              "published_at": "2026-12-11T16:07:35Z",
+              "source": "hn",
+              "source_ref": "50854982",
+              "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+              "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+            },
+            "author_label": null,
+            "author_note": "adjudicated A!=B",
+            "category": "product_business",
+            "company_id": "cloudflare",
+            "judge_category": "product_business",
+            "judge_rationale": "Cloudflare open-sources its Infire inference engine, a new product/engineering release.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "a31a550b7fe080ec:cloudflare"
+          },
+          {
+            "article": {
+              "article_id": "b019c73f8edd32f8",
+              "canonical_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+              "description": null,
+              "domain": "phoronix.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-15T02:37:39Z",
+              "source": "hn",
+              "source_ref": "50900215",
+              "title": "End of the Road for Oracle VirtualBox",
+              "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Oracle ending VirtualBox is a product discontinuation/roadmap change.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "b019c73f8edd32f8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "c1566fffb15882e9",
+              "canonical_url": "https://tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+              "description": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T11:05:00Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+              "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "micron",
+            "judge_category": "product_business",
+            "judge_rationale": "Micron named; firmware defect in its enterprise SSD line with Dell advisory has business impact, recall-like.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "c1566fffb15882e9:micron"
+          },
+          {
+            "article": {
+              "article_id": "d25009dd949340d7",
+              "canonical_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it",
+              "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It\u2019s going to be a busy one, too \u2013 because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-05T14:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
+              "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Port of Oakland confirms 300-unit Tesla Semi order, a named major customer win.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d25009dd949340d7:tesla"
+          },
+          {
+            "article": {
+              "article_id": "d37a862fc5cf5cf8",
+              "canonical_url": "https://reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035",
+              "description": null,
+              "domain": "reddit.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T19:54:12Z",
+              "source": "hn",
+              "source_ref": "50925086",
+              "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+              "url": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Microsoft extends Classic Outlook support to 2035, a product roadmap change; reddit repost.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d37a862fc5cf5cf8:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "e47307d5f94fac4b",
+              "canonical_url": "https://twitter.com/Tesla_Megapack/status/2122738271256211706",
+              "description": null,
+              "domain": "twitter.com",
+              "fetched_at": "2026-12-17T17:55:19.760354Z",
+              "published_at": "2026-12-13T15:03:00Z",
+              "source": "hn",
+              "source_ref": "50877216",
+              "title": "Tesla Powercore",
+              "url": "https://twitter.com/Tesla_Megapack/status/2122738271256211706"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: 'Tesla Powercore' most likely a new Tesla product announcement.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "e47307d5f94fac4b:tesla"
+          },
+          {
+            "article": {
+              "article_id": "ebdc21a172165a47",
+              "canonical_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end",
+              "description": "Tesla (TSLA) stock is down roughly 10% in premarket trading after the automaker disclosed that its SpaceX merger talks are dead. The two companies\u2019 special committees couldn\u2019t agree on terms, including valuation. That\u2019s more than $150 billion of Tesla\u2019s market value gone before the opening bell on\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-07T14:27:36Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+              "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "strategy_ma",
+            "company_id": "tesla",
+            "judge_category": "strategy_ma",
+            "judge_rationale": "Stock-move headline names its cause, collapsed SpaceX merger talks; classify by cause as M&A.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ebdc21a172165a47:tesla"
+          },
+          {
+            "article": {
+              "article_id": "f8584d4613552151",
+              "canonical_url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+              "description": null,
+              "domain": "democrats-financialservices.house.gov",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-11T23:13:25Z",
+              "source": "hn",
+              "source_ref": "50860600",
+              "title": "Maxine Waters questions timeline on some Nvidia disclosures in SEC filings [pdf]",
+              "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "nvidia",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Congresswoman questions timeline of Nvidia SEC disclosures; regulatory scrutiny of the company.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "f8584d4613552151:nvidia"
+          }
+        ],
+        "n": 180,
+        "per_gate": {
+          "date": [
+            16,
+            6
+          ],
+          "entity": [
+            101,
+            9
+          ],
+          "source": [
+            18,
+            3
+          ]
+        },
+        "relevant_lost": 17,
+        "relevant_total": 55
+      },
+      "part": "test",
+      "version": "v1"
+    },
+    {
+      "backtest": {
+        "dropped": 195,
+        "dropped_pct": 0.5417,
+        "lost": [
+          {
+            "article": {
+              "article_id": "6363bc920f6ecb5d",
+              "canonical_url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+              "description": null,
+              "domain": "techpowerup.com",
+              "fetched_at": "2026-12-17T17:54:57.908167Z",
+              "published_at": "2026-12-11T11:05:47Z",
+              "source": "hn",
+              "source_ref": "50851374",
+              "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+              "url": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "financial_results",
+            "company_id": "intel",
+            "judge_category": "financial_results",
+            "judge_rationale": "Intel guides to double-digit PC decline in 2027, an outlook disclosure.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "6363bc920f6ecb5d:intel"
+          },
+          {
+            "article": {
+              "article_id": "78b140974ca37a56",
+              "canonical_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027",
+              "description": "BYD founder and chairman Wang Chuanfu met Hungary\u2019s new prime minister, P\u00e9ter Magyar, in Budapest on Wednesday to reaffirm the company\u2019s \u201csolid commitment\u201d to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn\u2019t have yet is production. After the\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T18:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+              "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "byd",
+            "judge_category": "operations_supply",
+            "judge_rationale": "BYD Hungary factory production slips to 2027, a factory timeline change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "78b140974ca37a56:byd"
+          },
+          {
+            "article": {
+              "article_id": "b019c73f8edd32f8",
+              "canonical_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+              "description": null,
+              "domain": "phoronix.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-15T02:37:39Z",
+              "source": "hn",
+              "source_ref": "50900215",
+              "title": "End of the Road for Oracle VirtualBox",
+              "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Oracle ending VirtualBox is a product discontinuation/roadmap change.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "b019c73f8edd32f8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "c1566fffb15882e9",
+              "canonical_url": "https://tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+              "description": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T11:05:00Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+              "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "micron",
+            "judge_category": "product_business",
+            "judge_rationale": "Micron named; firmware defect in its enterprise SSD line with Dell advisory has business impact, recall-like.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "c1566fffb15882e9:micron"
+          },
+          {
+            "article": {
+              "article_id": "d25009dd949340d7",
+              "canonical_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it",
+              "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It\u2019s going to be a busy one, too \u2013 because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-05T14:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
+              "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Port of Oakland confirms 300-unit Tesla Semi order, a named major customer win.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d25009dd949340d7:tesla"
+          },
+          {
+            "article": {
+              "article_id": "d37a862fc5cf5cf8",
+              "canonical_url": "https://reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035",
+              "description": null,
+              "domain": "reddit.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T19:54:12Z",
+              "source": "hn",
+              "source_ref": "50925086",
+              "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+              "url": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Microsoft extends Classic Outlook support to 2035, a product roadmap change; reddit repost.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d37a862fc5cf5cf8:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "ed5a5f31e58794f2",
+              "canonical_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+              "description": "Elon Musk said \u201cyes\u201d at Tesla\u2019s 2026 annual shareholder meeting today when asked if HW3 owners who bought \u201cFull Self-Driving\u201d would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It\u2019s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T21:59:06Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+              "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Tesla commits to HW3 FSD transfer discount for ~4M owners; pricing policy with business impact.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ed5a5f31e58794f2:tesla"
+          },
+          {
+            "article": {
+              "article_id": "f8584d4613552151",
+              "canonical_url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+              "description": null,
+              "domain": "democrats-financialservices.house.gov",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-11T23:13:25Z",
+              "source": "hn",
+              "source_ref": "50860600",
+              "title": "Maxine Waters questions timeline on some Nvidia disclosures in SEC filings [pdf]",
+              "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "nvidia",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Congresswoman questions timeline of Nvidia SEC disclosures; regulatory scrutiny of the company.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "f8584d4613552151:nvidia"
+          }
+        ],
+        "n": 360,
+        "per_gate": {
+          "date": [
+            6,
+            2
+          ],
+          "entity": [
+            186,
+            4
+          ],
+          "source": [
+            21,
+            2
+          ]
+        },
+        "relevant_lost": 8,
+        "relevant_total": 107
+      },
+      "part": "all",
+      "version": "v2"
+    },
+    {
+      "backtest": {
+        "dropped": 97,
+        "dropped_pct": 0.5389,
+        "lost": [
+          {
+            "article": {
+              "article_id": "ed5a5f31e58794f2",
+              "canonical_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+              "description": "Elon Musk said \u201cyes\u201d at Tesla\u2019s 2026 annual shareholder meeting today when asked if HW3 owners who bought \u201cFull Self-Driving\u201d would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It\u2019s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T21:59:06Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+              "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "tesla",
+            "judge_category": "product_business",
+            "judge_rationale": "Tesla commits to HW3 FSD transfer discount for ~4M owners; pricing policy with business impact.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "ed5a5f31e58794f2:tesla"
+          }
+        ],
+        "n": 180,
+        "per_gate": {
+          "date": [
+            3,
+            1
+          ],
+          "entity": [
+            94,
+            0
+          ],
+          "source": [
+            8,
+            0
+          ]
+        },
+        "relevant_lost": 1,
+        "relevant_total": 52
+      },
+      "part": "dev",
+      "version": "v2"
+    },
+    {
+      "backtest": {
+        "dropped": 98,
+        "dropped_pct": 0.5444,
+        "lost": [
+          {
+            "article": {
+              "article_id": "6363bc920f6ecb5d",
+              "canonical_url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+              "description": null,
+              "domain": "techpowerup.com",
+              "fetched_at": "2026-12-17T17:54:57.908167Z",
+              "published_at": "2026-12-11T11:05:47Z",
+              "source": "hn",
+              "source_ref": "50851374",
+              "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+              "url": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "financial_results",
+            "company_id": "intel",
+            "judge_category": "financial_results",
+            "judge_rationale": "Intel guides to double-digit PC decline in 2027, an outlook disclosure.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "6363bc920f6ecb5d:intel"
+          },
+          {
+            "article": {
+              "article_id": "78b140974ca37a56",
+              "canonical_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027",
+              "description": "BYD founder and chairman Wang Chuanfu met Hungary\u2019s new prime minister, P\u00e9ter Magyar, in Budapest on Wednesday to reaffirm the company\u2019s \u201csolid commitment\u201d to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn\u2019t have yet is production. After the\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-03T18:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+              "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "operations_supply",
+            "company_id": "byd",
+            "judge_category": "operations_supply",
+            "judge_rationale": "BYD Hungary factory production slips to 2027, a factory timeline change.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "78b140974ca37a56:byd"
+          },
+          {
+            "article": {
+              "article_id": "b019c73f8edd32f8",
+              "canonical_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+              "description": null,
+              "domain": "phoronix.com",
+              "fetched_at": "2026-12-17T17:55:13.727769Z",
+              "published_at": "2026-12-15T02:37:39Z",
+              "source": "hn",
+              "source_ref": "50900215",
+              "title": "End of the Road for Oracle VirtualBox",
+              "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+            },
+            "author_label": true,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "oracle",
+            "judge_category": "product_business",
+            "judge_rationale": "Title-only, ambiguous: Oracle ending VirtualBox is a product discontinuation/roadmap change.",
+            "label": true,
+            "label_source": "author_confirmed",
+            "pair_id": "b019c73f8edd32f8:oracle"
+          },
+          {
+            "article": {
+              "article_id": "c1566fffb15882e9",
+              "canonical_url": "https://tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+              "description": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+              "domain": "tomshardware.com",
+              "fetched_at": "2026-12-17T17:54:50.517121Z",
+              "published_at": "2026-12-16T11:05:00Z",
+              "source": "rss",
+              "source_ref": "tomshardware",
+              "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+              "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "micron",
+            "judge_category": "product_business",
+            "judge_rationale": "Micron named; firmware defect in its enterprise SSD line with Dell advisory has business impact, recall-like.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "c1566fffb15882e9:micron"
+          },
+          {
+            "article": {
+              "article_id": "d25009dd949340d7",
+              "canonical_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it",
+              "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It\u2019s going to be a busy one, too \u2013 because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more\u2026",
+              "domain": "electrek.co",
+              "fetched_at": "2026-12-17T17:54:49.415175Z",
+              "published_at": "2026-12-05T14:31:39Z",
+              "source": "rss",
+              "source_ref": "electrek",
+              "title": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
+              "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "partnership_customer",
+            "company_id": "tesla",
+            "judge_category": "partnership_customer",
+            "judge_rationale": "Port of Oakland confirms 300-unit Tesla Semi order, a named major customer win.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d25009dd949340d7:tesla"
+          },
+          {
+            "article": {
+              "article_id": "d37a862fc5cf5cf8",
+              "canonical_url": "https://reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035",
+              "description": null,
+              "domain": "reddit.com",
+              "fetched_at": "2026-12-17T17:55:06.082312Z",
+              "published_at": "2026-12-16T19:54:12Z",
+              "source": "hn",
+              "source_ref": "50925086",
+              "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+              "url": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "product_business",
+            "company_id": "microsoft",
+            "judge_category": "product_business",
+            "judge_rationale": "Microsoft extends Classic Outlook support to 2035, a product roadmap change; reddit repost.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "d37a862fc5cf5cf8:microsoft"
+          },
+          {
+            "article": {
+              "article_id": "f8584d4613552151",
+              "canonical_url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+              "description": null,
+              "domain": "democrats-financialservices.house.gov",
+              "fetched_at": "2026-12-17T17:54:53.909234Z",
+              "published_at": "2026-12-11T23:13:25Z",
+              "source": "hn",
+              "source_ref": "50860600",
+              "title": "Maxine Waters questions timeline on some Nvidia disclosures in SEC filings [pdf]",
+              "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+            },
+            "author_label": null,
+            "author_note": null,
+            "category": "legal_regulatory",
+            "company_id": "nvidia",
+            "judge_category": "legal_regulatory",
+            "judge_rationale": "Congresswoman questions timeline of Nvidia SEC disclosures; regulatory scrutiny of the company.",
+            "label": true,
+            "label_source": "judge",
+            "pair_id": "f8584d4613552151:nvidia"
+          }
+        ],
+        "n": 180,
+        "per_gate": {
+          "date": [
+            3,
+            1
+          ],
+          "entity": [
+            92,
+            4
+          ],
+          "source": [
+            13,
+            2
+          ]
+        },
+        "relevant_lost": 7,
+        "relevant_total": 55
+      },
+      "part": "test",
+      "version": "v2"
+    }
+  ],
+  "gates": {
+    "dropped": 195,
+    "dropped_pct": 0.5417,
+    "lost": [
+      {
+        "article": {
+          "article_id": "6363bc920f6ecb5d",
+          "canonical_url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+          "description": null,
+          "domain": "techpowerup.com",
+          "fetched_at": "2026-12-17T17:54:57.908167Z",
+          "published_at": "2026-12-11T11:05:47Z",
+          "source": "hn",
+          "source_ref": "50851374",
+          "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+          "url": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "financial_results",
+        "company_id": "intel",
+        "judge_category": "financial_results",
+        "judge_rationale": "Intel guides to double-digit PC decline in 2027, an outlook disclosure.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "6363bc920f6ecb5d:intel"
+      },
+      {
+        "article": {
+          "article_id": "78b140974ca37a56",
+          "canonical_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027",
+          "description": "BYD founder and chairman Wang Chuanfu met Hungary\u2019s new prime minister, P\u00e9ter Magyar, in Budapest on Wednesday to reaffirm the company\u2019s \u201csolid commitment\u201d to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn\u2019t have yet is production. After the\u2026",
+          "domain": "electrek.co",
+          "fetched_at": "2026-12-17T17:54:49.415175Z",
+          "published_at": "2026-12-03T18:31:39Z",
+          "source": "rss",
+          "source_ref": "electrek",
+          "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+          "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "operations_supply",
+        "company_id": "byd",
+        "judge_category": "operations_supply",
+        "judge_rationale": "BYD Hungary factory production slips to 2027, a factory timeline change.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "78b140974ca37a56:byd"
+      },
+      {
+        "article": {
+          "article_id": "b019c73f8edd32f8",
+          "canonical_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+          "description": null,
+          "domain": "phoronix.com",
+          "fetched_at": "2026-12-17T17:55:13.727769Z",
+          "published_at": "2026-12-15T02:37:39Z",
+          "source": "hn",
+          "source_ref": "50900215",
+          "title": "End of the Road for Oracle VirtualBox",
+          "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+        },
+        "author_label": true,
+        "author_note": null,
+        "category": "product_business",
+        "company_id": "oracle",
+        "judge_category": "product_business",
+        "judge_rationale": "Title-only, ambiguous: Oracle ending VirtualBox is a product discontinuation/roadmap change.",
+        "label": true,
+        "label_source": "author_confirmed",
+        "pair_id": "b019c73f8edd32f8:oracle"
+      },
+      {
+        "article": {
+          "article_id": "c1566fffb15882e9",
+          "canonical_url": "https://tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+          "description": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+          "domain": "tomshardware.com",
+          "fetched_at": "2026-12-17T17:54:50.517121Z",
+          "published_at": "2026-12-16T11:05:00Z",
+          "source": "rss",
+          "source_ref": "tomshardware",
+          "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+          "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "product_business",
+        "company_id": "micron",
+        "judge_category": "product_business",
+        "judge_rationale": "Micron named; firmware defect in its enterprise SSD line with Dell advisory has business impact, recall-like.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "c1566fffb15882e9:micron"
+      },
+      {
+        "article": {
+          "article_id": "d25009dd949340d7",
+          "canonical_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it",
+          "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It\u2019s going to be a busy one, too \u2013 because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more\u2026",
+          "domain": "electrek.co",
+          "fetched_at": "2026-12-17T17:54:49.415175Z",
+          "published_at": "2026-12-05T14:31:39Z",
+          "source": "rss",
+          "source_ref": "electrek",
+          "title": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
+          "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "partnership_customer",
+        "company_id": "tesla",
+        "judge_category": "partnership_customer",
+        "judge_rationale": "Port of Oakland confirms 300-unit Tesla Semi order, a named major customer win.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "d25009dd949340d7:tesla"
+      },
+      {
+        "article": {
+          "article_id": "d37a862fc5cf5cf8",
+          "canonical_url": "https://reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035",
+          "description": null,
+          "domain": "reddit.com",
+          "fetched_at": "2026-12-17T17:55:06.082312Z",
+          "published_at": "2026-12-16T19:54:12Z",
+          "source": "hn",
+          "source_ref": "50925086",
+          "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+          "url": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "product_business",
+        "company_id": "microsoft",
+        "judge_category": "product_business",
+        "judge_rationale": "Microsoft extends Classic Outlook support to 2035, a product roadmap change; reddit repost.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "d37a862fc5cf5cf8:microsoft"
+      },
+      {
+        "article": {
+          "article_id": "ed5a5f31e58794f2",
+          "canonical_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+          "description": "Elon Musk said \u201cyes\u201d at Tesla\u2019s 2026 annual shareholder meeting today when asked if HW3 owners who bought \u201cFull Self-Driving\u201d would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It\u2019s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since\u2026",
+          "domain": "electrek.co",
+          "fetched_at": "2026-12-17T17:54:49.415175Z",
+          "published_at": "2026-12-03T21:59:06Z",
+          "source": "rss",
+          "source_ref": "electrek",
+          "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+          "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "product_business",
+        "company_id": "tesla",
+        "judge_category": "product_business",
+        "judge_rationale": "Tesla commits to HW3 FSD transfer discount for ~4M owners; pricing policy with business impact.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "ed5a5f31e58794f2:tesla"
+      },
+      {
+        "article": {
+          "article_id": "f8584d4613552151",
+          "canonical_url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+          "description": null,
+          "domain": "democrats-financialservices.house.gov",
+          "fetched_at": "2026-12-17T17:54:53.909234Z",
+          "published_at": "2026-12-11T23:13:25Z",
+          "source": "hn",
+          "source_ref": "50860600",
+          "title": "Maxine Waters questions timeline on some Nvidia disclosures in SEC filings [pdf]",
+          "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+        },
+        "author_label": null,
+        "author_note": null,
+        "category": "legal_regulatory",
+        "company_id": "nvidia",
+        "judge_category": "legal_regulatory",
+        "judge_rationale": "Congresswoman questions timeline of Nvidia SEC disclosures; regulatory scrutiny of the company.",
+        "label": true,
+        "label_source": "judge",
+        "pair_id": "f8584d4613552151:nvidia"
+      }
+    ],
+    "n": 360,
+    "per_gate": {
+      "date": [
+        6,
+        2
+      ],
+      "entity": [
+        186,
+        4
+      ],
+      "source": [
+        21,
+        2
+      ]
+    },
+    "relevant_lost": 8,
+    "relevant_total": 107
+  },
+  "gates_version": "v2",
+  "labeler_agreement": {
+    "kappa_binary": 0.959,
+    "kappa_category": 0.8439,
+    "n": 360,
+    "n_binary_disagreements": 6,
+    "per_company": {
+      "amazon": {
+        "kappa_binary": 1.0,
+        "n": 31,
+        "raw_binary": 1.0
+      },
+      "amd": {
+        "kappa_binary": 1.0,
+        "n": 32,
+        "raw_binary": 1.0
+      },
+      "arm": {
+        "kappa_binary": 1.0,
+        "n": 23,
+        "raw_binary": 1.0
+      },
+      "asml": {
+        "kappa_binary": 1.0,
+        "n": 11,
+        "raw_binary": 1.0
+      },
+      "byd": {
+        "kappa_binary": 1.0,
+        "n": 31,
+        "raw_binary": 1.0
+      },
+      "cloudflare": {
+        "kappa_binary": 0.931,
+        "n": 31,
+        "raw_binary": 0.9677
+      },
+      "intel": {
+        "kappa_binary": 1.0,
+        "n": 31,
+        "raw_binary": 1.0
+      },
+      "lucid": {
+        "kappa_binary": 1.0,
+        "n": 4,
+        "raw_binary": 1.0
+      },
+      "micron": {
+        "kappa_binary": 1.0,
+        "n": 31,
+        "raw_binary": 1.0
+      },
+      "microsoft": {
+        "kappa_binary": 0.933,
+        "n": 31,
+        "raw_binary": 0.9677
+      },
+      "nvidia": {
+        "kappa_binary": 0.9345,
+        "n": 31,
+        "raw_binary": 0.9677
+      },
+      "oracle": {
+        "kappa_binary": 0.5833,
+        "n": 10,
+        "raw_binary": 0.8
+      },
+      "rivian": {
+        "kappa_binary": 0.8312,
+        "n": 13,
+        "raw_binary": 0.9231
+      },
+      "snowflake": {
+        "kappa_binary": 1.0,
+        "n": 5,
+        "raw_binary": 1.0
+      },
+      "tesla": {
+        "kappa_binary": 1.0,
+        "n": 31,
+        "raw_binary": 1.0
+      },
+      "tsmc": {
+        "kappa_binary": 1.0,
+        "n": 14,
+        "raw_binary": 1.0
+      }
+    },
+    "raw_binary": 0.9833,
+    "raw_binary_ci": [
+      0.9641,
+      0.9923
+    ],
+    "raw_category": 0.875
+  },
+  "models": [
+    {
+      "alias": "haiku-4-5",
+      "author_subset": {
+        "f1": {
+          "high": 0.88,
+          "low": 0.48,
+          "point": 0.7143
+        },
+        "fn": 7,
+        "fp": 1,
+        "n": 60,
+        "precision": {
+          "high": 1.0,
+          "low": 0.6923,
+          "point": 0.9091
+        },
+        "recall": {
+          "high": 0.8235,
+          "low": 0.3529,
+          "point": 0.5882
+        },
+        "tn": 42,
+        "tp": 10,
+        "undefined": false
+      },
+      "cost_per_1k_usd": 3.8096,
+      "cost_per_run_usd": 1.181,
+      "end_to_end": {
+        "f1": {
+          "high": 0.7385,
+          "low": 0.5789,
+          "point": 0.6627
+        },
+        "fn": 51,
+        "fp": 6,
+        "n": 360,
+        "precision": {
+          "high": 0.9701,
+          "low": 0.8226,
+          "point": 0.9032
+        },
+        "recall": {
+          "high": 0.6162,
+          "low": 0.4341,
+          "point": 0.5234
+        },
+        "tn": 247,
+        "tp": 56,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 4,
+            "byd": 3,
+            "cloudflare": 9,
+            "intel": 1,
+            "lucid": 1,
+            "micron": 1,
+            "microsoft": 6,
+            "nvidia": 9,
+            "oracle": 3,
+            "rivian": 2,
+            "tesla": 6
+          },
+          "by_gold_category": {
+            "financial_results": 1,
+            "leadership_org": 4,
+            "legal_regulatory": 8,
+            "operations_supply": 2,
+            "partnership_customer": 2,
+            "product_business": 24,
+            "strategy_ma": 4
+          },
+          "by_has_description": {
+            "no": 32,
+            "yes": 13
+          },
+          "by_source": {
+            "hn": 32,
+            "rss": 13
+          }
+        },
+        "fn_fail_closed": 1,
+        "fn_total": 45,
+        "fp": {
+          "by_company": {
+            "intel": 3,
+            "micron": 1,
+            "microsoft": 1,
+            "nvidia": 2,
+            "tesla": 1
+          },
+          "by_gold_category": {
+            "consumer_content": 1,
+            "market_commentary": 1,
+            "opinion_no_news": 2,
+            "other_not_relevant": 2,
+            "passing_mention": 1,
+            "stale_rehash": 1
+          },
+          "by_has_description": {
+            "no": 5,
+            "yes": 3
+          },
+          "by_source": {
+            "hn": 5,
+            "rss": 3
+          }
+        },
+        "fp_total": 8,
+        "n_scored": 359,
+        "n_unscored": 1,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "consumer_content",
+            "rationale": "Free utility for video enhancement is consumer product content, not business news affecting NVIDIA.",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "0743f7277f4899ce:cloudflare",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Title-only, ambiguous; headline alone insufficient to identify specific business event.",
+            "source": "hn",
+            "title": "Clef 2"
+          },
+          {
+            "company_id": "rivian",
+            "gold_category": "product_business",
+            "pair_id": "0f22736b990a05ab:rivian",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Title-only, ambiguous. No description; headline alone insufficient to establish specific event or business impact.",
+            "source": "hn",
+            "title": "Rivian Autonomy and AI Day 2026"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "partnership_customer",
+            "pair_id": "108e5fbac7b03522:amazon",
+            "predicted_category": "consumer_content",
+            "rationale": "Game delivery is consumer content; no business impact on Amazon disclosed in headline or metadata.",
+            "source": "hn",
+            "title": "Amazon CloudFront Helped Deliver Grand Theft Auto VI to Players"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "partnership_customer",
+            "pair_id": "12b7670c29fa76a8:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Title-only, ambiguous phrasing about GPU transaction lacks sufficient detail on materiality or business impact.",
+            "source": "hn",
+            "title": "Oracle said it sold Microsoft's abandoned GPUs"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "wrong_entity",
+            "rationale": "Headline concerns Jensen Huang's personal conduct unrelated to NVIDIA business operations or governance.",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "operations_supply",
+            "pair_id": "16f0ab5c3f4346e8:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "Nvidia is named but not the subject; article is about cargo theft and law enforcement action, not a company development.",
+            "source": "rss",
+            "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "legal_regulatory",
+            "pair_id": "1e9ecacea6772368:oracle",
+            "predicted_category": "opinion_no_news",
+            "rationale": "Title-only, ambiguous; no description clarifies whether this reports a new company-specific event or speculative criticism.",
+            "source": "hn",
+            "title": "Ellison blames hospital differences as lawmakers grill Oracle"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "microsoft",
+            "gold_category": "consumer_content",
+            "pair_id": "45285bd661254576:microsoft",
+            "predicted_category": "operations_supply",
+            "rationale": "Microsoft reports Windows update failures requiring reinstallation, an operational issue affecting users and system stability.",
+            "source": "hn",
+            "title": "Microsoft: Users may need to reinstall Windows to fix update failures"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "opinion_no_news",
+            "pair_id": "59bd19eefa1ad08d:intel",
+            "predicted_category": "product_business",
+            "rationale": "Leaked product specification for upcoming Intel Nova Lake CPU with new cache architecture signals roadmap progress.",
+            "source": "rss",
+            "title": "Leaked Intel Nova Lake \u2018die shot\u2019 shows off massive 144 MB game-boosting L3 cache"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "opinion_no_news",
+            "pair_id": "83c889d3c912283d:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "Commerce Secretary testifies on NVIDIA scandal; Senate questions delay in blacklisting Megaspeed by four agencies.",
+            "source": "rss",
+            "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019"
+          },
+          {
+            "company_id": "micron",
+            "gold_category": "market_commentary",
+            "pair_id": "9a296b6f43b8d160:micron",
+            "predicted_category": "partnership_customer",
+            "rationale": "Headline explicitly names Apple as a major customer win (\"big Apple memory deal\"), signaling a named partnership material to the business.",
+            "source": "rss",
+            "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "other_not_relevant",
+            "pair_id": "ac3741bc970e9278:intel",
+            "predicted_category": "product_business",
+            "rationale": "Intel contributes security feature support to KVM hypervisor, a software product development with business impact.",
+            "source": "hn",
+            "title": "Intel Contributes Linear Address Space Separation \"Lass\" Support to KVM"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "passing_mention",
+            "pair_id": "c9034a82157a12cd:intel",
+            "predicted_category": "product_business",
+            "rationale": "Intel unveils Germanium Nanoribbon technology, a core semiconductor process development.",
+            "source": "hn",
+            "title": "IEDM 2026 Unveils TSMC A14, Intel Germanium Nanoribbon and Quantum Focus"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "stale_rehash",
+            "pair_id": "ee9be2052e50fbc8:nvidia",
+            "predicted_category": "partnership_customer",
+            "rationale": "Major customer win: Chinese firms place $35B worth of Nvidia chip orders, a significant named deal.",
+            "source": "hn",
+            "title": "ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "other_not_relevant",
+            "pair_id": "ef2e1c20af460a0e:tesla",
+            "predicted_category": "product_business",
+            "rationale": "Headline indicates insurance pricing based on Tesla software versions; suggests product/software impact on Tesla's business model and risk profile.",
+            "source": "hn",
+            "title": "Insurers Pricing Tesla Miles by Software Version"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0028,
+      "latency_p50_ms": 1025.5,
+      "latency_p95_ms": 2839.25,
+      "model_only": {
+        "f1": {
+          "high": 0.7739,
+          "low": 0.6207,
+          "point": 0.7006
+        },
+        "fn": 45,
+        "fp": 8,
+        "n": 360,
+        "precision": {
+          "high": 0.9565,
+          "low": 0.8036,
+          "point": 0.8857
+        },
+        "recall": {
+          "high": 0.6699,
+          "low": 0.4874,
+          "point": 0.5794
+        },
+        "tn": 245,
+        "tp": 62,
+        "undefined": false
+      },
+      "n_failed": 1,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 1,
+        "ok": 359,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6596,
+              "low": 0.4852,
+              "point": 0.5786
+            },
+            "fn": 61,
+            "fp": 6,
+            "n": 360,
+            "precision": {
+              "high": 0.9649,
+              "low": 0.7907,
+              "point": 0.8846
+            },
+            "recall": {
+              "high": 0.5208,
+              "low": 0.3396,
+              "point": 0.4299
+            },
+            "tn": 247,
+            "tp": 46,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7385,
+              "low": 0.5789,
+              "point": 0.6627
+            },
+            "fn": 51,
+            "fp": 6,
+            "n": 360,
+            "precision": {
+              "high": 0.9701,
+              "low": 0.8226,
+              "point": 0.9032
+            },
+            "recall": {
+              "high": 0.6162,
+              "low": 0.4341,
+              "point": 0.5234
+            },
+            "tn": 247,
+            "tp": 56,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.789,
+              "low": 0.5538,
+              "point": 0.6824
+            },
+            "fn": 23,
+            "fp": 4,
+            "n": 180,
+            "precision": {
+              "high": 0.973,
+              "low": 0.7632,
+              "point": 0.8788
+            },
+            "recall": {
+              "high": 0.6897,
+              "low": 0.42,
+              "point": 0.5577
+            },
+            "tn": 124,
+            "tp": 29,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7073,
+              "low": 0.4545,
+              "point": 0.5897
+            },
+            "fn": 29,
+            "fp": 3,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.75,
+              "point": 0.8846
+            },
+            "recall": {
+              "high": 0.58,
+              "low": 0.3095,
+              "point": 0.4423
+            },
+            "tn": 125,
+            "tp": 23,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7848,
+              "low": 0.55,
+              "point": 0.6747
+            },
+            "fn": 24,
+            "fp": 3,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.7895,
+              "point": 0.9032
+            },
+            "recall": {
+              "high": 0.6735,
+              "low": 0.4038,
+              "point": 0.5385
+            },
+            "tn": 125,
+            "tp": 28,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8142,
+              "low": 0.6027,
+              "point": 0.7174
+            },
+            "fn": 22,
+            "fp": 4,
+            "n": 180,
+            "precision": {
+              "high": 0.9756,
+              "low": 0.7778,
+              "point": 0.8919
+            },
+            "recall": {
+              "high": 0.7209,
+              "low": 0.4694,
+              "point": 0.6
+            },
+            "tn": 121,
+            "tp": 33,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6824,
+              "low": 0.4308,
+              "point": 0.5679
+            },
+            "fn": 32,
+            "fp": 3,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.75,
+              "point": 0.8846
+            },
+            "recall": {
+              "high": 0.5424,
+              "low": 0.2885,
+              "point": 0.4182
+            },
+            "tn": 122,
+            "tp": 23,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7579,
+              "low": 0.5217,
+              "point": 0.6512
+            },
+            "fn": 27,
+            "fp": 3,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.7857,
+              "point": 0.9032
+            },
+            "recall": {
+              "high": 0.64,
+              "low": 0.377,
+              "point": 0.5091
+            },
+            "tn": 122,
+            "tp": 28,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "sonnet-4-6",
+      "author_subset": {
+        "f1": {
+          "high": 0.9091,
+          "low": 0.5455,
+          "point": 0.7586
+        },
+        "fn": 6,
+        "fp": 1,
+        "n": 60,
+        "precision": {
+          "high": 1.0,
+          "low": 0.7143,
+          "point": 0.9167
+        },
+        "recall": {
+          "high": 0.8696,
+          "low": 0.4118,
+          "point": 0.6471
+        },
+        "tn": 42,
+        "tp": 11,
+        "undefined": false
+      },
+      "cost_per_1k_usd": 3.9069,
+      "cost_per_run_usd": 1.2111,
+      "end_to_end": {
+        "f1": {
+          "high": 0.841,
+          "low": 0.7151,
+          "point": 0.7831
+        },
+        "fn": 33,
+        "fp": 8,
+        "n": 360,
+        "precision": {
+          "high": 0.9615,
+          "low": 0.8353,
+          "point": 0.9024
+        },
+        "recall": {
+          "high": 0.7757,
+          "low": 0.604,
+          "point": 0.6916
+        },
+        "tn": 245,
+        "tp": 74,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 1,
+            "byd": 4,
+            "cloudflare": 6,
+            "intel": 1,
+            "lucid": 1,
+            "microsoft": 2,
+            "nvidia": 6,
+            "oracle": 1,
+            "tesla": 4
+          },
+          "by_gold_category": {
+            "financial_results": 1,
+            "leadership_org": 3,
+            "legal_regulatory": 3,
+            "operations_supply": 1,
+            "partnership_customer": 1,
+            "product_business": 17
+          },
+          "by_has_description": {
+            "no": 16,
+            "yes": 10
+          },
+          "by_source": {
+            "hn": 16,
+            "rss": 10
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 26,
+        "fp": {
+          "by_company": {
+            "intel": 1,
+            "micron": 1,
+            "nvidia": 3,
+            "tesla": 3,
+            "tsmc": 1
+          },
+          "by_gold_category": {
+            "market_commentary": 1,
+            "opinion_no_news": 4,
+            "other_not_relevant": 1,
+            "passing_mention": 2,
+            "stale_rehash": 1
+          },
+          "by_has_description": {
+            "no": 4,
+            "yes": 5
+          },
+          "by_source": {
+            "hn": 4,
+            "rss": 5
+          }
+        },
+        "fp_total": 9,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "consumer_content",
+            "rationale": "Article is a consumer-facing how-to/review of a free third-party utility using NVIDIA's SDK, not a company-specific business event.",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "0743f7277f4899ce:cloudflare",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Title-only, ambiguous; no describable business event, likely developer docs or tool release with insufficient metadata.",
+            "source": "hn",
+            "title": "Clef 2"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "partnership_customer",
+            "pair_id": "108e5fbac7b03522:amazon",
+            "predicted_category": "consumer_content",
+            "rationale": "Amazon CloudFront is featured delivering a consumer game launch; this is consumer/product content without a clear business deal or contract announcement.",
+            "source": "hn",
+            "title": "Amazon CloudFront Helped Deliver Grand Theft Auto VI to Players"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Headline appears fabricated/sensational personal content about an individual, not a company-specific business event; no reported corporate development.",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "product_business",
+            "pair_id": "24c0e66554d90698:byd",
+            "predicted_category": "consumer_content",
+            "rationale": "BYD is the principal subject and the article covers a product update/refresh of the Dolphin model, which is product news aimed at consumers.",
+            "source": "rss",
+            "title": "BYD is overhauling the Dolphin with \u2018cutting-edge\u2019 technology"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "product_business",
+            "pair_id": "29b701f18fc5bfe1:byd",
+            "predicted_category": "consumer_content",
+            "rationale": "Article is a consumer-oriented product review/feature of BYD's Qin Plus EV, with no clear business impact signal.",
+            "source": "rss",
+            "title": "BYD\u2019s new Qin Plus EV is bigger, offers more range, and still starts at $15,000"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "legal_regulatory",
+            "pair_id": "3072b29a16d30201:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "Article is about Lutnick's testimony on chip export controls broadly; Nvidia is not the principal subject, just named in headline.",
+            "source": "rss",
+            "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "product_business",
+            "pair_id": "3bcc226cb295f53e:byd",
+            "predicted_category": "consumer_content",
+            "rationale": "Article is a consumer-facing product review/comparison of BYD's SUV, not a business-impact event.",
+            "source": "rss",
+            "title": "BYD\u2019s new SUV looks like a Defender, but it\u2019s cheaper with more power and EV range"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2f401d812eb6c4f7:nvidia",
+            "predicted_category": "leadership_org",
+            "rationale": "Description mentions government involvement in Nvidia and Jensen Huang's reinstatement as a named company-specific development under scrutiny.",
+            "source": "rss",
+            "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "3107fa80529611a7:tesla",
+            "predicted_category": "strategy_ma",
+            "rationale": "Tesla shut down Dojo in August 2025, failing to deliver promised AWS-style compute business \u2014 a named strategic outcome for Tesla.",
+            "source": "rss",
+            "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "38a899336c1baf23:tesla",
+            "predicted_category": "strategy_ma",
+            "rationale": "Headline signals a major strategic shift for Tesla away from the car business, with description supporting company-specific strategy analysis.",
+            "source": "rss",
+            "title": "Tesla spent 2026 quietly quitting the car business"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "opinion_no_news",
+            "pair_id": "83c889d3c912283d:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "Senate inquiry into an \"Nvidia scandal\" involving Commerce's delay blacklisting Megaspeed directly names Nvidia as a principal subject in a legal/regulatory context.",
+            "source": "rss",
+            "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019"
+          },
+          {
+            "company_id": "micron",
+            "gold_category": "market_commentary",
+            "pair_id": "9a296b6f43b8d160:micron",
+            "predicted_category": "financial_results",
+            "rationale": "Description references a named Apple memory deal and upcoming earnings as key events for Micron.",
+            "source": "rss",
+            "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "other_not_relevant",
+            "pair_id": "ac3741bc970e9278:intel",
+            "predicted_category": "product_business",
+            "rationale": "Intel contributing LASS support to KVM is a technical/product development event with Intel as the principal subject.",
+            "source": "hn",
+            "title": "Intel Contributes Linear Address Space Separation \"Lass\" Support to KVM"
+          },
+          {
+            "company_id": "tsmc",
+            "gold_category": "passing_mention",
+            "pair_id": "c9034a82157a12cd:tsmc",
+            "predicted_category": "product_business",
+            "rationale": "TSMC A14 process node is unveiled at IEDM 2026, a new named technology development directly about TSMC.",
+            "source": "hn",
+            "title": "IEDM 2026 Unveils TSMC A14, Intel Germanium Nanoribbon and Quantum Focus"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "stale_rehash",
+            "pair_id": "ee9be2052e50fbc8:nvidia",
+            "predicted_category": "partnership_customer",
+            "rationale": "ByteDance, Alibaba, and Tencent placing $35B in chip orders directly names Nvidia as principal subject of a major customer deal.",
+            "source": "hn",
+            "title": "ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "latency_p50_ms": 1367.5,
+      "latency_p95_ms": 2049.25,
+      "model_only": {
+        "f1": {
+          "high": 0.8743,
+          "low": 0.76,
+          "point": 0.8223
+        },
+        "fn": 26,
+        "fp": 9,
+        "n": 360,
+        "precision": {
+          "high": 0.9574,
+          "low": 0.8333,
+          "point": 0.9
+        },
+        "recall": {
+          "high": 0.8365,
+          "low": 0.6727,
+          "point": 0.757
+        },
+        "tn": 244,
+        "tp": 81,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7475,
+              "low": 0.5938,
+              "point": 0.6782
+            },
+            "fn": 48,
+            "fp": 8,
+            "n": 360,
+            "precision": {
+              "high": 0.9524,
+              "low": 0.8,
+              "point": 0.8806
+            },
+            "recall": {
+              "high": 0.64,
+              "low": 0.4563,
+              "point": 0.5514
+            },
+            "tn": 245,
+            "tp": 59,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.841,
+              "low": 0.7151,
+              "point": 0.7831
+            },
+            "fn": 33,
+            "fp": 8,
+            "n": 360,
+            "precision": {
+              "high": 0.9615,
+              "low": 0.8353,
+              "point": 0.9024
+            },
+            "recall": {
+              "high": 0.7757,
+              "low": 0.604,
+              "point": 0.6916
+            },
+            "tn": 245,
+            "tp": 74,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9136,
+              "low": 0.7527,
+              "point": 0.8421
+            },
+            "fn": 12,
+            "fp": 3,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.8462,
+              "point": 0.9302
+            },
+            "recall": {
+              "high": 0.8793,
+              "low": 0.6471,
+              "point": 0.7692
+            },
+            "tn": 125,
+            "tp": 40,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8158,
+              "low": 0.5938,
+              "point": 0.7143
+            },
+            "fn": 22,
+            "fp": 2,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.8438,
+              "point": 0.9375
+            },
+            "recall": {
+              "high": 0.7091,
+              "low": 0.4423,
+              "point": 0.5769
+            },
+            "tn": 126,
+            "tp": 30,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9091,
+              "low": 0.7475,
+              "point": 0.8387
+            },
+            "fn": 13,
+            "fp": 2,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.875,
+              "point": 0.9512
+            },
+            "recall": {
+              "high": 0.8649,
+              "low": 0.6275,
+              "point": 0.75
+            },
+            "tn": 126,
+            "tp": 39,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8807,
+              "low": 0.7126,
+              "point": 0.8039
+            },
+            "fn": 14,
+            "fp": 6,
+            "n": 180,
+            "precision": {
+              "high": 0.9592,
+              "low": 0.7727,
+              "point": 0.8723
+            },
+            "recall": {
+              "high": 0.8525,
+              "low": 0.6216,
+              "point": 0.7455
+            },
+            "tn": 119,
+            "tp": 41,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.75,
+              "low": 0.5227,
+              "point": 0.6444
+            },
+            "fn": 26,
+            "fp": 6,
+            "n": 180,
+            "precision": {
+              "high": 0.9429,
+              "low": 0.697,
+              "point": 0.8286
+            },
+            "recall": {
+              "high": 0.66,
+              "low": 0.3962,
+              "point": 0.5273
+            },
+            "tn": 119,
+            "tp": 29,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8235,
+              "low": 0.6136,
+              "point": 0.7292
+            },
+            "fn": 20,
+            "fp": 6,
+            "n": 180,
+            "precision": {
+              "high": 0.9535,
+              "low": 0.74,
+              "point": 0.8537
+            },
+            "recall": {
+              "high": 0.7647,
+              "low": 0.5,
+              "point": 0.6364
+            },
+            "tn": 119,
+            "tp": 35,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    }
+  ],
+  "n_author_corrections": 5,
+  "n_author_labeled": 60,
+  "n_golden": 360,
+  "n_relevant": 107,
+  "prompt_version": "f3302713",
+  "run_pairs": 310,
+  "run_pairs_basis": "the 822 candidate pairs of the committed snapshot that pass gates v2",
+  "snapshot_gate_drop_pct": 0.6229,
+  "snapshot_gates": [
+    {
+      "drop_pct": 0.7141,
+      "passed": 235,
+      "total": 822,
+      "version": "v1"
+    },
+    {
+      "drop_pct": 0.6229,
+      "passed": 310,
+      "total": 822,
+      "version": "v2"
+    }
+  ],
+  "split_counts": {
+    "dev": 180,
+    "test": 180
+  },
+  "synthetic": false
+}

@@ -1,0 +1,63 @@
+# Model aliases -> Bedrock inference profiles, request params, pricing and spend caps.
+# Profile ids are config, never code. No account ids or profile names belong in this file.
+pricing_as_of: "2026-12-17"
+# Both rows: AWS Price List API (AmazonBedrockFoundationModels, us-east-1, us. geo profiles), queried 2026-12-17.
+pricing_source: "AWS Price List API, AmazonBedrockFoundationModels. USD per 1M tokens, us-east-1 on-demand, us. geo profiles"
+
+# For reference, global. cross-region profiles (same source and date): Haiku 4.5 $1.00 / $5.00,
+# Sonnet 4.6 $3.00 / $15.00 per 1M input / output tokens, about 9% below the us. rows used here.
+
+# Neither model gets an effort or thinking field (not sent), so both run at provider defaults
+# (thinking off by default) for a like-for-like comparison.
+# Prompt cache: Haiku 4.5 minimum is 4096 tokens, above our ~2.9K prompt, so it never caches
+# (assumed_cache_hit_rate 0). Sonnet 4.6 minimum is 1024, so it does.
+models:
+  haiku-4-5:
+    inference_profile: us.anthropic.claude-haiku-4-5-20251001-v1:0
+    supports_effort: false
+    thinking_off: null
+    assumed_cache_hit_rate: 0.0
+    pricing: { input: 1.10, output: 5.50, cache_read: 0.11, cache_write_5m: 1.375 }
+  sonnet-4-6:
+    inference_profile: us.anthropic.claude-sonnet-4-6
+    supports_effort: false
+    thinking_off: null
+    assumed_cache_hit_rate: 0.95
+    pricing: { input: 3.30, output: 16.50, cache_read: 0.33, cache_write_5m: 4.125 }
+
+scorer:
+  # NOT SENT to Bedrock: build_converse_kwargs adds output_config.effort only when a model has
+  # supports_effort: true, and both models above are false. The value is still part of the
+  # hashed request (record/replay key), so changing it invalidates the recordings.
+  effort: low
+  max_tokens: 512
+  concurrency: 4
+
+# Configured below the account's Bedrock quota; AIMD halves these on throttling.
+limits:
+  requests_per_minute: 60
+  tokens_per_minute: 200000
+
+retry:
+  max_attempts: 5
+  base_delay_s: 1.0
+  max_delay_s: 60.0
+
+# Spend is fail-closed: BudgetLedger.ensure() raises before a chunk that would exceed a cap.
+# Measured on the golden recordings (evals/recordings/ledger.jsonl), mean per call:
+#   Haiku 4.5:  2,880 uncached input + 117 output tokens -> $0.00381/call, 360 golden = $1.37
+#   Sonnet 4.6: 2,485 cache-read + 389 uncached input + 108 output -> $0.00391/call, 360 = $1.41
+# Total live spend: $2.80 (incl. $0.02 bedrock-check). Sum of step caps = $4.85 <= $5.00 hard.
+# The full-run step (cap $1.00) was not run: $/run is projected from golden usage.
+budget:
+  ledger_path: evals/recordings/ledger.jsonl
+  total_cap_usd: 5.00
+  default_step_cap_usd: 0.50
+  step_caps:
+    bedrock-check: 0.10
+    record-haiku-4-5: 1.75
+    record-sonnet-4-6: 2.00
+    run: 1.00
+
+projection:
+  output_tokens: 110

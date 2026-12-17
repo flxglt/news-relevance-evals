@@ -1,0 +1,159 @@
+# 16-company watchlist (semiconductors, cloud, EV). Ambiguity traps are deliberate:
+# v2-only fields: domains (first-party sites), exec_aliases (CEO etc.), context_v2 (extra context terms).
+# cs_aliases are case-sensitive, require_context gates ambiguous matches, negative_contexts veto.
+companies:
+  - company_id: nvidia
+    name: NVIDIA
+    ticker: NVDA
+    sector: semiconductors
+    profile: "NVIDIA: US designer of GPUs and AI accelerators, data-center networking and CUDA software."
+    aliases: [nvidia]
+    domains: [nvidia.com]
+    exec_aliases: [jensen huang]
+  - company_id: amd
+    name: Advanced Micro Devices
+    ticker: AMD
+    sector: semiconductors
+    profile: "AMD: US fabless chip designer (Ryzen CPUs, EPYC server CPUs, Radeon and Instinct GPUs)."
+    aliases: [advanced micro devices]
+    cs_aliases: [AMD]
+    negative_contexts: ['macular']
+    domains: [amd.com]
+    exec_aliases: [lisa su]
+  - company_id: intel
+    name: Intel
+    ticker: INTC
+    sector: semiconductors
+    profile: "Intel: US CPU maker and integrated foundry operator (Core, Xeon, Intel Foundry)."
+    aliases: [intel corp, intel corporation]
+    cs_aliases: [Intel]
+    require_context: [chip, cpu, fab, foundry, processor, semiconductor, gelsinger, xeon, core ultra, 18a, earnings]
+    negative_contexts: ['threat intel', 'open[- ]source intel', 'intel (report|brief)']
+    domains: [intel.com]
+    exec_aliases: [lip-bu tan, pat gelsinger]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus]
+  - company_id: tsmc
+    name: Taiwan Semiconductor Manufacturing
+    ticker: TSM
+    sector: semiconductors
+    profile: "TSMC: Taiwanese contract chip foundry, the largest maker of leading-edge logic chips."
+    aliases: [tsmc, taiwan semiconductor]
+    domains: [tsmc.com]
+    exec_aliases: [c.c. wei]
+  - company_id: asml
+    name: ASML
+    ticker: ASML
+    sector: semiconductors
+    profile: "ASML: Dutch maker of lithography machines (sole EUV supplier) for chip fabs."
+    aliases: [asml]
+    domains: [asml.com]
+    exec_aliases: [christophe fouquet]
+  - company_id: arm
+    name: Arm Holdings
+    ticker: ARM
+    sector: semiconductors
+    profile: "Arm Holdings: UK chip-architecture licensor (CPU IP, royalties), majority-owned by SoftBank."
+    aliases: [arm holdings]
+    cs_aliases: [Arm]
+    require_context: [chip, cpu, licens, royalt, softbank, neoverse, cortex, processor, semiconductor, arm-based]
+    negative_contexts: ['robot(ic)? arm', 'arm(s)? race', 'right arm|left arm']
+    domains: [arm.com]
+    exec_aliases: [rene haas]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus]
+  - company_id: micron
+    name: Micron Technology
+    ticker: MU
+    sector: semiconductors
+    profile: "Micron Technology: US maker of DRAM, NAND flash and HBM memory chips."
+    aliases: [micron technology]
+    cs_aliases: [Micron]
+    require_context: [memory, dram, nand, hbm, chip, semiconductor, fab, earnings]
+    negative_contexts: ['\d+\s?microns?', '(sub|nano)[- ]?micron']
+    domains: [micron.com]
+    exec_aliases: [sanjay mehrotra]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus]
+  - company_id: microsoft
+    name: Microsoft
+    ticker: MSFT
+    sector: cloud
+    profile: "Microsoft: US software and cloud company (Azure, Microsoft 365, Copilot, OpenAI partner)."
+    aliases: [microsoft, azure]
+    domains: [microsoft.com, cloud.microsoft]
+    exec_aliases: [satya nadella]
+  - company_id: amazon
+    name: Amazon / AWS
+    ticker: AMZN
+    sector: cloud
+    profile: "Amazon: US e-commerce and cloud company; AWS is the largest public cloud provider."
+    aliases: [amazon web services, amazon.com, amazon]
+    cs_aliases: [AWS]
+    negative_contexts: ['amazon (rainforest|river|basin|jungle)']
+    domains: [amazon.com, amazon.science, aboutamazon.com, amazonaws.com]
+    exec_aliases: [andy jassy]
+  - company_id: oracle
+    name: Oracle
+    ticker: ORCL
+    sector: cloud
+    profile: "Oracle: US enterprise database and software vendor with a growing cloud (OCI) business."
+    aliases: [oracle cloud, oracle corp]
+    cs_aliases: [Oracle]
+    require_context: [cloud, database, oci, ellison, data center, earnings, openai, java]
+    negative_contexts: ['oracle of omaha', 'price oracle', 'chainlink']
+    domains: [oracle.com]
+    exec_aliases: [larry ellison, safra catz]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus, export, chips]
+  - company_id: snowflake
+    name: Snowflake
+    ticker: SNOW
+    sector: cloud
+    profile: "Snowflake: US cloud data-platform company (data warehouse, AI data cloud)."
+    aliases: [snowflake inc]
+    cs_aliases: [Snowflake]
+    require_context: [data, cloud, ai, warehouse, earnings, stock, ceo, cortex]
+    negative_contexts: ['snowflake (schema|id)', 'snowflakes']
+    domains: [snowflake.com]
+    exec_aliases: [sridhar ramaswamy]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus]
+  - company_id: cloudflare
+    name: Cloudflare
+    ticker: NET
+    sector: cloud
+    profile: "Cloudflare: US edge network, CDN, DNS and web-security provider."
+    aliases: [cloudflare]
+    domains: [cloudflare.com]
+    exec_aliases: [matthew prince]
+  - company_id: tesla
+    name: Tesla
+    ticker: TSLA
+    sector: ev
+    profile: "Tesla: US electric-vehicle, battery-storage and autonomy company led by Elon Musk."
+    aliases: [tesla]
+    negative_contexts: ['nikola tesla', 'tesla coil', '\d+(\.\d+)?\s?tesla\b', 'tesla valve']
+    domains: [tesla.com]
+  - company_id: rivian
+    name: Rivian
+    ticker: RIVN
+    sector: ev
+    profile: "Rivian: US maker of electric trucks, SUVs and delivery vans (R1T, R1S, R2)."
+    aliases: [rivian]
+    domains: [rivian.com]
+    exec_aliases: [rj scaringe]
+  - company_id: lucid
+    name: Lucid Group
+    ticker: LCID
+    sector: ev
+    profile: "Lucid Group: US luxury EV maker (Lucid Air, Gravity), majority-owned by Saudi Arabia's PIF."
+    aliases: [lucid motors, lucid group, lucid air, lucid gravity]
+    cs_aliases: [Lucid]
+    require_context: [ev, electric, vehicle, car, sedan, suv, deliveries, saudi]
+    negative_contexts: ['lucid dream']
+    domains: [lucidmotors.com]
+    context_v2: [stock, shares, revenue, ceo, billion, gpu, gpus]
+  - company_id: byd
+    name: BYD
+    ticker: 1211.HK
+    sector: ev
+    profile: "BYD: Chinese maker of battery-electric and plug-in hybrid vehicles and EV batteries."
+    aliases: [byd]
+    domains: [byd.com]
+    exec_aliases: [wang chuanfu]
