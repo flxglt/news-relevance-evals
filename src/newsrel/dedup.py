@@ -62,6 +62,18 @@ def _collapse(
     return kept, records
 
 
+def count_hn_multi_query_merged(articles: Iterable[Article]) -> int:
+    """Hacker News hits whose ``article_id`` was already returned earlier (the same story found
+    by several company queries). ``dedup_articles`` collapses these without a DuplicateRecord."""
+    seen: set[str] = set()
+    merged = 0
+    for art in articles:
+        if art.article_id in seen and art.source is SourceKind.HN:
+            merged += 1
+        seen.add(art.article_id)
+    return merged
+
+
 def dedup_articles(articles: Iterable[Article]) -> tuple[list[Article], list[DuplicateRecord]]:
     """Keys: canonical_url, then normalize_title. Prefer the copy with a description, then RSS
     over HN, then the earliest. Output is sorted by article_id."""

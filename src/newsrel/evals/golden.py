@@ -219,7 +219,10 @@ def build_golden(
     for p in sorted(pairs, key=lambda x: x.pair_id):
         a, b = labels_a[p.pair_id], labels_b[p.pair_id]
         disagree = is_relevant(a.category) != is_relevant(b.category)
-        judge = a if disagree else _consensus(a, b)  # on disagreement the judge side is pass A
+        # On a binary A!=B disagreement the judge side is pass A. build_golden requires an
+        # adjudication or author label for every such row, so A only supplies the judge fields;
+        # in the committed set all 6 disagreements were adjudicated (one also author-reviewed).
+        judge = a if disagree else _consensus(a, b)
         spot = author.get(p.pair_id)
         adj = adjudication.get(p.pair_id)
         final = spot or adj or judge.category

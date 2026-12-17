@@ -27,6 +27,7 @@ from newsrel.models import (
     RunStatus,
     ScoreOutcome,
     ScoreStatus,
+    SourceKind,
 )
 from newsrel.pipeline import (
     build_context,
@@ -113,6 +114,9 @@ class FakeScorer:
         return out
 
 
+ALIAS = "haiku-4-5"
+
+
 def cfg(**kw: Any) -> PipelineConfig:
     return PipelineConfig(score_chunk_size=30, gates=GateConfig(), **kw)
 
@@ -126,6 +130,7 @@ def run(store: LocalStore, scorer: FakeScorer, net: Net, *, force: bool = False,
         watchlist=WATCHLIST,
         sources=SOURCES,
         fetcher=net.fetcher(),
+        model_alias=ALIAS,
         force=force,
     )
 
@@ -169,7 +174,7 @@ def test_force_reruns_stages(tmp_path: Path) -> None:
 def test_crash_resume_only_scores_missing_chunks(tmp_path: Path) -> None:
     store = LocalStore(tmp_path)
     net = Net()
-    ctx = build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST)
+    ctx = build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST, model_alias=ALIAS)
     stage_ingest(ctx, store, net.fetcher(), sources=SOURCES, watchlist=WATCHLIST)
     stage_gate(ctx, store, watchlist=WATCHLIST, sources=SOURCES, cfg=cfg())
     scorer = FakeScorer()
@@ -211,7 +216,7 @@ def test_unscored_pairs_count_as_failures(tmp_path: Path) -> None:
     store = LocalStore(tmp_path)
     net = Net()
     c = cfg()
-    ctx = build_context(RUN_DATE, c, SOURCES, WATCHLIST)
+    ctx = build_context(RUN_DATE, c, SOURCES, WATCHLIST, model_alias=ALIAS)
     stage_ingest(ctx, store, net.fetcher(), sources=SOURCES, watchlist=WATCHLIST)
     stage_gate(ctx, store, watchlist=WATCHLIST, sources=SOURCES, cfg=c)
     stage_score(ctx, store, FakeScorer(), 0, chunk_size=30)  # only chunk 0 of 4
@@ -234,6 +239,7 @@ def test_too_few_sources_ok_fails_closed(tmp_path: Path) -> None:
         watchlist=WATCHLIST,
         sources=sources,
         fetcher=net.fetcher(),
+        model_alias=ALIAS,
     )
     assert m.status is RunStatus.FAILED
     assert any("sources_ok" in f for f in m.failures)
@@ -241,11 +247,24 @@ def test_too_few_sources_ok_fails_closed(tmp_path: Path) -> None:
 
 
 def test_run_id_changes_with_config() -> None:
-    a = build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST)
-    b = build_context(RUN_DATE, cfg(max_failure_rate=0.5), SOURCES, WATCHLIST)
+    a = build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST, model_alias=ALIAS)
+    b = build_context(RUN_DATE, cfg(max_failure_rate=0.5), SOURCES, WATCHLIST, model_alias=ALIAS)
     assert a.run_id != b.run_id and a.run_id.startswith("2026-12-16-")
     assert a.run_id == run_id_for(RUN_DATE, a.config_hash)
-    assert a == build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST)
+    assert a == build_context(RUN_DATE, cfg(), SOURCES, WATCHLIST, model_alias=ALIAS)
+
+
+def test_run_id_changes_with_model_alias_and_prompt_version() -> None:
+    def ctx(alias: str, pv: str | None = None) -> Any:
+        return build_context(
+            RUN_DATE, cfg(), SOURCES, WATCHLIST, model_alias=alias, prompt_version=pv
+        )
+
+    base = ctx("haiku-4-5", "aaaa1111")
+    assert base == ctx("haiku-4-5", "aaaa1111")
+    assert base.run_id != ctx("sonnet-4-6", "aaaa1111").run_id
+    assert base.run_id != ctx("haiku-4-5", "bbbb2222").run_id
+    assert base.config_hash != ctx("haiku-4-5", "bbbb2222").config_hash
 
 
 def test_config_hash_is_stable_and_order_insensitive_for_dict_keys() -> None:
@@ -286,6 +305,7 @@ def test_snapshot_roundtrip_and_pipeline_from_snapshot(tmp_path: Path) -> None:
         sources=SOURCES,
         fetcher=None,
         snapshot_dir=snap,
+        model_alias=ALIAS,
     )
     assert m.status is RunStatus.SUCCEEDED and m.counts["scored"] == N_ITEMS
     assert net.requests == requests_before  # snapshot mode never touches the network
@@ -317,3 +337,24 @@ def test_emf_line_is_valid_embedded_metric_format() -> None:
     assert [m["Name"] for m in directive["Metrics"]] == ["RunSucceeded", "RunDegraded"]
     assert doc["RunSucceeded"] == 1.0 and doc["_aws"]["Timestamp"] > 0
     assert datetime.fromtimestamp(doc["_aws"]["Timestamp"] / 1000, tz=UTC).year >= 2026
+
+
+def test_snapshot_manifest_records_hn_multi_query_merges(tmp_path: Path) -> None:
+    window = make_window(RUN_DATE, 7)
+    result = collect(SOURCES, WATCHLIST, window, Net().fetcher())
+    hn = result.articles[0].model_copy(update={"source": SourceKind.HN})
+    articles = [hn, hn, hn, *result.articles[1:]]  # the same HN story from 3 company queries
+    manifest = write_snapshot(
+        tmp_path / "s",
+        run_date=RUN_DATE,
+        window=window,
+        cfg_hash="h",
+        articles=articles,
+        statuses=result.statuses,
+        hn_query_company={hn.article_id: ["acme"]},
+        fetched_count=len(articles),
+        watchlist=WATCHLIST,
+    )
+    assert manifest["counts_extra"]["hn_multi_query_merged"] == 2
+    assert manifest["counts"]["fetched"] == len(articles)
+    assert manifest["counts"]["articles"] == len(articles) - 2

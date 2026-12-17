@@ -21,11 +21,12 @@ from newsrel.config import (
     config_hash,
     make_window,
 )
-from newsrel.dedup import DuplicateRecord, dedup_articles
+from newsrel.dedup import DuplicateRecord, count_hn_multi_query_merged, dedup_articles
 from newsrel.entities import build_pairs
 from newsrel.gates import apply_gates
 from newsrel.ingest import SourceStatus, collect
 from newsrel.ingest.http import HttpFetcher
+from newsrel.llm.prompts import PROMPT_VERSION
 from newsrel.models import (
     Article,
     CandidatePair,
@@ -62,9 +63,14 @@ def build_context(
     sources: SourcesConfig,
     watchlist: Sequence[Company],
     *,
+    model_alias: str,
+    prompt_version: str | None = None,
     window: DateWindow | None = None,
 ) -> RunContext:
-    h = config_hash(cfg, sources, list(watchlist))
+    """The hash covers pipeline/sources/watchlist config plus the scoring model alias and the
+    prompt version, so a rubric or model change starts a new run instead of resuming the old."""
+    pv = PROMPT_VERSION if prompt_version is None else prompt_version
+    h = config_hash(cfg, sources, list(watchlist), f"model:{model_alias}", f"prompt:{pv}")
     return RunContext(
         run_id=run_id_for(run_date, h),
         run_date=run_date,
@@ -157,7 +163,12 @@ def write_snapshot(
             "run_date": run_date.isoformat(),
             "config_hash": cfg_hash,
             "duplicates_dropped": [_dump(r) for r in records],
-            "counts_extra": {"pairs": len(pairs), "duplicates": len(records)},
+            "counts_extra": {
+                "pairs": len(pairs),
+                "duplicates": len(records),
+                # same HN story returned by several company queries, merged without a record
+                "hn_multi_query_merged": count_hn_multi_query_merged(articles),
+            },
             "feeds_ok": sum(1 for s in statuses if s.ok and s.source_id != "hn"),
             "feeds_failed": [s.source_id for s in statuses if not s.ok and s.source_id != "hn"],
         },
@@ -409,12 +420,13 @@ def run_pipeline(
     sources: SourcesConfig,
     fetcher: HttpFetcher | None,
     snapshot_dir: Path | None = None,
+    model_alias: str,
     force: bool = False,
 ) -> RunManifest:
     window = None
     if snapshot_dir is not None:
         window = window_from_manifest(load_snapshot(snapshot_dir)[2])
-    ctx = build_context(run_date, cfg, sources, watchlist, window=window)
+    ctx = build_context(run_date, cfg, sources, watchlist, model_alias=model_alias, window=window)
     if snapshot_dir is not None:
         stage_ingest_from_snapshot(ctx, store, snapshot_dir, force=force)
     elif fetcher is not None:

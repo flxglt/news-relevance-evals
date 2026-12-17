@@ -79,6 +79,10 @@ resource "aws_lambda_function" "fn" {
       RUNS_BUCKET  = aws_s3_bucket.runs.bucket
       MODEL_ALIAS  = var.model_alias
       NRE_LLM_MODE = "live"
+      # The zip unpacks to /var/task with config/ and prompts/ beside the package; the default
+      # (two levels above the module) would resolve to "/". Only /tmp is writable.
+      NRE_ROOT        = "/var/task"
+      NRE_LEDGER_PATH = "/tmp/ledger.jsonl"
     }
   }
 

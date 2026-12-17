@@ -101,7 +101,7 @@ All offline and deterministic (seeded), from `data/golden/golden.jsonl` plus rec
 | ΔF1 (Sonnet − Haiku) | Paired bootstrap (same resample indices); "no significant difference" is a valid result |
 | Dev/test split | Seeded 50/50, stratified by company and relevance (`data/golden/split.json`); gate changes tuned on dev, end-to-end headline on test |
 | Agreement | Cohen's κ (binary, category), Wilson interval on raw agreement |
-| Format failures | Calls with no valid `record_judgment`; fail-closed, so a relevant pair counts as a false negative |
+| Format failures | Calls with no valid `record_judgment` (absent, or truncated to `{}` at the token cap); fail-closed, so a relevant pair counts as a false negative |
 | Gate backtest | Share of candidates dropped and relevant pairs lost, per gate, per split; drop share on the full snapshot |
 | Cost / latency | From recorded token usage × `config/models.yaml` prices; p50/p95 of recorded `latency_ms` |
 | Error analysis | FP/FN by gold category, source, description presence and company; worst cases with rationales |
@@ -117,7 +117,7 @@ via Converse showed neither field accepted for Haiku 4.5 or Sonnet 4.6, so both 
 Throttling, 503s and read timeouts are retryable; validation and access errors are not.
 
 - **Key** = sha256 of the canonical request (model, system, user, tool schema, max_tokens, effort, thinking,
-  cache flag). Any edit to the rubric, template, schema or a parameter changes every key.
+  cache flag). Any substantive edit to the rubric, any template or schema edit, or a parameter change changes every key (the rubric is `.strip()`ped before rendering, so whitespace-only edits at its ends do not).
 - **Store**: `evals/recordings/<alias>.jsonl`, append-only, one line per call with the response, pair id,
   prompt version, timestamp and region. No account ids, ARNs, request ids or profile names.
 - **Modes** (`NRE_LLM_MODE`): `replay` (default; boto3 is never imported, every miss is collected and reported
@@ -132,7 +132,7 @@ Throttling, 503s and read timeouts are retryable; validation and access errors a
 |---|---|
 | Rate limiting | Token bucket on requests and tokens per minute, below the account quota; AIMD halves the rate on throttling and recovers additively; shared by all workers. HN has its own limiter |
 | Retries | One layer only (`retry_call`: full jitter, honours `Retry-After`, 5 attempts). botocore retries off, httpx has none |
-| Idempotency | `article_id` = hash of the canonical URL; `run_id` = date + config hash; per-stage `_SUCCESS` markers; LLM calls keyed by request hash, so a resumed record run never re-bills a scored pair |
+| Idempotency | `article_id` = hash of the canonical URL; `run_id` = date + hash of the pipeline/sources/watchlist config, the model alias and the prompt version (a rubric or model change starts a new run); per-stage `_SUCCESS` markers; LLM calls keyed by request hash, so a resumed record run never re-bills a scored pair |
 | Fail-closed scoring | Any non-OK outcome goes to `needs_review.jsonl`, never to `published.jsonl` |
 | Fail-closed run | FAILED (nothing published) if the failure rate exceeds 5%, the budget is exceeded or fewer than 50% of sources ingest; DEGRADED publishes and counts failures |
 | Budget | `BudgetLedger.ensure()` before each chunk; per-step caps and a $5.00 hard total; raises before spending |
@@ -150,7 +150,10 @@ Bedrock on-demand, us-east-1, `us.` geo profiles, USD per 1M tokens (AWS Price L
 `global.` profiles list at $1.00 / $5.00 (Haiku 4.5) and $3.00 / $15.00 (Sonnet 4.6), about 9% cheaper; a config switch.
 
 Measured on the 360 golden calls per model (`evals/recordings/ledger.jsonl`): the prompt is about 2.9K input
-tokens, of which the cacheable system prefix is about 2.5K. That prefix is below Haiku's cache minimum and above
+tokens, of which the cacheable system prefix is about 2.5K. The ~390 uncached tokens on a Sonnet call are mostly not
+article text: regressing uncached input on the rendered user-message length over the 360 recordings gives a slope of
+0.25 tokens per character (mean 222 characters, so ~56 tokens) and a fixed intercept of ~333 tokens, which fits the
+tool definition and tool-use scaffolding (inferred; Bedrock does not itemize it). That prefix is below Haiku's cache minimum and above
 Sonnet's, so Haiku never caches (0 of 360 calls) and Sonnet almost always does (359 of 360).
 
 | Model | mean tokens per call | $ per call | $ per 1K pairs | golden set (360) |
@@ -158,7 +161,7 @@ Sonnet's, so Haiku never caches (0 of 360 calls) and Sonnet almost always does (
 | Haiku 4.5 | 2,880 uncached in, 117 out | 0.00381 | 3.81 | $1.37 |
 | Sonnet 4.6 | 2,485 cache read + 389 uncached in, 108 out | 0.00391 | 3.91 | $1.41 |
 
-Total live spend about $2.81: the ledger records $2.80 (720 golden calls + four `bedrock-check` calls, $0.02); two earlier identical check calls (~$0.007 each) are deduplicated by request key and not in the ledger. The full-snapshot run step was not
+Total live spend about $2.81: the ledger records $2.80 (720 golden calls + four `bedrock-check` calls, $0.02). Two earlier identical check calls (~$0.007 each) were billed but never logged, because the ledger then deduplicated every call by request key. That under-recorded live spend and is fixed: a repeated live call is now appended with `"repeat": true` and counted by `budget_summary`; only record/replay responses served from a recording stay idempotent. The existing ledger file was not rewritten. The full-snapshot run step was not
 executed; `$/run` is projected as measured cost per pair × the 310 pairs that pass gates v2.
 
 ## Terraform (validated, never applied)
@@ -167,15 +170,35 @@ executed; `$/run` is projected as measured cost per pair × the 310 pairs that p
   five Lambdas (ingest, gate, score, finalize, mark_failed; python3.12, arm64) with 14-day log groups; a STANDARD
   Step Functions machine (Map over score chunks, retries with backoff, `Catch` → MarkFailed); an EventBridge
   Scheduler cron; SNS; two alarms (missing heartbeat, failed execution).
-- IAM least privilege: the Lambda role gets logs, S3 on `runs/*`, `PutMetricData` limited to its namespace, and
+- IAM least privilege: the Lambda role gets logs, S3 on `runs/*`, `s3:ListBucket` on the bucket restricted to the `runs/*` prefix (so `HeadObject` on a missing key returns 404, not 403; the condition is `StringLikeIfExists` because `HeadObject` carries no prefix), and no CloudWatch API grant (the heartbeat is an EMF log line, turned into a metric by CloudWatch Logs), and
   `bedrock:InvokeModel` only on the two inference-profile ARNs and their foundation-model ARNs (conditioned on
   `bedrock:InferenceProfileArn`). No account ids in code: `aws_caller_identity`, `aws_partition`, `aws_region`.
-- `infra/modules/github_oidc`: OIDC provider (optional, account singleton) and a deploy role trusted only for
+- `infra/modules/github_oidc`: OIDC provider (optional, account singleton) and a GitHub deploy role (output `github_deploy_role_arn`) trusted only for
   `repo:flxglt/news-relevance-evals:environment:prod`, allowed to update the five functions' code and write
   `artifacts/*`, nothing else.
-- `infra/envs/{dev,prod}` compose both modules; `allowed_account_ids` and the deploy role are variables without
+- `infra/envs/{dev,prod}` compose both modules; `allowed_account_ids` and `terraform_role_arn` (the role Terraform itself assumes; not the GitHub deploy role above) are variables without
   defaults; partial S3 backend. CI runs `terraform fmt -check` and `init -backend=false && validate` per env,
   with no credentials. `deploy.yml` is manual-only and shows the OIDC wiring.
+
+### Lambda runtime
+
+The zip built by `deploy.yml` unpacks to `/var/task` with the package, `config/` and `prompts/` side by side. The
+code finds its data root from `NRE_ROOT` (default: the repository root, two levels above the package, which would be
+`/` inside the zip); Terraform sets `NRE_ROOT=/var/task`. The budget ledger path comes from `NRE_LEDGER_PATH`
+(default `evals/recordings/ledger.jsonl`), set to `/tmp/ledger.jsonl` because `/tmp` is the only writable path.
+**The budget cap is therefore per execution environment, not global:** each warm Lambda container has its own
+ledger and `/tmp` is lost when it is recycled, so concurrent score chunks can together exceed the cap. The
+other limits are the run-level failure threshold and Bedrock account quotas. A global cap would
+need a shared store (for example a DynamoDB counter with conditional updates); that is future work.
+
+## Ingest counts
+
+A snapshot reports `fetched` before dedup and `articles` after. The committed 2026-12-17 snapshot: 1,037 fetched
+→ 913 articles = 5 title duplicates (listed in `duplicates_dropped`) + 119 exact repeats of the same canonical URL
+(1,037 − 913 − 5), which were collapsed without a record. The repeats are mostly one Hacker News story returned by
+several company queries (707 HN hits vs 594 distinct HN stories in `hn_query_company`); the rest are RSS/HN overlaps,
+and the snapshot cannot split them. Snapshots written from now on record the HN part as
+`counts_extra.hn_multi_query_merged`. Lambda runs (`stage_ingest`) do not dedup at ingest, so they do not report it.
 
 ## CI
 

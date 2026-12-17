@@ -3,7 +3,7 @@ provider "aws" {
   allowed_account_ids = [var.account_id]
 
   assume_role {
-    role_arn = var.deploy_role_arn
+    role_arn = var.terraform_role_arn
   }
 }
 
@@ -24,7 +24,7 @@ module "github_oidc" {
   artifacts_bucket_arn = module.pipeline.runs_bucket_arn
 }
 
-output "deploy_role_arn" {
+output "github_deploy_role_arn" {
   value = module.github_oidc.role_arn
 }
 

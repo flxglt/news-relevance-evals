@@ -5,7 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Literal
@@ -15,7 +15,21 @@ from pydantic import BaseModel, Field
 
 from newsrel.models import Company, DateWindow
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+
+def resolve_root(environ: Mapping[str, str] | None = None) -> Path:
+    """Data root holding ``config/``, ``prompts/``, ``evals/`` and ``data/``.
+
+    ``NRE_ROOT`` wins (the Lambda zip sets it to the unpack dir, where the repo-relative default
+    would point at ``/``); otherwise the repository root two levels above this package.
+    """
+    env = os.environ if environ is None else environ
+    override = env.get("NRE_ROOT", "").strip()
+    if override:
+        return Path(override).expanduser().resolve()
+    return Path(__file__).resolve().parents[2]
+
+
+REPO_ROOT = resolve_root()
 CONFIG_DIR = Path(os.environ.get("NEWSREL_CONFIG_DIR", REPO_ROOT / "config"))
 
 

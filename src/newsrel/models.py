@@ -161,9 +161,9 @@ class Scorer(Protocol):
 
 
 class LabelSource(StrEnum):
-    JUDGE = "judge"  # stronger-model judge only
-    AUTHOR_CONFIRMED = "author_confirmed"  # author blind label == judge label
-    AUTHOR_OVERRIDDEN = "author_overridden"  # author blind label != judge; author wins
+    JUDGE = "judge"  # two-pass Claude agent consensus, no author or adjudication label
+    AUTHOR_CONFIRMED = "author_confirmed"  # author (post-correction) label == judge label
+    AUTHOR_OVERRIDDEN = "author_overridden"  # author (post-correction) label != judge; author wins
 
 
 class GoldenItem(BaseModel):
@@ -175,7 +175,7 @@ class GoldenItem(BaseModel):
     label_source: LabelSource
     judge_category: Category
     judge_rationale: str
-    author_label: bool | None = None  # blind review, before seeing judge
+    author_label: bool | None = None  # post-correction label; blind originals in labeling/
     author_note: str | None = None
 
 

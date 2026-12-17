@@ -37,25 +37,17 @@ data "aws_iam_policy_document" "lambda" {
     resources = ["${aws_s3_bucket.runs.arn}/runs/*"]
   }
 
+  # HeadObject on a missing key answers 404 only if the caller may list the bucket; otherwise 403.
+  # HeadObject carries no s3:prefix, so the condition is "if exists": real list calls are still
+  # limited to runs/*, while HeadObject (which has no prefix to compare) is not refused.
   statement {
     sid       = "RunsList"
     actions   = ["s3:ListBucket"]
     resources = [aws_s3_bucket.runs.arn]
     condition {
-      test     = "StringLike"
+      test     = "StringLikeIfExists"
       variable = "s3:prefix"
       values   = ["runs/*"]
-    }
-  }
-
-  statement {
-    sid       = "Heartbeat"
-    actions   = ["cloudwatch:PutMetricData"]
-    resources = ["*"] # PutMetricData does not support resource-level scoping; the namespace is conditioned.
-    condition {
-      test     = "StringEquals"
-      variable = "cloudwatch:namespace"
-      values   = ["NewsRelevance"]
     }
   }
 

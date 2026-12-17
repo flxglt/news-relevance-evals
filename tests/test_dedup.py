@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
-from newsrel.dedup import dedup_articles, normalize_title
+from newsrel.dedup import count_hn_multi_query_merged, dedup_articles, normalize_title
 from newsrel.ingest.normalize import article_id, canonicalize_url
 from newsrel.models import Article, SourceKind
 
@@ -89,3 +89,12 @@ def test_distinct_articles_survive_and_output_is_sorted_and_deterministic() -> N
     kept2, _ = dedup_articles(list(reversed(arts)))
     assert [a.article_id for a in kept1] == sorted(a.article_id for a in arts)
     assert kept1 == kept2
+
+
+def test_count_hn_multi_query_merged_counts_only_repeated_hn_hits() -> None:
+    hn = art("Acme ships the Falcon chip", "https://example.test/p", source=SourceKind.HN)
+    rss = art("Other story entirely here", "https://example.test/q", source=SourceKind.RSS)
+    other = art("Third story entirely here", "https://example.test/r", source=SourceKind.HN)
+    # hn returned by 3 company queries -> 2 merges; rss twice is not an HN multi-query merge
+    assert count_hn_multi_query_merged([hn, rss, hn, other, hn, rss]) == 2
+    assert count_hn_multi_query_merged([]) == 0

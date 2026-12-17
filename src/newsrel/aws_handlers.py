@@ -39,7 +39,13 @@ def _run_date(event: dict[str, Any]) -> date:
 
 
 def _context(event: dict[str, Any]) -> RunContext:
-    return build_context(_run_date(event), load_pipeline_config(), load_sources(), load_watchlist())
+    return build_context(
+        _run_date(event),
+        load_pipeline_config(),
+        load_sources(),
+        load_watchlist(),
+        model_alias=os.environ["MODEL_ALIAS"],
+    )
 
 
 def emf_line(metrics: dict[str, float]) -> str:

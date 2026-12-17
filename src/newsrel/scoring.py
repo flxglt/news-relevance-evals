@@ -15,6 +15,7 @@ from newsrel.llm.base import LLMProvider, LLMRequest, LLMResponse, request_key
 from newsrel.llm.bedrock import ModelSpec
 from newsrel.llm.budget import BudgetExceeded, BudgetLedger
 from newsrel.llm.prompts import load_rubric, load_template, render_system, render_user
+from newsrel.llm.recording import Mode
 from newsrel.llm.schema import TOOL_NAME, TOOL_SCHEMA, to_judgment
 from newsrel.models import CandidatePair, Company, ScoreOutcome, ScoreStatus
 
@@ -84,6 +85,8 @@ class LLMScorer:
         self.ledger = ledger
         self.step = step
         self.config = config or load_models_config()
+        # RECORD mode serves known keys from the recording (not billed); LIVE bills every call.
+        self._recorded = getattr(provider, "mode", None) is Mode.RECORD
         self._companies = {c.company_id: c for c in watchlist}
         self._system = render_system(watchlist, load_rubric(), load_template())
 
@@ -155,13 +158,14 @@ class LLMScorer:
                         usage=resp.usage,
                         cost_usd=call_cost_usd(resp.usage, pricing),
                         request_key=resp.request_key,
+                        idempotent=self._recorded,
                     )
                 outcomes.append(outcome_from_response(pair.pair_id, resp))
         return outcomes
 
 
 def _ledger(cfg: ModelsConfig) -> BudgetLedger:
-    path = Path(cfg.budget.ledger_path)
+    path = Path(os.environ.get("NRE_LEDGER_PATH") or cfg.budget.ledger_path)
     return BudgetLedger(
         path if path.is_absolute() else REPO_ROOT / path, total_cap_usd=cfg.budget.total_cap_usd
     )

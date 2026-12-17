@@ -177,6 +177,7 @@ def run(
         sources=sources,
         fetcher=fetcher,
         snapshot_dir=snap,
+        model_alias=model,
         force=force,
     )
     typer.echo(manifest.model_dump_json(indent=2))

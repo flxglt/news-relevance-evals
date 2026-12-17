@@ -3,7 +3,7 @@ variable "account_id" {
   type        = string
 }
 
-variable "deploy_role_arn" {
+variable "terraform_role_arn" {
   description = "Role Terraform assumes in the target account. No default on purpose."
   type        = string
 }
