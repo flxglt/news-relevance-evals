@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture Paged Feed</title><link>https://news.example.test/</link><description>Synthetic</description>
+<item><title>Mid window</title><link>https://news.example.test/a3</link><pubDate>Mon, 20 Jul 2026 10:00:00 +0000</pubDate><description>Inside</description></item>
+<item><title>Window first day</title><link>https://news.example.test/a4</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><description>Boundary inclusive</description></item>
+</channel></rss>

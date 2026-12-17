@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture Paged Feed</title><link>https://news.example.test/</link><description>Synthetic</description>
+<item><title>Never requested</title><link>https://news.example.test/a7</link><pubDate>Mon, 11 May 2026 10:00:00 +0000</pubDate><description>Should not be fetched</description></item>
+</channel></rss>

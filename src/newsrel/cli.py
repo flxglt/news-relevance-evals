@@ -45,10 +45,13 @@ app.add_typer(golden_app, name="golden")
 app.add_typer(labels_app, name="labels")
 app.add_typer(review_app, name="review")
 app.add_typer(bedrock_app, name="bedrock")
+distill_app = typer.Typer(no_args_is_help=True, help="Local distillation (docs/distill-plan.md).")
+app.add_typer(distill_app, name="distill")
 
 SNAPSHOT_ROOT = REPO_ROOT / "data" / "snapshot"
 GOLDEN_DIR = REPO_ROOT / "data" / "golden"
 LABELING_DIR = REPO_ROOT / "labeling"
+DISTILL_DIR = REPO_ROOT / "data" / "distill"
 
 
 @app.callback()
@@ -409,6 +412,207 @@ def budget() -> None:
     """Show the spend ledger."""
     scoring = _lazy("newsrel.scoring")
     typer.echo(json.dumps(scoring.budget_summary(), indent=2, sort_keys=True, default=str))
+
+
+# ---- distill ---------------------------------------------------------------------------------
+# Heavy imports (torch, mlx, sklearn) live only in newsrel.distill.backends.* and are loaded lazily,
+# so the core CLI works without the `distill` dependency group.
+_STUDENT_BACKENDS = {
+    "tfidf-lr": "tfidf",
+    "mbert-base": "bert",
+    "mbert-large": "bert",
+    "qwen-zeroshot": "qwen_mlx",
+    "qwen-lora": "qwen_mlx",
+}
+
+
+def _distill_history(start: date, end: date, *, eetimes: bool) -> None:
+    from newsrel.distill import history
+
+    sources, watchlist = load_sources(), load_watchlist()
+    policy = RetryPolicy(max_attempts=4, base_delay_s=1.0, max_delay_s=20.0)
+    fetcher = HttpFetcher(limiter=RateLimiter(requests_per_minute=30), policy=policy)
+    hn_fetcher = HttpFetcher(
+        limiter=RateLimiter(requests_per_minute=sources.hn.requests_per_minute), policy=policy
+    )
+    feeds = history.DEFAULT_PAGED_FEEDS + (history.OPTIONAL_PAGED_FEEDS if eetimes else ())
+    seen = {"n": 0}
+
+    def progress(label: str, i: int, total: int) -> None:
+        seen["n"] += 1
+        if seen["n"] % 25 == 0:
+            typer.echo(f"  ... {label} {i}/{total}", err=True)
+
+    try:
+        pool = history.fetch_history(
+            fetcher,
+            watchlist,
+            sources.hn,
+            start,
+            end,
+            hn_fetcher=hn_fetcher,
+            feeds=feeds,
+            on_progress=progress,
+        )
+    finally:
+        fetcher.close()
+        hn_fetcher.close()
+    manifest = history.write_pool(pool, DISTILL_DIR / "pool", start=start, end=end)
+    for st in pool.statuses:
+        flag = "ok  " if st.ok else "FAIL"
+        typer.echo(
+            f"  {flag} {st.source_id:<14} items={st.items} pages={st.pages} {st.error or ''}"
+        )
+    typer.echo(f"pool: {len(pool.articles)} articles -> {manifest}")
+
+
+def _distill_sample(n: int, seed: int) -> None:
+    from newsrel.distill import data, teacher
+    from newsrel.entities import build_pairs
+    from newsrel.models import Article
+
+    pool_dir = DISTILL_DIR / "pool"
+    art_path = pool_dir / "articles.jsonl"
+    if not art_path.is_file():
+        typer.echo("error: no pool; run `newsrel distill history` first", err=True)
+        raise typer.Exit(2)
+    watchlist = load_watchlist()
+    articles = [
+        Article.model_validate_json(line)
+        for line in art_path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    hn_map: dict[str, list[str]] = json.loads(
+        (pool_dir / "hn_query_company.json").read_text(encoding="utf-8")
+    )
+    pairs = build_pairs(articles, watchlist, hn_map)
+    result = data.build_sample(pairs, data.load_golden_articles(), watchlist, n=n, seed=seed)
+    data.write_sample(result, DISTILL_DIR)
+    typer.echo(
+        f"pool pairs={result.pool_pairs} sampled={len(result.pairs)} dropped={result.dropped} "
+        f"tiers={result.sample_counts}"
+    )
+    typer.echo(f"leakage: {json.dumps(result.leakage.dropped_by_rule)}")
+
+    batches = DISTILL_DIR / "teacher" / "batches"
+    t_pairs = result.pairs
+    k_pairs = teacher.select_k_subset(t_pairs)
+    g_pairs = _load_pairs(GOLDEN_DIR / "pairs.jsonl")
+    for kind, ps in (("T", t_pairs), ("K", k_pairs), ("G", g_pairs)):
+        paths = teacher.write_teacher_batches(kind, ps, watchlist, batches)  # type: ignore[arg-type]
+        typer.echo(f"batches {kind}: {len(paths)} files ({len(ps)} pairs)")
+
+
+@distill_app.command("history")
+def distill_history(
+    start: Annotated[str, typer.Option(help="Window start (YYYY-MM-DD)")] = "2026-05-28",
+    end: Annotated[str, typer.Option(help="Window end, exclusive (YYYY-MM-DD)")] = "2026-11-26",
+    eetimes: Annotated[bool, typer.Option(help="Also walk the EE Times feed")] = False,
+) -> None:
+    """Network: fetch the historical pool into data/distill/pool/ (metadata only)."""
+    _distill_history(date.fromisoformat(start), date.fromisoformat(end), eetimes=eetimes)
+
+
+@distill_app.command("sample")
+def distill_sample(
+    n: Annotated[int, typer.Option(help="Pairs to sample")] = 4080,
+    seed: Annotated[int, typer.Option(help="Sampling seed")] = 23,
+) -> None:
+    """Offline: leakage filter, tiered sample, split, weights and the T/K/G teacher batches."""
+    _distill_sample(n, seed)
+
+
+@distill_app.command("data")
+def distill_data(
+    start: Annotated[str, typer.Option(help="Window start (YYYY-MM-DD)")] = "2026-05-28",
+    end: Annotated[str, typer.Option(help="Window end, exclusive (YYYY-MM-DD)")] = "2026-11-26",
+    n: Annotated[int, typer.Option(help="Pairs to sample")] = 4080,
+    seed: Annotated[int, typer.Option(help="Sampling seed")] = 23,
+    eetimes: bool = False,
+) -> None:
+    """history -> pool -> sample -> teacher batches (the only networked distill step)."""
+    _distill_history(date.fromisoformat(start), date.fromisoformat(end), eetimes=eetimes)
+    _distill_sample(n, seed)
+
+
+@distill_app.command("teacher-merge")
+def distill_teacher_merge() -> None:
+    """Validate and merge teacher batch labels (T, K, G); write teacher/agreement.json."""
+    from newsrel.distill import teacher
+    from newsrel.evals.golden import load_golden
+
+    base = DISTILL_DIR / "teacher"
+    batches = base / "batches"
+    expected = {"T": 34, "K": 4, "G": 3}
+    merged: dict[str, Any] = {}
+    for kind in ("T", "K", "G"):
+        if not list(batches.glob(f"{kind}_*.csv")):
+            typer.echo(f"pass {kind}: no batches (run `make distill-data`)", err=True)
+            raise typer.Exit(1)
+        try:
+            merged[kind] = teacher.merge_teacher_pass(
+                kind,  # type: ignore[arg-type]
+                batches,
+                base / f"labels_{kind}.csv",
+                expected_batches=expected[kind],
+            )
+        except ValueError as exc:
+            typer.echo(f"error: {exc}", err=True)
+            raise typer.Exit(1) from exc
+        typer.echo(f"pass {kind}: {len(merged[kind])} labels -> labels_{kind}.csv")
+    k_rep = teacher.k_agreement(merged["T"], merged["K"])
+    g_rep = teacher.g_vs_golden(merged["G"], load_golden(GOLDEN_DIR / "golden.jsonl"))
+    teacher.write_agreement_json(base / "agreement.json", n_t=len(merged["T"]), k=k_rep, g=g_rep)
+    typer.echo(
+        f"n_T={len(merged['T'])} kappa_K binary={k_rep.kappa_binary:.3f} "
+        f"category={k_rep.kappa_category:.3f}; G vs golden F1={g_rep.f1:.3f}"
+    )
+
+
+def _backend(student: str) -> Any:
+    if student not in _STUDENT_BACKENDS:
+        typer.echo(
+            f"error: unknown student {student!r}; one of {sorted(_STUDENT_BACKENDS)}", err=True
+        )
+        raise typer.Exit(2)
+    return _lazy(f"newsrel.distill.backends.{_STUDENT_BACKENDS[student]}")
+
+
+def _students(student: str) -> list[str]:
+    return sorted(_STUDENT_BACKENDS) if student == "all" else [student]
+
+
+@distill_app.command("train")
+def distill_train(
+    student: Annotated[str, typer.Option(help="tfidf-lr|mbert-base|mbert-large|qwen-lora|all")],
+    seeds: Annotated[str, typer.Option(help="Comma-separated seeds")] = "0",
+    sweep: Annotated[bool, typer.Option(help="Learning-rate sweep on seed 0")] = False,
+    limit: Annotated[int | None, typer.Option(help="Smoke test: use only N train rows")] = None,
+    epochs: Annotated[int | None, typer.Option(help="Override epoch count")] = None,
+) -> None:
+    """Train a student on the teacher labels (needs `uv sync --group distill`)."""
+    seed_list = [int(x) for x in seeds.split(",") if x.strip()]
+    for name in _students(student):
+        _backend(name).train(student=name, seeds=seed_list, sweep=sweep, limit=limit, epochs=epochs)
+
+
+@distill_app.command("predict")
+def distill_predict(
+    student: Annotated[str, typer.Option(help="Student alias or `all`")] = "all",
+    set_: Annotated[str, typer.Option("--set", help="Pair set to score")] = "golden",
+) -> None:
+    """Score a pair set and write evals/students/*.jsonl (needs the distill group)."""
+    for name in _students(student):
+        _backend(name).predict(student=name, set_name=set_)
+
+
+@distill_app.command("bench")
+def distill_bench(
+    student: Annotated[str, typer.Option(help="Student alias or `all`")] = "all",
+) -> None:
+    """Latency/throughput over the golden pairs -> evals/students/bench.json."""
+    bench = _lazy("newsrel.distill.bench")
+    bench.run_bench(students=_students(student))
 
 
 def main() -> None:  # pragma: no cover

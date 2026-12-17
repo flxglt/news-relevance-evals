@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture Paged Feed</title><link>https://news.example.test/</link><description>Synthetic</description>
+<item><title>Before window</title><link>https://news.example.test/a5</link><pubDate>Wed, 27 May 2026 23:59:59 +0000</pubDate><description>Too old</description></item>
+<item><title>Much older</title><link>https://news.example.test/a6</link><pubDate>Mon, 18 May 2026 10:00:00 +0000</pubDate><description>Too old</description></item>
+</channel></rss>

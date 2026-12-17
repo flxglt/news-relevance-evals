@@ -39,3 +39,18 @@ terraform.tfvars
 .DS_Store
 .idea/
 .vscode/
+
+# Distillation: pool is rebuilt by `make distill-data`; weights/adapters are never committed
+artifacts/
+data/distill/pool/
+*.safetensors
+*.npz
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+adapters/
+adapter_config.json
+adapters.safetensors

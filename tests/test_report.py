@@ -324,3 +324,26 @@ def test_author_agreement_blind_and_corrected_lines() -> None:
         build_results(gold, decs, runs, author_agreement=author_vs_consensus(blind, consensus))
     )
     assert "post-unblinding" not in only_blind
+
+
+def test_without_students_output_has_no_distill_traces() -> None:
+    r = _full(synthetic=False)
+    assert r.students is None and all(m.kind == "api" for m in r.models)
+    data = json.loads(results_json(r))
+    assert "students" not in data
+    assert all(not {"kind", "seed", "local_s_per_1k_pairs"} & set(m) for m in data["models"])
+    md = render_markdown(r)
+    assert "local s/1K" not in md and "Distilled" not in md and "$0 API" not in md
+
+
+def test_labeler_rows_stay_out_of_deltas() -> None:
+    gold, decs, runs = _fixture()
+    teacher = ModelRunInput("teacher-opus", runs[1].outcomes, kind="labeler")
+    r = build_results(
+        gold,
+        decs,
+        [*runs, teacher],
+        delta=[("sonnet-4-6", "haiku-4-5"), ("teacher-opus", "sonnet-4-6")],
+    )
+    assert [(d.minuend, d.subtrahend) for d in r.deltas] == [("sonnet-4-6", "haiku-4-5")]
+    assert "n/a" in render_markdown(r)

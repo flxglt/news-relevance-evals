@@ -29,6 +29,19 @@ dev = [
   "types-PyYAML",
   "boto3-stubs[bedrock-runtime,s3,cloudwatch]>=1.35",
 ]
+# Local distillation students (docs/distill-plan.md). Not installed by default or in CI:
+# `uv sync --group distill` adds them on top of `dev`.
+distill = [
+  "torch>=2.5,<3",
+  "transformers>=4.48,<5",
+  "datasets>=3.0",
+  "accelerate>=1.0",
+  "safetensors>=0.4",
+  "scikit-learn>=1.5",
+  "numpy>=1.26",
+  "mlx>=0.22; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "mlx-lm>=0.21; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -50,6 +63,8 @@ include = ["src", "tests"]
 pythonVersion = "3.12"
 typeCheckingMode = "strict"
 reportMissingTypeStubs = false
+# heavy-import backends (torch, transformers, sklearn, mlx) are not type-checked; ruff still lints them
+exclude = ["src/newsrel/distill/backends"]
 executionEnvironments = [{ root = "tests", typeCheckingMode = "standard" }]
 
 [tool.pytest.ini_options]

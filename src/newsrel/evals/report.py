@@ -9,8 +9,9 @@ from __future__ import annotations
 import json
 import math
 import re
+import statistics
 from collections.abc import Mapping, Sequence
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -47,6 +48,8 @@ LABELING_DIR = REPO_ROOT / "labeling"
 SNAPSHOT_ROOT = REPO_ROOT / "data" / "snapshot"
 GOLDEN_PATH = REPO_ROOT / "data" / "golden" / "golden.jsonl"
 RECORDINGS_DIR = REPO_ROOT / "evals" / "recordings"
+STUDENTS_DIR = REPO_ROOT / "evals" / "students"
+TEACHER_G_PATH = REPO_ROOT / "data" / "distill" / "teacher" / "labels_G.csv"
 FIXTURE_DIR = REPO_ROOT / "tests" / "fixtures" / "eval"
 FIXTURE_WATCHLIST = REPO_ROOT / "tests" / "fixtures" / "watchlist_fictional.yaml"
 FIXTURE_WINDOW_END_DATE = date(2026, 12, 16)  # window = the 7 days ending that day
@@ -66,6 +69,10 @@ class ModelRunInput:
     outcomes: Sequence[ScoreOutcome]  # one per golden pair (non-OK = fail-closed)
     cost_usd_by_pair: Mapping[str, float] = field(default_factory=lambda: {})
     latency_ms_by_pair: Mapping[str, float] = field(default_factory=lambda: {})
+    kind: str = "api"  # api | local | labeler
+    seed: int | None = None  # students only
+    train_n: int | None = None  # students only: training labels used
+    local_s_per_1k_pairs: float | None = None  # students only: measured bench figure
 
 
 class MetricCI(BaseModel):
@@ -122,6 +129,9 @@ class ModelResult(BaseModel):
     latency_p50_ms: float | None
     latency_p95_ms: float | None
     errors: ErrorAnalysis
+    kind: str = "api"  # api | local | labeler (omitted from results.json when "api")
+    seed: int | None = None
+    local_s_per_1k_pairs: float | None = None
 
 
 class DeltaResult(BaseModel):
@@ -131,6 +141,27 @@ class DeltaResult(BaseModel):
     f1_end_to_end: MetricCI  # on `e2e_part` with the active gates version
     e2e_part: str
     significant: bool  # CI on the model-only delta excludes 0
+
+
+class StudentSeedStat(BaseModel):
+    alias: str
+    headline_seed: int | None
+    seeds: list[int]
+    f1_by_seed: list[float]  # model-only F1 point estimates, same order as `seeds`
+    mean: float
+    sd: float  # sample sd; 0.0 for a single seed
+
+
+class CurvePoint(BaseModel):
+    alias: str
+    train_n: int
+    n_runs: int
+    f1_mean: float
+
+
+class StudentsSection(BaseModel):
+    seed_stats: list[StudentSeedStat]
+    curve: list[CurvePoint]
 
 
 class EvalResults(BaseModel):
@@ -153,6 +184,7 @@ class EvalResults(BaseModel):
     run_pairs_basis: str | None
     models: list[ModelResult]
     deltas: list[DeltaResult]
+    students: StudentsSection | None = None  # omitted from results.json when None
 
 
 def _ci(c: CI) -> MetricCI:
@@ -223,7 +255,9 @@ def build_results(
     split: Mapping[str, str] | None = None,
     prompt_version: str | None = None,
     synthetic: bool = False,
-    delta: tuple[str, str] | None = ("sonnet-4-6", "haiku-4-5"),
+    delta: Sequence[tuple[str, str]] = (("sonnet-4-6", "haiku-4-5"),),
+    seed_runs: Sequence[ModelRunInput] = (),
+    curve_runs: Sequence[ModelRunInput] = (),
     top_k: int = 8,
 ) -> EvalResults:
     """Deterministic: seeded bootstraps, golden sorted by pair_id."""
@@ -291,11 +325,16 @@ def build_results(
                 latency_p50_ms=percentile(lats, 50) if lats else None,
                 latency_p95_ms=percentile(lats, 95) if lats else None,
                 errors=error_analysis(items, run.outcomes, top_k=top_k),
+                kind=run.kind,
+                seed=run.seed,
+                local_s_per_1k_pairs=run.local_s_per_1k_pairs,
             )
         )
     deltas: list[DeltaResult] = []
-    if delta and delta[0] in preds and delta[1] in preds:
-        a, b = delta
+    labeler_aliases = {r.alias for r in runs if r.kind == "labeler"}
+    for a, b in delta:
+        if a not in preds or b not in preds or {a, b} & labeler_aliases:
+            continue  # labeler rows (the teacher ceiling) stay out of the deltas
         mo = paired_bootstrap_delta(y_true, preds[a], preds[b], f1_score, n_resamples=N_RESAMPLES)
         e2e_part = "test" if split is not None else "all"
         ti = [i for i, g in enumerate(items) if in_part(g.pair_id, e2e_part)]
@@ -346,7 +385,55 @@ def build_results(
         run_pairs_basis=run_pairs_basis,
         models=models,
         deltas=deltas,
+        students=_students_section(items, y_true, runs, seed_runs, curve_runs),
     )
+
+
+def _f1_point(items: Sequence[GoldenItem], y_true: Sequence[bool], run: ModelRunInput) -> float:
+    pred, _ = _predictions(items, run.outcomes)
+    return f1_score(y_true, pred)
+
+
+def _students_section(
+    items: Sequence[GoldenItem],
+    y_true: Sequence[bool],
+    runs: Sequence[ModelRunInput],
+    seed_runs: Sequence[ModelRunInput],
+    curve_runs: Sequence[ModelRunInput],
+) -> StudentsSection | None:
+    local = [r for r in runs if r.kind == "local"]
+    if not local:
+        return None
+    headline = {r.alias: r.seed for r in local}
+    by_alias: dict[str, dict[int, float]] = {}
+    for r in [*local, *(x for x in seed_runs if x.kind == "local")]:
+        by_alias.setdefault(r.alias, {})[-1 if r.seed is None else r.seed] = _f1_point(
+            items, y_true, r
+        )
+    stats: list[StudentSeedStat] = []
+    for alias in sorted(by_alias):
+        seeds = sorted(by_alias[alias])
+        f1s = [by_alias[alias][k] for k in seeds]
+        stats.append(
+            StudentSeedStat(
+                alias=alias,
+                headline_seed=headline.get(alias),
+                seeds=seeds,
+                f1_by_seed=f1s,
+                mean=statistics.fmean(f1s),
+                sd=statistics.stdev(f1s) if len(f1s) > 1 else 0.0,
+            )
+        )
+    cur: dict[tuple[str, int], list[float]] = {}
+    for r in curve_runs:
+        if r.train_n is None:
+            raise ValueError(f"curve run {r.alias} has no train_n")
+        cur.setdefault((r.alias, r.train_n), []).append(_f1_point(items, y_true, r))
+    curve = [
+        CurvePoint(alias=a, train_n=n, n_runs=len(v), f1_mean=statistics.fmean(v))
+        for (a, n), v in sorted(cur.items())
+    ]
+    return StudentsSection(seed_stats=stats, curve=curve)
 
 
 # ---- rendering ------------------------------------------------------------------------------
@@ -376,18 +463,38 @@ def _run_header(r: EvalResults) -> str:
     return f"$/run ({r.run_pairs} post-gate pairs, gates {r.gates_version})"
 
 
+def _has_non_api(r: EvalResults) -> bool:
+    return any(m.kind != "api" for m in r.models)
+
+
 def quality_table(r: EvalResults) -> str:
+    extra = _has_non_api(r)
     rows = [
         f"| model | F1 [95% CI] | precision | recall | $/1K pairs | {_run_header(r)} | p50 | p95 "
-        "| fmt-fail |",
-        "|---|---|---|---|---|---|---|---|---|",
+        + ("| local s/1K pairs " if extra else "")
+        + "| fmt-fail |",
+        "|---|---|---|---|---|---|---|---|---|" + ("---|" if extra else ""),
     ]
     for m in r.models:
         o = m.model_only
+        if m.kind == "local":
+            cost, run_cost = "$0 API", "$0 API"
+        elif m.kind == "labeler":
+            cost, run_cost = "n/a", "n/a"
+        else:
+            cost, run_cost = _usd(m.cost_per_1k_usd), _usd(m.cost_per_run_usd, 2)
+        local = (
+            "| "
+            + ("n/a" if m.local_s_per_1k_pairs is None else f"{m.local_s_per_1k_pairs:.1f} s")
+            + " "
+            if extra
+            else ""
+        )
         rows.append(
             f"| {m.alias} | {_mci(o.f1)} | {_f(o.precision.point)} | {_f(o.recall.point)} | "
-            f"{_usd(m.cost_per_1k_usd)} | {_usd(m.cost_per_run_usd, 2)} | "
-            f"{_ms(m.latency_p50_ms)} | {_ms(m.latency_p95_ms)} | {m.format_fail_rate:.1%} |"
+            f"{cost} | {run_cost} | "
+            f"{_ms(m.latency_p50_ms)} | {_ms(m.latency_p95_ms)} {local}| "
+            f"{m.format_fail_rate:.1%} |"
         )
     return "\n".join(rows)
 
@@ -499,6 +606,52 @@ def _prf_row(label: str, p: PRFCI) -> str:
     )
 
 
+def _student_notes(r: EvalResults) -> list[str]:
+    if not _has_non_api(r):
+        return []
+    return [
+        "`local` rows are distilled students scored from committed prediction files: marginal "
+        "API cost is $0 (`$0 API`), `local s/1K pairs` is the measured laptop inference time "
+        "(`evals/students/bench.json`). Student latency is per-item local inference and "
+        "excludes the network, unlike the Bedrock latencies. `labeler` rows (the teacher "
+        "ceiling) are kept out of the paired differences.",
+        "",
+    ]
+
+
+def _students_markdown(r: EvalResults) -> list[str]:
+    st = r.students
+    if st is None:
+        return []
+    out = [
+        "## Distilled students",
+        "",
+        "Headline rows use the seed picked on the training-validation split "
+        "(`evals/students/manifest.json`), chosen before scoring on the golden set. "
+        "Model-only F1 point estimates by seed:",
+        "",
+        "| student | headline seed | seeds | F1 per seed | mean +/- sd |",
+        "|---|---|---|---|---|",
+    ]
+    for s in st.seed_stats:
+        hs = "n/a" if s.headline_seed is None else str(s.headline_seed)
+        out.append(
+            f"| {s.alias} | {hs} | {', '.join(str(x) for x in s.seeds)} | "
+            f"{', '.join(_f(x) for x in s.f1_by_seed)} | {_f(s.mean)} +/- {_f(s.sd)} |"
+        )
+    out.append("")
+    if st.curve:
+        out += [
+            "Learning curve (model-only F1, mean over runs):",
+            "",
+            "| student | train labels | runs | F1 |",
+            "|---|---|---|---|",
+        ]
+        out += [f"| {c.alias} | {c.train_n} | {c.n_runs} | {_f(c.f1_mean)} |" for c in st.curve]
+        out.append("")
+    return out
+
+
 def render_markdown(r: EvalResults) -> str:
     out: list[str] = ["# Eval report", ""]
     if r.synthetic:
@@ -524,6 +677,7 @@ def render_markdown(r: EvalResults) -> str:
             else "`$/run` is not computed."
         ),
         "",
+        *_student_notes(r),
         "## Precision / recall / F1",
         "",
         "Positive = relevant. 95% percentile bootstrap CIs over pairs "
@@ -559,7 +713,9 @@ def render_markdown(r: EvalResults) -> str:
             )
     else:
         out.append("_Not computed: both models are needed._")
-    out += ["", "## Labeler agreement", ""]
+    out += [""]
+    out += _students_markdown(r)
+    out += ["## Labeler agreement", ""]
     out += agreement_lines(r) or ["_No agreement data._"]
     out += ["", "## Format failures", ""]
     for m in r.models:
@@ -670,7 +826,16 @@ def _round(x: Any) -> Any:
 
 
 def results_json(r: EvalResults) -> str:
-    return json.dumps(_round(r.model_dump(mode="json")), indent=2, sort_keys=True) + "\n"
+    data = r.model_dump(mode="json")
+    # Additive fields are omitted at their defaults so a run without students is byte-identical
+    # to the pre-distillation output.
+    if data.get("students") is None:
+        data.pop("students", None)
+    for m in data["models"]:
+        for k in ("kind", "seed", "local_s_per_1k_pairs"):
+            if m.get(k) in (None, "api"):
+                m.pop(k, None)
+    return json.dumps(_round(data), indent=2, sort_keys=True) + "\n"
 
 
 def write_outputs(r: EvalResults, out_dir: Path | None = None) -> None:
@@ -763,11 +928,59 @@ def _run_input(alias: str, outcomes: list[ScoreOutcome], recordings_dir: Path) -
     return ModelRunInput(alias, outcomes, cost, lat)
 
 
+def _load_students(
+    sdir: Path,
+    golden: Sequence[GoldenItem],
+    seed_runs: list[ModelRunInput],
+    curve_runs: list[ModelRunInput],
+) -> list[ModelRunInput]:
+    """Headline student runs (appended to `runs`); other seeds and curve runs go to the lists.
+    Pure JSON. Returns [] when there are no student files."""
+    from newsrel.distill.predictions import discover, load_student
+
+    files = discover(sdir)
+    if files is None:
+        return []
+    ids = {g.pair_id for g in golden}
+
+    def load(path: Path, alias: str | None = None) -> ModelRunInput:
+        run = load_student(path, expected_pair_ids=ids, alias=alias)
+        return replace(run, local_s_per_1k_pairs=files.s_per_1k_pairs.get(run.alias))
+
+    seed_runs += [load(p) for p in files.other_seeds]
+    curve_runs += [load(p) for p in files.curve]
+    return [load(p) for _a, p in sorted(files.headline.items())]
+
+
+def _teacher_run(path: Path, golden: Sequence[GoldenItem]) -> ModelRunInput:
+    """Teacher pass G (blind labels over the golden pairs) as a `labeler` row."""
+    from newsrel.evals.labels import read_label_csv
+    from newsrel.models import Judgment
+
+    rows = read_label_csv(path)
+    ids = {g.pair_id for g in golden}
+    outcomes = [
+        ScoreOutcome(
+            pair_id=pid,
+            model="teacher-opus",
+            status=ScoreStatus.OK,
+            judgment=Judgment(category=row.category, rationale=row.rationale),
+            usage=None,
+            request_key=f"teacher-g:{pid}",
+        )
+        for pid, row in sorted(rows.items())
+        if pid in ids
+    ]
+    return ModelRunInput("teacher-opus", outcomes, kind="labeler")
+
+
 def run_eval(
     *,
     fixture: bool = False,
     golden_path: Path | None = None,
     recordings_dir: Path | None = None,
+    students_dir: Path | None = None,
+    teacher_g_path: Path | None = None,
 ) -> EvalResults | None:
     """Offline eval. Returns None (caller prints SKIPPED) only if the golden file is absent;
     a missing recording raises RecordingMissing listing all missing keys."""
@@ -872,6 +1085,17 @@ def run_eval(
     for alias in aliases:
         outcomes = score_replay(alias, golden, watchlist, rdir)
         runs.append(_run_input(alias, outcomes, rdir))
+    seed_runs: list[ModelRunInput] = []
+    curve_runs: list[ModelRunInput] = []
+    delta_pairs: list[tuple[str, str]] = [("sonnet-4-6", "haiku-4-5")]
+    sdir = students_dir or (FIXTURE_DIR / "students" if fixture else STUDENTS_DIR)
+    extra_runs = _load_students(sdir, golden, seed_runs, curve_runs)
+    runs += extra_runs
+    for r in extra_runs:
+        delta_pairs += [(r.alias, "sonnet-4-6"), (r.alias, "haiku-4-5")]
+    g_path = teacher_g_path or (None if fixture else TEACHER_G_PATH)
+    if g_path is not None and g_path.is_file():
+        runs.append(_teacher_run(g_path, golden))
     if fixture:
         run_pairs = sum(1 for d in decisions if d.passed)
         run_basis = "the fixture golden pairs that pass the gates (no snapshot in the fixture)"
@@ -892,4 +1116,7 @@ def run_eval(
         split=split,
         prompt_version=PROMPT_VERSION,
         synthetic=fixture,
+        delta=delta_pairs,
+        seed_runs=seed_runs,
+        curve_runs=curve_runs,
     )
