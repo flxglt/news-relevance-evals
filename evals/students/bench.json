@@ -44,19 +44,19 @@
   },
   "qwen-lora": {
    "batch_size": 1,
-   "latency_ms_p50": 92.477,
-   "latency_ms_p95": 120.236,
+   "latency_ms_p50": 92.339,
+   "latency_ms_p95": 120.602,
    "n_pairs": 360,
    "peak_memory_mb": {
     "mlx_peak": 3473.2,
-    "process_rss": 3787.9
+    "process_rss": 3524.6
    },
-   "s_per_1k_pairs": 91.4652,
-   "seed": 0,
-   "throughput_pairs_per_s": 10.933,
-   "train_seconds": 2463.069629832986,
+   "s_per_1k_pairs": 98.2181,
+   "seed": 1,
+   "throughput_pairs_per_s": 10.181,
+   "train_seconds": 2679.8137812080095,
    "warmup": 20,
-   "weights_sha": "294dccec95a0a683b58c8b2f00fbc1a4436473a70444febb4536b4896f06c792"
+   "weights_sha": "247bacf633b092dd01f6aa999f0aa78578a81a319e019c4675170cfb1c3291d5"
   },
   "qwen-zeroshot": {
    "batch_size": 1,

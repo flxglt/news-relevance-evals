@@ -60,7 +60,7 @@ Relevance is derived from one of 14 categories ([`prompts/rubric.md`](prompts/ru
 | sonnet-4-6 | 0.822 [0.760, 0.874] | 0.900 | 0.757 | $3.9069 | $1.21 | 1368 ms | 2049 ms | n/a | 0.0% |
 | mbert-base | 0.816 [0.759, 0.868] | 0.784 | 0.850 | $0 API | $0 API | 9 ms | 12 ms | 4.5 s | 0.0% |
 | mbert-large | 0.822 [0.765, 0.875] | 0.822 | 0.822 | $0 API | $0 API | 15 ms | 23 ms | 11.5 s | 0.0% |
-| qwen-lora | 0.818 [0.758, 0.873] | 0.865 | 0.776 | $0 API | $0 API | 93 ms | 120 ms | 91.5 s | 0.0% |
+| qwen-lora | 0.818 [0.758, 0.873] | 0.865 | 0.776 | $0 API | $0 API | 93 ms | 120 ms | 98.2 s | 0.0% |
 | qwen-zeroshot | 0.554 [0.481, 0.620] | 0.444 | 0.738 | $0 API | $0 API | 112 ms | 276 ms | 139.4 s | 0.0% |
 | tfidf-lr | 0.795 [0.733, 0.851] | 0.777 | 0.813 | $0 API | $0 API | 1 ms | 1 ms | 0.2 s | 0.0% |
 | teacher-opus | 0.937 [0.901, 0.968] | 0.970 | 0.907 | n/a | n/a | n/a | n/a | n/a | 0.0% |
@@ -112,7 +112,7 @@ uv sync --group distill
 make distill-data            # network: history pool, sample, leakage filter, teacher batches
 # label data/distill/teacher/batches/*.csv with Opus agent sessions (data/distill/TEACHER_INSTRUCTIONS.md)
 make distill-teacher-merge   # validate + merge labels, agreement.json
-make distill-train distill-predict distill-bench   # about 3.5 hours end to end
+make distill-train distill-predict distill-bench distill-curve   # about 3.5 hours end to end
 make eval
 ```
 

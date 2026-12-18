@@ -101,7 +101,7 @@ Merged outputs (sha256): `data/distill/teacher/labels_T.csv` `e339a77acdef4fa0d7
 
 ## Training runs
 
-Run by `artifacts/distill/run_all.sh` on 2026-12-18 (local time), one job at a time. Step timings from
+Run on 2026-12-18 (local time), one job at a time, by a local script equivalent to `make distill-train distill-predict distill-bench distill-curve` (the `--sweep` flag is now in the Makefile). Step timings from
 `artifacts/distill/logs/run_all.log`:
 
 | step | start | end | wall-clock |
@@ -138,7 +138,7 @@ top edge of its grid, so a higher lr was not tried.
 | tfidf-lr | 0.57 ms | 0.89 ms | 0.21 | n/a |
 | mbert-base | 9.0 ms | 11.9 ms | 4.51 | MPS 2,065 MB driver |
 | mbert-large | 15.0 ms | 23.3 ms | 11.48 | MPS 3,097 MB driver |
-| qwen-lora | 92.5 ms | 120.2 ms | 91.47 | MLX peak 3,473 MB |
+| qwen-lora (headline seed 1, re-benched after the manifest fix) | 92.3 ms | 120.6 ms | 98.22 | MLX peak 3,473 MB |
 | qwen-zeroshot | 113.5 ms | 148.8 ms | 139.36 | MLX peak 4,389 MB |
 
 Student latency is local inference and excludes the network. The report's p50/p95 for students come from the

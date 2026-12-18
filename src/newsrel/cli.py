@@ -615,6 +615,17 @@ def distill_bench(
     bench.run_bench(students=_students(student))
 
 
+@distill_app.command("curve")
+def distill_curve(
+    student: Annotated[str, typer.Option(help="`tfidf-lr`, `mbert-base` or `all` (both)")] = "all",
+) -> None:
+    """Learning curve: retrain on nested label subsets -> evals/students/curve/ (distill group)."""
+    bench = _lazy("newsrel.distill.bench")
+    students = bench.CURVE_STUDENTS if student == "all" else (student,)
+    for path in bench.run_curve(students=students):
+        typer.echo(str(path))
+
+
 def main() -> None:  # pragma: no cover
     app()
 

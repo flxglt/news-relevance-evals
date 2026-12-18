@@ -59,8 +59,7 @@ record-run:  ## Live: one full pipeline run over the snapshot with Haiku 4.5 (bu
 	NRE_LLM_MODE=record $(UV) newsrel run --from-snapshot --model haiku-4-5
 
 budget:  ## Show the spend ledger
-	$(UV) newsrel budget \
-	distill-data distill-teacher-merge distill-train distill-predict distill-bench
+	$(UV) newsrel budget
 
 # ---- distillation (docs/distill-plan.md); train/predict/bench need `uv sync --group distill` ----
 distill-data:  ## NETWORK: history pool -> sample -> leakage filter -> T/K/G teacher batches
@@ -70,7 +69,7 @@ distill-teacher-merge:  ## Validate + merge teacher labels, agreement.json
 	$(UV) newsrel distill teacher-merge
 
 distill-train:  ## Train all students x seeds (hours; needs distill group)
-	uv run --group distill newsrel distill train --student all --seeds 0,1,2
+	uv run --group distill newsrel distill train --student all --seeds 0,1,2 --sweep
 
 distill-predict:  ## Score golden with all students -> evals/students/
 	uv run --group distill newsrel distill predict --student all --set golden
@@ -78,6 +77,9 @@ distill-predict:  ## Score golden with all students -> evals/students/
 distill-bench:  ## Latency/throughput of every student
 	uv run --group distill newsrel distill bench --student all
 
+distill-curve:  ## Learning curve: retrain tfidf-lr/mbert-base on 500/1000/2000/all labels x 3 seeds
+	uv run --group distill newsrel distill curve
+
 .PHONY: help setup lint typecheck test eval eval-fixture report-check tf-fmt tf-validate ci \
 	snapshot golden-sample golden-split bedrock-check record record-run budget \
-	distill-data distill-teacher-merge distill-train distill-predict distill-bench
+	distill-data distill-teacher-merge distill-train distill-predict distill-bench distill-curve

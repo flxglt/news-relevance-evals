@@ -4830,7 +4830,7 @@
       "kind": "local",
       "latency_p50_ms": 92.5298,
       "latency_p95_ms": 120.2947,
-      "local_s_per_1k_pairs": 91.4652,
+      "local_s_per_1k_pairs": 98.2181,
       "model_only": {
         "f1": {
           "high": 0.8727,
