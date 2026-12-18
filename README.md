@@ -2,18 +2,25 @@
 
 [![ci](https://github.com/flxglt/news-relevance-evals/actions/workflows/ci.yml/badge.svg)](https://github.com/flxglt/news-relevance-evals/actions/workflows/ci.yml)
 
-Scores public tech/EV headlines for relevance to a 16-company watchlist (deterministic gates, then Claude Haiku 4.5 or Sonnet 4.6 on Amazon Bedrock), measured against 360 pairs labeled by Claude agents and reviewed by the author.
+Scores public tech/EV headlines for relevance to a 16-company watchlist (deterministic gates, then Claude Haiku 4.5 or Sonnet 4.6 on Amazon Bedrock), measured against 360 pairs labeled by Claude agents and reviewed by the author. It also asks how much of that quality a small model running on a laptop recovers when trained on Claude Opus labels ([distillation](#distillation)).
 
-| model | F1 [95% CI], model-only (n=360) | P | R | $/1K pairs | end-to-end F1 on test (n=180) |
-|---|---|---|---|---|---|
-| Haiku 4.5 | 0.701 [0.621, 0.774] | 0.886 | 0.579 | $3.81 | 0.651 [0.522, 0.758] |
-| Sonnet 4.6 | 0.822 [0.760, 0.874] | 0.900 | 0.757 | $3.91 | 0.729 [0.614, 0.824] |
+| model | F1 [95% CI], model-only (n=360) | P | R | $/1K pairs | p50 | end-to-end F1 on test (n=180) |
+|---|---|---|---|---|---|---|
+| Haiku 4.5 | 0.701 [0.621, 0.774] | 0.886 | 0.579 | $3.81 | 1026 ms | 0.651 [0.522, 0.758] |
+| Sonnet 4.6 | 0.822 [0.760, 0.874] | 0.900 | 0.757 | $3.91 | 1368 ms | 0.729 [0.614, 0.824] |
+| ModernBERT-large (local) | 0.822 [0.765, 0.875] | 0.822 | 0.822 | $0 API | 15 ms | 0.735 [0.623, 0.822] |
+| Qwen2.5-1.5B + LoRA (local) | 0.818 [0.758, 0.873] | 0.865 | 0.776 | $0 API | 93 ms | 0.735 [0.623, 0.826] |
+| ModernBERT-base (local) | 0.816 [0.759, 0.868] | 0.784 | 0.850 | $0 API | 9 ms | 0.748 [0.651, 0.831] |
+| TF-IDF + logistic regression (local) | 0.795 [0.733, 0.851] | 0.777 | 0.813 | $0 API | 1 ms | 0.720 [0.608, 0.812] |
+| Qwen2.5-1.5B zero-shot (local) | 0.554 [0.481, 0.620] | 0.444 | 0.738 | $0 API | 112 ms | 0.556 [0.437, 0.661] |
+| Opus teacher, pass G (ceiling, not a competitor) | 0.937 [0.901, 0.968] | 0.970 | 0.907 | n/a | n/a | 0.812 [0.716, 0.891] |
 
-- **Sonnet's lead is significant model-only, not end-to-end.** Paired ΔF1 is +0.122 [0.058, 0.188] on all 360 pairs, almost all of it recall. After the gates, on the 180-pair test split, it is +0.078 [−0.025, 0.194], an interval that crosses zero.
-- **Same cost, so pick by quality.** List prices differ 3×; measured cost differs 1.03×. The ~2.5K-token cached prefix clears Sonnet 4.6's 1,024-token cache minimum (359 of 360 calls hit) but not Haiku 4.5's 4,096, so Haiku pays full input price on every call.
+- **Sonnet's lead over Haiku is significant model-only, not end-to-end.** Paired ΔF1 is +0.122 [0.058, 0.188] on all 360 pairs, almost all of it recall. After the gates, on the 180-pair test split, it is +0.078 [−0.025, 0.194], an interval that crosses zero.
+- **Students trained on 3,368 Opus labels are statistically indistinguishable from Sonnet.** ModernBERT-large vs Sonnet: ΔF1 0.000 [−0.061, 0.066]; vs Haiku: +0.122 [0.050, 0.202]. Local p50 is 1 to 93 ms (no network), against 1.0 to 1.4 s for the API models.
+- **Same cost for Haiku and Sonnet, so pick by quality.** List prices differ 3×; measured cost differs 1.03×. The ~2.5K-token cached prefix clears Sonnet 4.6's 1,024-token cache minimum (359 of 360 calls hit) but not Haiku 4.5's 4,096, so Haiku pays full input price on every call.
 - **Gates v2, tuned on the dev split only, lose 7 of 55 relevant test pairs (v1: 17)** while dropping 54.4% of test pairs before any LLM call. The whole study cost about $2.81 in live Bedrock calls; everything replays offline.
 
-End-to-end = gates then model, with gate-dropped pairs counted as not relevant. Brackets are 95% bootstrap CIs. Numbers come from
+End-to-end = gates then model, with gate-dropped pairs counted as not relevant. Brackets are 95% bootstrap CIs. Student latency is local inference and excludes the network, unlike the Bedrock latencies. Numbers come from
 `reports/results.json` (written by `make eval`) and the spend ledger `evals/recordings/ledger.jsonl`.
 
 ## Example
@@ -47,10 +54,16 @@ Relevance is derived from one of 14 categories ([`prompts/rubric.md`](prompts/ru
 
 <!-- results:start -->
 
-| model | F1 [95% CI] | precision | recall | $/1K pairs | $/run (310 post-gate pairs, gates v2) | p50 | p95 | fmt-fail |
-|---|---|---|---|---|---|---|---|---|
-| haiku-4-5 | 0.701 [0.621, 0.774] | 0.886 | 0.579 | $3.8096 | $1.18 | 1026 ms | 2839 ms | 0.3% |
-| sonnet-4-6 | 0.822 [0.760, 0.874] | 0.900 | 0.757 | $3.9069 | $1.21 | 1368 ms | 2049 ms | 0.0% |
+| model | F1 [95% CI] | precision | recall | $/1K pairs | $/run (310 post-gate pairs, gates v2) | p50 | p95 | local s/1K pairs | fmt-fail |
+|---|---|---|---|---|---|---|---|---|---|
+| haiku-4-5 | 0.701 [0.621, 0.774] | 0.886 | 0.579 | $3.8096 | $1.18 | 1026 ms | 2839 ms | n/a | 0.3% |
+| sonnet-4-6 | 0.822 [0.760, 0.874] | 0.900 | 0.757 | $3.9069 | $1.21 | 1368 ms | 2049 ms | n/a | 0.0% |
+| mbert-base | 0.816 [0.759, 0.868] | 0.784 | 0.850 | $0 API | $0 API | 9 ms | 12 ms | 4.5 s | 0.0% |
+| mbert-large | 0.822 [0.765, 0.875] | 0.822 | 0.822 | $0 API | $0 API | 15 ms | 23 ms | 11.5 s | 0.0% |
+| qwen-lora | 0.818 [0.758, 0.873] | 0.865 | 0.776 | $0 API | $0 API | 93 ms | 120 ms | 91.5 s | 0.0% |
+| qwen-zeroshot | 0.554 [0.481, 0.620] | 0.444 | 0.738 | $0 API | $0 API | 112 ms | 276 ms | 139.4 s | 0.0% |
+| tfidf-lr | 0.795 [0.733, 0.851] | 0.777 | 0.813 | $0 API | $0 API | 1 ms | 1 ms | 0.2 s | 0.0% |
+| teacher-opus | 0.937 [0.901, 0.968] | 0.970 | 0.907 | n/a | n/a | n/a | n/a | n/a | 0.0% |
 
 On the held-out test split (180 of the 360 golden pairs), gates v2 drop **54.4%** of golden pairs (98/180) and lose **7 of 55** relevant pairs (for comparison, v1: 65.6% dropped, 17/55 lost). On the full unlabeled snapshot (822 candidate pairs) the gates drop 71.4% (v1), 62.3% (v2).
 
@@ -61,6 +74,47 @@ On the held-out test split (180 of the 360 golden pairs), gates v2 drop **54.4%*
 
 Per-split tables, the per-gate backtest, the relevant pairs still lost to gates and the error tables are in
 [`reports/eval_report.md`](reports/eval_report.md).
+
+## Distillation
+
+Can a small model on a laptop match Sonnet at this task? Design and pre-registered comparison: [`docs/distill-plan.md`](docs/distill-plan.md); run log: [`data/distill/RUNLOG.md`](data/distill/RUNLOG.md).
+
+**Setup**
+
+- **Teacher:** Claude Opus, run as Claude Code agent sessions (not an API key), one fresh session per 120-row batch under the same rubric as the golden labels. 41 batches: 34 for training labels, 4 for self-agreement, 3 over the golden pairs (the ceiling).
+- **Data:** 4,080 pairs sampled from 4 historical sources (HN Algolia plus Electrek, TechCrunch and Ars Technica paged feeds, 2026-05-28 to 2026-11-26), metadata only. A leakage filter against the golden set (article id, URL, near-duplicate titles) leaves 0 overlap.
+- **Split and selection:** temporal split, 3,368 train and 712 validation (last four weeks). Learning rates, thresholds, epochs and the headline seed were chosen on validation only (importance-weighted F1); the golden set was never read for selection.
+- **Students:** TF-IDF + logistic regression, ModernBERT-base and -large (PyTorch MPS), Qwen2.5-1.5B zero-shot and LoRA (MLX), on an M2 Max. All predict the 14 categories; relevance is derived, as for the LLMs.
+
+**Teacher quality.** Opus agrees with itself on 480 re-labeled pairs: binary κ 0.936 (raw agreement 97.3%, Wilson 95% [95.4%, 98.4%]), category κ 0.877. Against the golden labels the teacher scores F1 0.937 (P 0.970, R 0.907). That is a ceiling for imitation, not an accuracy figure: the golden labels are themselves an Opus consensus.
+
+**Results** (model-only, 360 golden pairs; table at the top)
+
+- **ModernBERT-large, Qwen LoRA and ModernBERT-base reach Sonnet-level F1.** Paired ΔF1 vs Sonnet: 0.000 [−0.061, 0.066], −0.005 [−0.071, 0.068] and −0.006 [−0.070, 0.061]. Every interval includes 0, so they are statistically indistinguishable from Sonnet, not better.
+- **They beat Haiku at the model-only level:** +0.122 [0.050, 0.202], +0.117 [0.040, 0.199], +0.116 [0.041, 0.195]. End-to-end on the test split no student differs significantly from Sonnet or Haiku.
+- **TF-IDF is a strong floor:** 0.795 [0.733, 0.851] in about 1 ms per pair (+0.094 [0.010, 0.183] vs Haiku, −0.028 [−0.103, 0.049] vs Sonnet).
+- **Fine-tuning is what matters.** The same Qwen model zero-shot scores 0.554 [0.481, 0.620], below Haiku.
+- **Speed:** p50 15 ms (ModernBERT-large), 9 ms (base), 93 ms (Qwen LoRA), 1 ms (TF-IDF), against 1,026 ms (Haiku) and 1,368 ms (Sonnet). Measured on the laptop with no network, so the comparison favors the students.
+- **Seed spread** (model-only F1 over 3 seeds; headline seed picked on validation): ModernBERT-large 0.817 ± 0.008, Qwen LoRA 0.815 ± 0.028 (0.786 to 0.842), ModernBERT-base 0.797 ± 0.030 (0.762 to 0.816). A single seed can move F1 by about 0.03.
+- **Learning curve:** ModernBERT-base goes from 0.683 to 0.805 as labels grow from 500 to 3,368; TF-IDF is flat at about 0.77 to 0.80 from 500 labels on.
+
+**Caveats**
+
+- **Same yardstick.** The teacher and the golden labels come from the same model family (Opus), so student scores may be optimistic against human truth. On the 60 author-labeled rows, the only labels not produced by Opus, the students score lower (ModernBERT 0.688, Qwen LoRA 0.621, TF-IDF 0.667, against Sonnet 0.759, Haiku 0.714 and the teacher 0.710). n = 60 and the intervals are about 0.35 wide, so this is a flag, not a finding.
+- **Temporal and feed shift.** Training data is May to November, golden is December. On the 48 golden pairs (20 relevant) from RSS feeds never seen in training, ModernBERT-large scores 0.837 [0.690, 0.941] against 0.819 [0.752, 0.877] on seen feeds (n = 312). No drop is visible, but the interval is wide; see the unseen-feed table in [`reports/eval_report.md`](reports/eval_report.md).
+- **Wide intervals.** 107 relevant pairs in all; "no significant difference" is the defensible reading of every student-vs-Sonnet comparison.
+- **Dollar savings are small at this volume.** A weekly run costs about $1.2 with Sonnet. The value of a student is latency, offline operation, no per-call vendor dependency, and scale: API cost grows with watchlist and feed volume, the student's does not.
+
+**Reproduce.** `make eval` replays the committed prediction files (`evals/students/*.jsonl`) offline. Training needs Apple silicon and the `distill` group; weights and adapters are not committed (`artifacts/` is gitignored), and MPS training is not bit-deterministic, so a retrain lands within seed noise of the committed numbers.
+
+```bash
+uv sync --group distill
+make distill-data            # network: history pool, sample, leakage filter, teacher batches
+# label data/distill/teacher/batches/*.csv with Opus agent sessions (data/distill/TEACHER_INSTRUCTIONS.md)
+make distill-teacher-merge   # validate + merge labels, agreement.json
+make distill-train distill-predict distill-bench   # about 3.5 hours end to end
+make eval
+```
 
 ## What broke / limitations
 
@@ -193,9 +247,11 @@ Live (your own AWS profile with Bedrock model access; the budget ledger caps spe
 AWS_PROFILE=<yours> AWS_REGION=us-east-1 make bedrock-check record
 ```
 
+Students (Apple silicon, hours of compute, no API spend): see [Distillation](#distillation).
+
 ## Data and licensing
 
-Metadata only (URL, title, domain, date, truncated publisher description); article bodies are never fetched. See [DATA_NOTICE.md](DATA_NOTICE.md). Code is MIT, see [LICENSE](LICENSE).
+Metadata only (URL, title, domain, date, truncated publisher description); article bodies are never fetched. The distillation set adds historical HN and RSS metadata of the same kind plus Opus teacher labels (model output). See [DATA_NOTICE.md](DATA_NOTICE.md). Code is MIT, see [LICENSE](LICENSE).
 
 ## Glossary
 

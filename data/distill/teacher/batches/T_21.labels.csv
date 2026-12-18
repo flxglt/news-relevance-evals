@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+fe73108af72b1b57:byd,other_not_relevant,high,Crypto playbook does not mention BYD; fails subject test.
+e5b169cd26b0ec92:micron,partnership_customer,low,"Micron locking five-year memory prices implies long-term customer supply agreements; title-only, ambiguous."
+719adfbfe25ff38d:byd,product_business,high,BYD's new uncapped liability policy for its driving system is a company-specific business move.
+ec31b342e0c5d5c8:amazon,other_not_relevant,high,Mars dust article does not involve Amazon; fails subject test.
+1224eab7439ee9c5:intel,other_not_relevant,high,Google privacy policy story does not involve Intel; fails subject test.
+014ceec41d32275c:cloudflare,product_business,high,Cloudflare launches open-weight models and a fine-tuning platform; new product with business impact.
+c142d0821d5467bc:amd,consumer_content,high,"Developer how-to tutorial on AMD Quark; how-to content, no company event."
+82c75c7f7c7a6d89:intel,product_business,high,Intel 18A process node gains space-grade qualification; product milestone for the foundry business.
+0eb93101d1d938d9:tesla,opinion_no_news,low,"Explainer on how a hypothetical Tesla-SpaceX merger aids Musk's pay; speculation, title-only."
+4a71be1928c8115d:byd,consumer_content,low,Critique of Denza N9 weight; consumer product commentary without business impact signal.
+620e272063b263f6:microsoft,product_business,high,Microsoft launches Project Solara AI device platform; new platform launch.
+9c15e014464735eb:cloudflare,other_not_relevant,low,"GitHub repository page, not a news event about Cloudflare; title-only, ambiguous."
+3d9b0b4faee90aca:nvidia,strategy_ma,high,Nvidia invests $3.5B in MediaTek; investment by the company.
+d27901a48c4d14b6:tsmc,product_business,low,"TSMC page on A14 process technology; likely roadmap node, title-only, ambiguous."
+68e0f587de9ffeb2:microsoft,strategy_ma,high,Microsoft creates AI deployment company with $2.5B commitment; major strategic investment.
+1cc334d678515bb4:cloudflare,opinion_no_news,high,Personal blog complaint about Cloudflare AI blocking; opinion without new company fact.
+336689aad0afcdcf:tesla,legal_regulatory,high,NHTSA rules on Tesla door-release defect petition; regulatory decision naming Tesla.
+15616b72f410f1ab:intel,other_not_relevant,high,Microsoft terminal announcement does not involve Intel; fails subject test.
+64239297e4f0e193:cloudflare,other_not_relevant,high,"Cloudflare speed test tool page, not a news development."
+0c7fbd8c621da883:tesla,product_business,low,"Tesla renames FSD in Europe; product branding change with market impact, title-only, ambiguous."
+0f8d61d37850d863:amazon,consumer_content,high,"Consumer tip on viewing Amazon's shopper profiling; consumer content, no company event."
+dfaebddedc70629b:cloudflare,passing_mention,low,"Subject is the KVGuard research tool; Cloudflare's past leak is context, not new company event."
+67589e08baa616ea:arm,other_not_relevant,high,OpenAI agent swarm story does not involve Arm; fails subject test.
+1aef6496f7bdd1cc:amazon,passing_mention,low,Einride's Tesla Semi order is the subject; Amazon is one listed end customer.
+37bdc8d2df6f189f:byd,other_not_relevant,high,Health science article unrelated to BYD.
+14d61e2747693570:tsmc,operations_supply,high,TSMC seeks alternative factory equipment against rare-earth curbs; supply chain action.
+feb2d68f3882dfc3:micron,wrong_entity,high,"Micron here is an Oberon-like programming language, not Micron Technology."
+990b533cbb64ab7a:nvidia,legal_regulatory,low,US investigation of spy plot targeting Nvidia's CEO tied to chip smuggling; investigation naming company.
+4dcb7dd7269a359a:tesla,other_not_relevant,low,Individual's Autopilot crash anecdote; no new Tesla company development.
+3264f5406e19f650:amazon,other_not_relevant,high,xAI turbine lawsuit does not involve Amazon; fails subject test.
+e7ac4c2a979ab99b:microsoft,opinion_no_news,low,Mozilla advocacy post on Microsoft's Edge steering; commentary without new reported fact.
+0f140e0889d4a4e0:byd,product_business,high,BYD opens pre-orders for new Seagull model; vehicle model launch.
+ca558b1407537dcb:tesla,legal_regulatory,high,NHTSA opens investigation into Tesla Cybercab self-certification; regulatory probe.
+542b147fd460e6dd:amd,consumer_content,high,Product review of AMD Ryzen CPU; consumer review.
+eacb7fc5504f72be:intel,passing_mention,high,Show HN tool supports Intel GPUs among others; Intel not the subject.
+501de8e1d22f4184:amd,other_not_relevant,high,Game map georeferencing post unrelated to AMD.
+447ee4d2b3d33316:amazon,opinion_no_news,low,"Stratechery analysis of Google and Amazon earnings; commentary, no new reported fact, title-only."
+fb58a79e74bffac5:byd,consumer_content,low,Flashy feature on upcoming BYD luxury EV; consumer product feature without business impact signal.
+1fa28576b5945132:microsoft,product_business,high,Microsoft's Project Solara OS for AI gadgets; new platform launch.
+cf70a1306fb25d01:byd,consumer_content,low,"CT scan teardown of BYD parts; technical curiosity, no company event."
+c2ed9c625c1944ab:amazon,opinion_no_news,low,"Analysis of hyperscaler spending across Microsoft, AWS, Anthropic; AWS one of several, commentary."
+b4ed7c6d4f0bc384:microsoft,operations_supply,low,"Reported Microsoft 365 data outage for nonprofits; outage, title-only, ambiguous source."
+5b37302a0566f25c:amd,other_not_relevant,high,Promotional webinar on AMD FPGAs; no news development.
+f466550568952bf8:amazon,financial_results,low,"Moody's warns on credit of Amazon and peers; credit rating effect, though Amazon shares headline."
+51231c0136644c85:micron,other_not_relevant,high,Chevron-Microsoft power deal does not involve Micron; fails subject test.
+ad4b4baf9cfceb61:byd,passing_mention,high,Kia comparison test win; BYD Sealion is one item in a comparison.
+d828e5d5bec2119b:tesla,operations_supply,high,Tesla to wind down Cybertruck production in Texas; production change.
+3c88435922619112:tesla,consumer_content,high,Browser game themed on Tesla Roadster; gaming content.
+cab7420672e42073:amazon,consumer_content,low,"AI-written game guides on Amazon's store; consumer-facing quality story, no company action."
+f9304fc89f0824e8:tesla,passing_mention,high,Tax deduction explainer for fleets; Tesla Semi mentioned only in passing.
+05eec6204df867e5:byd,product_business,high,BYD reveals Denza N8L EV with pricing; new vehicle model.
+ecec77c9389a75d5:tesla,legal_regulatory,high,US agency orders Tesla to answer Cybercab certification questions; regulatory action.
+a21be8da5be1d3ff:cloudflare,product_business,high,Cloudflare launches Turnstile Spin agent setup feature; product launch.
+7a3a3d5411f34faa:tesla,financial_results,high,Tesla earnings fall on research spending; earnings report.
+86f70bb66c3bfdda:amazon,other_not_relevant,high,Omarchy on Mac unrelated to Amazon.
+105278734d9ec490:amazon,other_not_relevant,high,Sony suit against Anthropic does not name Amazon; fails subject test.
+78c0c807a5289ffe:cloudflare,passing_mention,high,Trend piece on machine-oriented internet; Cloudflare is one of several companies.
+6a767cc03c03b714:byd,other_not_relevant,high,Programming article unrelated to BYD.
+b7d4e76596d48778:byd,other_not_relevant,high,Assembly snipping tool unrelated to BYD.
+4920b8f31c439589:intel,other_not_relevant,high,Codebase intelligence tool post unrelated to Intel.
+5f55e1160c55ca96:intel,other_not_relevant,high,DeepSeek model analysis unrelated to Intel.
+b46619e2a97043a3:amazon,other_not_relevant,high,Microsoft China cloud job cuts do not name Amazon; fails subject test.
+b7a5e192b19d1293:byd,other_not_relevant,high,UK law item unrelated to BYD.
+e8e9ee29ba3a47c3:amazon,consumer_content,high,Prime Day deals roundup; deals/discounts content.
+15747e96e4a82b14:amd,other_not_relevant,high,GrapheneOS port unrelated to AMD.
+ac640efe75d5494f:amazon,other_not_relevant,high,Uranium startup news unrelated to Amazon.
+bc035407f8f425b6:byd,other_not_relevant,high,GoPro acquisition unrelated to BYD.
+67209a86b0cb79bc:microsoft,consumer_content,high,"Developer how-to on C++/WinRT; how-to content, no company event."
+2410eac159cc60f4:byd,other_not_relevant,high,Medical research unrelated to BYD.
+809f951267b5054b:tesla,strategy_ma,low,Tesla axes Cybertruck as focus shifts to robotics and AI; major strategic shift.
+1ac652cb55a9c0e8:microsoft,leadership_org,high,"Microsoft lays off about 4,800 employees; layoffs."
+0a80480eed992f90:cloudflare,operations_supply,high,Cloudflare Workers and Pages build errors on status page; service outage.
+d1ba9c921bb2a467:microsoft,passing_mention,high,Local cloud emulator tool; Azure is one of three in a list.
+b89c64d1c257f677:tsmc,product_business,low,TSMC signals desire to raise prices amid demand; pricing change with business impact.
+a68c939617196e7c:microsoft,other_not_relevant,low,Developer complaint about GitHub issues for VS Code tooling; no company event.
+fa588d2692c0c41e:nvidia,product_business,low,"Nvidia GTC Taipei keynote video likely carries product announcements; title-only, ambiguous."
+f81d998199c49123:micron,other_not_relevant,high,NixOS MicroVM framework unrelated to Micron.
+2c9136f671881a56:microsoft,passing_mention,high,Open-source incident agent covers AWS and Azure; Microsoft not the subject.
+c2faa75a0ddcdddf:byd,other_not_relevant,high,Omarchy video unrelated to BYD.
+e79981c93dbd4470:byd,other_not_relevant,high,BYOC deployment article unrelated to BYD.
+74408679e9eab702:asml,other_not_relevant,high,YouTube ASMR bans unrelated to ASML.
+b27a2c5e63ccc977:arm,other_not_relevant,high,BYD supercar crash story does not involve Arm.
+920a745cd2931524:microsoft,leadership_org,high,"Microsoft offers buyouts to about 60,000 employees; workforce reorganization."
+e28f373ad33bce3b:micron,other_not_relevant,high,DIY game console on microcontroller unrelated to Micron.
+3244688bd12ca734:arm,other_not_relevant,high,OpenAI misalignment reports unrelated to Arm.
+60be04e7635f1eab:tesla,passing_mention,low,Podcast roundup of multiple EV stories; Tesla items within a news roundup.
+b1c973af926cbdaa:amazon,product_business,low,"Claim AWS became easier to use suggests product change; title-only, ambiguous."
+591236888382df2b:microsoft,opinion_no_news,high,Nadella prediction about AI agents; speculation without new company fact.
+b0dc0a3d8ed06401:byd,product_business,high,BYD launches Denza Z9GT in Europe and UK; market launch of vehicle.
+cede3b0bff5c5057:byd,market_commentary,low,"Motley Fool piece on BYD topping Tesla; investor commentary, title-only."
+24e3ef53880eb9e0:nvidia,passing_mention,high,Third-party CUDA profiler Show HN; Nvidia not the subject.
+58b361c51dcabb60:cloudflare,passing_mention,low,"Hobby hack against Cloudflare CAPTCHAs; the project is the subject, not Cloudflare."
+3b11f63da9f371e9:intel,stale_rehash,low,"Likely retrospective on an old Intel chip; no new company event, title-only."
+ae3817eba1089447:amd,passing_mention,low,Research on cross-vendor inference reproducibility; AMD hardware is a comparison item.
+38f5bccf000ce296:amd,other_not_relevant,high,Essay unrelated to AMD.
+68ab59eb8c1457c9:byd,product_business,high,BYD unveils Denza Z9S luxury sedan; new vehicle model.
+3bce1ef3c28bd98d:arm,wrong_entity,high,"Viking robotic arm, not Arm Holdings."
+add9c3778af169bf:microsoft,stale_rehash,high,Historical story of Microsoft's past SQL Server filesystem attempt; retrospective.
+8b01091aafe15317:amd,partnership_customer,high,AMD and Cerebras form partnership; named partnership.
+7a27bda7080742f2:amazon,other_not_relevant,high,Epic Games news does not involve Amazon.
+8d3c2c06936a6714:oracle,partnership_customer,high,Tencent leases 100k AI chips from Oracle in $7B deal; major customer contract.
+d3518753d6822199:asml,financial_results,low,"ASML executive discloses no sales in Europe; revenue disclosure, title-only."
+1d4612fd7dccc078:oracle,operations_supply,high,Oracle's New Mexico data center plan delayed by gas pipeline; data center operations.
+0b4353c40f3f9b9a:intel,other_not_relevant,high,AI forecasting article unrelated to Intel.
+a0fec5428289c287:arm,other_not_relevant,high,Apple EU tracking prompts unrelated to Arm.
+a136abb70f121a0d:amazon,operations_supply,low,Amazon's Kuiper launch providers underdelivering; supply-chain effect on Amazon's operations.
+7509ec94d01473f0:amazon,passing_mention,high,Third-party DynamoDB GUI; Amazon not the subject.
+1d110524b2db731c:byd,product_business,low,"BYD testing new boxy SUV spotted; upcoming vehicle model, early reveal."
+a3e0984a586846b8:tesla,consumer_content,high,Tesla Roadster browser game; gaming content.
+3412ff426fef6de3:amazon,passing_mention,high,Conference agenda promo; AWS one of several featured companies.
+d986b3aaf24c0529:byd,operations_supply,low,BYD doubles Brazil market share after local plant opening; sales and plant performance.
+e04d1da693503b0f:amd,other_not_relevant,high,Google game tool unrelated to AMD.
+9cac228df8248e29:amazon,consumer_content,high,Post-Prime Day deals roundup; deals/discounts content.
+8b1a8c0cf496cc6c:cloudflare,passing_mention,high,Self-hosting how-to using Cloudflare among other services; Cloudflare one of several.
+543632a1e1666f07:rivian,consumer_content,high,Hands-on test of Rivian-spinoff e-bike; consumer review content.
+bce0ffcba988b4ea:amd,other_not_relevant,high,Google Search backlash unrelated to AMD.
+f9ca417ed2abf1aa:byd,other_not_relevant,high,Publisher bot policy unrelated to BYD.
+a738da76d7794f65:amazon,other_not_relevant,high,FTC subscription scam suit does not name Amazon; fails subject test.
+7657fe17501b73d5:amazon,opinion_no_news,low,"Commentary praising Amazon's datacenter networking; opinion without new fact, title-only."
+8bb2b04fa7d3dd86:tesla,consumer_content,low,"Owner anecdote on FSD speeding ticket; consumer product experience, no business impact signal."

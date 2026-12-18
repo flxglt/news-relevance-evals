@@ -1,0 +1,93 @@
+{
+ "dropped": {
+  "duplicate_articles": 126,
+  "leakage": 10,
+  "outside_window": 0,
+  "undated": 0
+ },
+ "dropped_by_rule": {
+  "article_id": 8,
+  "title_exact": 2,
+  "title_ngram": 0,
+  "title_tokens": 0,
+  "url": 0
+ },
+ "golden_articles": 334,
+ "hit_by_rule": {
+  "article_id": 8,
+  "title_exact": 3,
+  "title_ngram": 3,
+  "title_tokens": 3,
+  "url": 8
+ },
+ "near_miss_band": [
+  0.5,
+  0.7
+ ],
+ "near_misses": [
+  {
+   "article_id": "57ef7dac51151071",
+   "golden_title": "Koala73/worldmonitor: Open-source real-time global intelligence dashboard",
+   "title": "World Monitor open-source, real-time global intelligence dashboard",
+   "token_jaccard": 0.6364
+  },
+  {
+   "article_id": "e98b43e9c238cebf",
+   "golden_title": "Show HN: A music game where you play gigs, make a record, earn gear",
+   "title": "Show HN: Jam – A music making game where you play gigs to earn studio gear",
+   "token_jaccard": 0.6154
+  },
+  {
+   "article_id": "806da837ae575e55",
+   "golden_title": "Artificial Intelligence in Editing (2025)",
+   "title": "The Microeconomics of Artificial Intelligence (2025)",
+   "token_jaccard": 0.6
+  },
+  {
+   "article_id": "1ea3e75f96c3dd88",
+   "golden_title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+   "title": "Artificial Analysis Intelligence Index v4.1.1",
+   "token_jaccard": 0.5455
+  },
+  {
+   "article_id": "054b178ede608ef7",
+   "golden_title": "Nvidia CEO Huang acknowledged more affairs with foreigners",
+   "title": "Jensen Huang Resigns as Nvidia CEO After Affairs",
+   "token_jaccard": 0.5
+  },
+  {
+   "article_id": "2f0bdc9f1641da45",
+   "golden_title": "Why the SpaceX-Tesla merger fell apart",
+   "title": "The Tesla-SpaceX merger explained",
+   "token_jaccard": 0.5
+  },
+  {
+   "article_id": "48af17c30ea2a143",
+   "golden_title": "Artificial Intelligence in Editing (2025)",
+   "title": "Protecting the grid with artificial intelligence (2025)",
+   "token_jaccard": 0.5
+  },
+  {
+   "article_id": "d6b2eba72a3fc8ee",
+   "golden_title": "Colorado’s largest solar farm is now online",
+   "title": "Sicily is now home to Italy’s largest solar farm",
+   "token_jaccard": 0.5
+  },
+  {
+   "article_id": "d84029b9c2e023ee",
+   "golden_title": "Why the SpaceX-Tesla merger fell apart",
+   "title": "SpaceX and Tesla Explore Merger",
+   "token_jaccard": 0.5
+  }
+ ],
+ "pool_articles_dropped": 7,
+ "pool_pairs_dropped": 10,
+ "pool_pairs_in": 16926,
+ "post_filter_overlaps": {
+  "article_id": 0,
+  "title_exact": 0,
+  "title_ngram": 0,
+  "title_tokens": 0,
+  "url": 0
+ }
+}

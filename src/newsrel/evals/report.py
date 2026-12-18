@@ -41,6 +41,7 @@ from newsrel.models import (
     GoldenItem,
     ScoreOutcome,
     ScoreStatus,
+    SourceKind,
 )
 
 REPORTS_DIR = REPO_ROOT / "reports"
@@ -50,6 +51,7 @@ GOLDEN_PATH = REPO_ROOT / "data" / "golden" / "golden.jsonl"
 RECORDINGS_DIR = REPO_ROOT / "evals" / "recordings"
 STUDENTS_DIR = REPO_ROOT / "evals" / "students"
 TEACHER_G_PATH = REPO_ROOT / "data" / "distill" / "teacher" / "labels_G.csv"
+TEACHER_AGREEMENT_PATH = REPO_ROOT / "data" / "distill" / "teacher" / "agreement.json"
 FIXTURE_DIR = REPO_ROOT / "tests" / "fixtures" / "eval"
 FIXTURE_WATCHLIST = REPO_ROOT / "tests" / "fixtures" / "watchlist_fictional.yaml"
 FIXTURE_WINDOW_END_DATE = date(2026, 12, 16)  # window = the 7 days ending that day
@@ -159,9 +161,36 @@ class CurvePoint(BaseModel):
     f1_mean: float
 
 
+class FeedSlice(BaseModel):
+    """Model-only F1 of one model on golden pairs from unseen or seen feeds."""
+
+    alias: str
+    kind: str  # api | local | labeler
+    slice: str  # unseen | seen
+    n: int
+    n_relevant: int
+    f1: MetricCI
+
+
+class TeacherAgreement(BaseModel):
+    """Teacher quality, read from data/distill/teacher/agreement.json."""
+
+    k_n: int
+    k_kappa_binary: float
+    k_kappa_category: float
+    k_raw_binary: float
+    g_f1: float
+    g_precision: float
+    g_recall: float
+    g_n: int
+
+
 class StudentsSection(BaseModel):
     seed_stats: list[StudentSeedStat]
     curve: list[CurvePoint]
+    training_feeds: list[str] = []  # feed ids seen in training (HN is the other training source)
+    feed_slices: list[FeedSlice] = []
+    teacher: TeacherAgreement | None = None
 
 
 class EvalResults(BaseModel):
@@ -258,6 +287,7 @@ def build_results(
     delta: Sequence[tuple[str, str]] = (("sonnet-4-6", "haiku-4-5"),),
     seed_runs: Sequence[ModelRunInput] = (),
     curve_runs: Sequence[ModelRunInput] = (),
+    teacher_agreement: TeacherAgreement | None = None,
     top_k: int = 8,
 ) -> EvalResults:
     """Deterministic: seeded bootstraps, golden sorted by pair_id."""
@@ -385,7 +415,9 @@ def build_results(
         run_pairs_basis=run_pairs_basis,
         models=models,
         deltas=deltas,
-        students=_students_section(items, y_true, runs, seed_runs, curve_runs),
+        students=_students_section(
+            items, y_true, runs, seed_runs, curve_runs, preds, teacher_agreement
+        ),
     )
 
 
@@ -394,12 +426,56 @@ def _f1_point(items: Sequence[GoldenItem], y_true: Sequence[bool], run: ModelRun
     return f1_score(y_true, pred)
 
 
+def training_feed_ids() -> frozenset[str]:
+    """RSS feed ids the students were trained on (the paged feeds; HN is the other source)."""
+    from newsrel.distill.history import DEFAULT_PAGED_FEEDS
+
+    return frozenset(f.id for f in DEFAULT_PAGED_FEEDS)
+
+
+def is_unseen_feed(item: GoldenItem, train_feeds: frozenset[str]) -> bool:
+    """True for RSS items whose feed was not walked for training. HN items are in-distribution
+    (HN is a training source), so they count as seen."""
+    return item.article.source == SourceKind.RSS and item.article.source_ref not in train_feeds
+
+
+def feed_slices(
+    items: Sequence[GoldenItem],
+    y_true: Sequence[bool],
+    preds: Mapping[str, Sequence[bool]],
+    runs: Sequence[ModelRunInput],
+    train_feeds: frozenset[str],
+) -> list[FeedSlice]:
+    out: list[FeedSlice] = []
+    for name, want_unseen in (("unseen", True), ("seen", False)):
+        idx = [i for i, g in enumerate(items) if is_unseen_feed(g, train_feeds) == want_unseen]
+        if not idx:
+            continue  # nothing to score (e.g. the fixture has no HN or paged-feed items)
+        yt = [y_true[i] for i in idx]
+        for r in runs:
+            yp = [preds[r.alias][i] for i in idx]
+            ci = bootstrap_ci(yt, yp, f1_score, n_resamples=N_RESAMPLES, seed=0)
+            out.append(
+                FeedSlice(
+                    alias=r.alias,
+                    kind=r.kind,
+                    slice=name,
+                    n=len(idx),
+                    n_relevant=sum(yt),
+                    f1=_ci(ci),
+                )
+            )
+    return out
+
+
 def _students_section(
     items: Sequence[GoldenItem],
     y_true: Sequence[bool],
     runs: Sequence[ModelRunInput],
     seed_runs: Sequence[ModelRunInput],
     curve_runs: Sequence[ModelRunInput],
+    preds: Mapping[str, Sequence[bool]],
+    teacher: TeacherAgreement | None,
 ) -> StudentsSection | None:
     local = [r for r in runs if r.kind == "local"]
     if not local:
@@ -433,7 +509,14 @@ def _students_section(
         CurvePoint(alias=a, train_n=n, n_runs=len(v), f1_mean=statistics.fmean(v))
         for (a, n), v in sorted(cur.items())
     ]
-    return StudentsSection(seed_stats=stats, curve=curve)
+    feeds = training_feed_ids()
+    return StudentsSection(
+        seed_stats=stats,
+        curve=curve,
+        training_feeds=sorted(feeds),
+        feed_slices=feed_slices(items, y_true, preds, runs, feeds),
+        teacher=teacher,
+    )
 
 
 # ---- rendering ------------------------------------------------------------------------------
@@ -649,6 +732,44 @@ def _students_markdown(r: EvalResults) -> list[str]:
         ]
         out += [f"| {c.alias} | {c.train_n} | {c.n_runs} | {_f(c.f1_mean)} |" for c in st.curve]
         out.append("")
+    if st.feed_slices:
+        out += _feed_slice_markdown(st)
+    if st.teacher is not None:
+        t = st.teacher
+        out += [
+            f"Teacher quality (`data/distill/teacher/agreement.json`): self-agreement K vs T "
+            f"(n={t.k_n}) binary kappa {_f(t.k_kappa_binary)}, category kappa "
+            f"{_f(t.k_kappa_category)}, raw binary agreement {t.k_raw_binary:.1%}; teacher pass "
+            f"G vs golden (n={t.g_n}) F1 {_f(t.g_f1)}, P {_f(t.g_precision)}, "
+            f"R {_f(t.g_recall)}.",
+            "",
+        ]
+    return out
+
+
+def _feed_slice_markdown(st: StudentsSection) -> list[str]:
+    feeds = ", ".join(st.training_feeds)
+    by_alias: dict[str, dict[str, FeedSlice]] = {}
+    for fs in st.feed_slices:
+        by_alias.setdefault(fs.alias, {})[fs.slice] = fs
+    first = next(iter(by_alias.values()))
+
+    def head(name: str) -> str:
+        fs = first.get(name)
+        return f"{name} feeds (n={fs.n}, relevant={fs.n_relevant})" if fs else f"{name} feeds (n=0)"
+
+    out = [
+        "Unseen-feed slice (model-only F1 [95% CI]). Students were trained on HN plus the "
+        f"paged RSS feeds {feeds}. Golden RSS items from any other feed are unseen; HN items "
+        "and items from those three feeds are seen.",
+        "",
+        f"| model | {head('unseen')} | {head('seen')} |",
+        "|---|---|---|",
+    ]
+    for alias, d in by_alias.items():
+        cells = [_mci(d[k].f1) if k in d else "n/a" for k in ("unseen", "seen")]
+        out.append(f"| {alias} | {cells[0]} | {cells[1]} |")
+    out.append("")
     return out
 
 
@@ -974,6 +1095,21 @@ def _teacher_run(path: Path, golden: Sequence[GoldenItem]) -> ModelRunInput:
     return ModelRunInput("teacher-opus", outcomes, kind="labeler")
 
 
+def load_teacher_agreement(path: Path) -> TeacherAgreement:
+    d = json.loads(path.read_text())
+    k, g = d["K_vs_T"], d["G_vs_golden"]
+    return TeacherAgreement(
+        k_n=k["n"],
+        k_kappa_binary=k["kappa_binary"],
+        k_kappa_category=k["kappa_category"],
+        k_raw_binary=k["raw_binary"],
+        g_f1=g["f1"],
+        g_precision=g["precision"],
+        g_recall=g["recall"],
+        g_n=g["n"],
+    )
+
+
 def run_eval(
     *,
     fixture: bool = False,
@@ -981,6 +1117,7 @@ def run_eval(
     recordings_dir: Path | None = None,
     students_dir: Path | None = None,
     teacher_g_path: Path | None = None,
+    teacher_agreement_path: Path | None = None,
 ) -> EvalResults | None:
     """Offline eval. Returns None (caller prints SKIPPED) only if the golden file is absent;
     a missing recording raises RecordingMissing listing all missing keys."""
@@ -1096,6 +1233,8 @@ def run_eval(
     g_path = teacher_g_path or (None if fixture else TEACHER_G_PATH)
     if g_path is not None and g_path.is_file():
         runs.append(_teacher_run(g_path, golden))
+    a_path = teacher_agreement_path or (None if fixture else TEACHER_AGREEMENT_PATH)
+    teacher = load_teacher_agreement(a_path) if a_path is not None and a_path.is_file() else None
     if fixture:
         run_pairs = sum(1 for d in decisions if d.passed)
         run_basis = "the fixture golden pairs that pass the gates (no snapshot in the fixture)"
@@ -1119,4 +1258,5 @@ def run_eval(
         delta=delta_pairs,
         seed_runs=seed_runs,
         curve_runs=curve_runs,
+        teacher_agreement=teacher,
     )

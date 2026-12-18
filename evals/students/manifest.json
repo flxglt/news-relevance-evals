@@ -1,0 +1,7 @@
+{
+ "headline_seeds": {
+  "mbert-base": 0,
+  "mbert-large": 0,
+  "qwen-lora": 1
+ }
+}

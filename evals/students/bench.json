@@ -1,0 +1,105 @@
+{
+ "hardware": {
+  "cpu": "Apple M2 Max",
+  "description": "Apple M2 Max, 64 GB",
+  "machine": "arm64",
+  "memory_bytes": 68719476736,
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "python": "3.12.13"
+ },
+ "models": {
+  "mbert-base": {
+   "batch_size": 64,
+   "latency_ms_p50": 9.017,
+   "latency_ms_p95": 11.853,
+   "n_pairs": 360,
+   "peak_memory_mb": {
+    "mps_current_allocated": 571.2,
+    "mps_driver_allocated": 2064.6,
+    "process_rss": 716.0
+   },
+   "s_per_1k_pairs": 4.5093,
+   "seed": 0,
+   "throughput_pairs_per_s": 221.763,
+   "train_seconds": 208.3,
+   "warmup": 20,
+   "weights_sha": "af48ad969149e6b15e3ef567e729a1b7e54995b3ec520e8b7734a7af32b7e759"
+  },
+  "mbert-large": {
+   "batch_size": 32,
+   "latency_ms_p50": 14.988,
+   "latency_ms_p95": 23.318,
+   "n_pairs": 360,
+   "peak_memory_mb": {
+    "mps_current_allocated": 1516.0,
+    "mps_driver_allocated": 3096.6,
+    "process_rss": 726.7
+   },
+   "s_per_1k_pairs": 11.4837,
+   "seed": 0,
+   "throughput_pairs_per_s": 87.08,
+   "train_seconds": 375.3,
+   "warmup": 20,
+   "weights_sha": "695c4fb813048aca337fdb7ab7320d85f884f555b4c4088b88e3bedad3241e44"
+  },
+  "qwen-lora": {
+   "batch_size": 1,
+   "latency_ms_p50": 92.477,
+   "latency_ms_p95": 120.236,
+   "n_pairs": 360,
+   "peak_memory_mb": {
+    "mlx_peak": 3473.2,
+    "process_rss": 3787.9
+   },
+   "s_per_1k_pairs": 91.4652,
+   "seed": 0,
+   "throughput_pairs_per_s": 10.933,
+   "train_seconds": 2463.069629832986,
+   "warmup": 20,
+   "weights_sha": "294dccec95a0a683b58c8b2f00fbc1a4436473a70444febb4536b4896f06c792"
+  },
+  "qwen-zeroshot": {
+   "batch_size": 1,
+   "latency_ms_p50": 113.495,
+   "latency_ms_p95": 148.811,
+   "n_pairs": 360,
+   "peak_memory_mb": {
+    "mlx_peak": 4389.1,
+    "process_rss": 3853.5
+   },
+   "s_per_1k_pairs": 139.3622,
+   "seed": null,
+   "throughput_pairs_per_s": 7.176,
+   "train_seconds": null,
+   "warmup": 20,
+   "weights_sha": "fc2f8192937f5127364e7be68efcd2874bb270c0453544bd737aa99f5f2d756d"
+  },
+  "tfidf-lr": {
+   "batch_size": 64,
+   "latency_ms_p50": 0.572,
+   "latency_ms_p95": 0.891,
+   "n_pairs": 360,
+   "peak_memory_mb": {
+    "process_rss": 3853.5
+   },
+   "s_per_1k_pairs": 0.2071,
+   "seed": 0,
+   "throughput_pairs_per_s": 4829.184,
+   "train_seconds": null,
+   "warmup": 20,
+   "weights_sha": "194bf5b7eefd5a77566f0a2bef6a3ac1aa4bcddfc2e9ca86f3f8a8594de1c616"
+  }
+ },
+ "schema": 1,
+ "versions": {
+  "joblib": "1.6.0",
+  "mlx": "0.32.5",
+  "mlx-lm": "0.29.1",
+  "numpy": "2.5.5",
+  "safetensors": "0.8.0",
+  "scikit-learn": "1.10.0",
+  "scipy": "1.18.1",
+  "torch": "2.16.0",
+  "transformers": "4.57.6"
+ }
+}

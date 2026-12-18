@@ -191,6 +191,40 @@ ledger and `/tmp` is lost when it is recycled, so concurrent score chunks can to
 other limits are the run-level failure threshold and Bedrock account quotas. A global cap would
 need a shared store (for example a DynamoDB counter with conditional updates); that is future work.
 
+## Distillation
+
+Full protocol: [`distill-plan.md`](distill-plan.md); what was run: [`data/distill/RUNLOG.md`](../data/distill/RUNLOG.md).
+Question: how much of Sonnet's model-only F1 does a small local model recover from about 4K teacher labels?
+
+- **Disjoint, free training data.** Historical HN items plus three WordPress paged feeds, same metadata-only rules as
+  the snapshot. Every training pair is checked against all golden articles (id, URL, near-duplicate title) and the
+  build fails on any remaining overlap. The golden set is read only by that filter, never to tune a student.
+- **Opus as teacher, through agent sessions.** Same rubric and labeler protocol as the golden set, so the label
+  definition is held fixed. Pass K (480 re-labeled pairs) measures self-consistency; pass G (blind, over the golden
+  pairs) is the imitation ceiling. The cost is that teacher and golden labels share a model family, which the README
+  states as a caveat.
+- **Sampling by tier, corrected by importance weights.** Pairs are tiered from features alone (`none`, `loose`,
+  `strict`) and the teacher budget goes to `strict` and `loose`, where the decisions are. That enriches the sample
+  relative to the pool, so each pair carries `w = pool_share / sample_share`. Weights are used only to pick
+  thresholds and checkpoints on validation, so those choices target the natural mix.
+- **Temporal validation split.** The last four weekly windows are `val`. Golden is in the future of the training
+  window, and a temporal holdout mimics that shift better than a random one. Learning rate, epoch, threshold and the
+  headline seed are chosen on `val` only (weighted F1).
+- **Category target, derived relevance.** Students predict the 14 categories (richer supervision, same `Judgment`
+  contract as the LLMs), and `p_rel` is the summed probability of the 7 relevant categories. The emitted category is
+  the argmax within the side of the threshold, so category and relevance cannot contradict.
+- **Qwen is scored by likelihood, not generation.** The 14 category ids are scored as completions (summed token
+  log-probs, softmax over the 14, prompt KV cache reused). That gives a probability to threshold and removes
+  format failures, which would add a parser and a failure mode unrelated to relevance skill. The LoRA run trains
+  on a compact prompt (the rubric prompt is about 2.6K tokens); zero-shot keeps the full rubric.
+- **Micro-batch gradient accumulation for the LoRA run.** A full batch of 8 sequences of up to 512 tokens against a
+  151K-token vocabulary is one multi-GB Metal command buffer, which macOS's GPU watchdog kills. The step is split
+  into micro-batches of 2 whose gradients are averaged, so the effective batch and the optimizer step are unchanged.
+  ModernBERT-large uses the same idea (16 x 2).
+- **Offline eval.** Students are scored from committed prediction files (pure JSON, no torch), so `make eval` and CI
+  stay offline and cheap, as with Bedrock recordings. Student latency is measured locally and excludes the network.
+  Slices include an unseen-feed split (RSS feeds absent from training) with bootstrap CIs.
+
 ## Ingest counts
 
 A snapshot reports `fetched` before dedup and `articles` after. The committed 2026-12-17 snapshot: 1,037 fetched
@@ -218,3 +252,6 @@ files for private terms supplied only through a gitignored file or a CI secret, 
   domains, executive aliases, per-field vetoes, HN posts of x.com and YouTube links allowed. Test-split loss fell
   from 17 to 7 of 55. Caveat: the v1 report listed every lost title, test ones included, before the split
   existed, so the v2 test numbers may be slightly optimistic. v1 stays selectable in `config/pipeline.yaml`.
+- **Distillation added.** Five local students trained on Opus teacher labels and scored on the same golden set;
+  the report gains a students section, seed spread, learning curve, unseen-feed slice and teacher agreement.
+  Gates and the rubric are unchanged.

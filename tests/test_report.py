@@ -11,6 +11,8 @@ from newsrel.evals.report import (
     EvalResults,
     ModelRunInput,
     build_results,
+    feed_slices,
+    is_unseen_feed,
     percentile,
     render_markdown,
     results_json,
@@ -26,6 +28,7 @@ from newsrel.models import (
     GoldenItem,
     ScoreOutcome,
     ScoreStatus,
+    SourceKind,
 )
 
 REL = Category.PRODUCT_BUSINESS
@@ -347,3 +350,32 @@ def test_labeler_rows_stay_out_of_deltas() -> None:
     )
     assert [(d.minuend, d.subtrahend) for d in r.deltas] == [("sonnet-4-6", "haiku-4-5")]
     assert "n/a" in render_markdown(r)
+
+
+def test_unseen_feed_slice_selection() -> None:
+    train = frozenset({"electrek", "techcrunch", "arstechnica"})
+    specs = [
+        (SourceKind.HN, "50868786"),  # HN is a training source: seen
+        (SourceKind.RSS, "electrek"),  # seen
+        (SourceKind.RSS, "arstechnica"),  # seen
+        (SourceKind.RSS, "theverge"),  # unseen
+        (SourceKind.RSS, "eetimes"),  # unseen (optional feed, not walked)
+    ]
+    gold: list[GoldenItem] = []
+    for i, (kind, ref) in enumerate(specs):
+        g = golden_item(pair(i + 1), REL if i % 2 == 0 else NOT)
+        gold.append(
+            g.model_copy(
+                update={"article": g.article.model_copy(update={"source": kind, "source_ref": ref})}
+            )
+        )
+    assert [is_unseen_feed(g, train) for g in gold] == [False, False, False, True, True]
+
+    y_true = [g.label for g in gold]
+    run = ModelRunInput("m", [outcome(g.pair_id, REL, model="m") for g in gold], kind="local")
+    preds = {"m": [True] * len(gold)}
+    by = {(s.slice, s.alias): s for s in feed_slices(gold, y_true, preds, [run], train)}
+    assert (by["unseen", "m"].n, by["unseen", "m"].n_relevant) == (2, 1)  # i=4 relevant
+    assert (by["seen", "m"].n, by["seen", "m"].n_relevant) == (3, 2)  # i=0, 2 relevant
+    assert by["seen", "m"].n + by["unseen", "m"].n == len(gold)
+    assert by["seen", "m"].f1.point == pytest.approx(0.8)  # P=2/3, R=1

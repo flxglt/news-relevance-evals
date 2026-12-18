@@ -37,6 +37,166 @@
       "minuend": "sonnet-4-6",
       "significant": true,
       "subtrahend": "haiku-4-5"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.121,
+        "low": -0.0814,
+        "point": 0.0185
+      },
+      "f1_model_only": {
+        "high": 0.0612,
+        "low": -0.07,
+        "point": -0.0062
+      },
+      "minuend": "mbert-base",
+      "significant": false,
+      "subtrahend": "sonnet-4-6"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.2122,
+        "low": -0.0042,
+        "point": 0.0965
+      },
+      "f1_model_only": {
+        "high": 0.1948,
+        "low": 0.0407,
+        "point": 0.1156
+      },
+      "minuend": "mbert-base",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1049,
+        "low": -0.1,
+        "point": 0.0055
+      },
+      "f1_model_only": {
+        "high": 0.0665,
+        "low": -0.0607,
+        "point": 0.0001
+      },
+      "minuend": "mbert-large",
+      "significant": false,
+      "subtrahend": "sonnet-4-6"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1991,
+        "low": -0.0235,
+        "point": 0.0835
+      },
+      "f1_model_only": {
+        "high": 0.2016,
+        "low": 0.0504,
+        "point": 0.1219
+      },
+      "minuend": "mbert-large",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1064,
+        "low": -0.0948,
+        "point": 0.0055
+      },
+      "f1_model_only": {
+        "high": 0.0685,
+        "low": -0.0713,
+        "point": -0.0046
+      },
+      "minuend": "qwen-lora",
+      "significant": false,
+      "subtrahend": "sonnet-4-6"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1947,
+        "low": -0.0202,
+        "point": 0.0835
+      },
+      "f1_model_only": {
+        "high": 0.1992,
+        "low": 0.0399,
+        "point": 0.1172
+      },
+      "minuend": "qwen-lora",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": -0.0583,
+        "low": -0.296,
+        "point": -0.1736
+      },
+      "f1_model_only": {
+        "high": -0.1952,
+        "low": -0.345,
+        "point": -0.2679
+      },
+      "minuend": "qwen-zeroshot",
+      "significant": true,
+      "subtrahend": "sonnet-4-6"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.0358,
+        "low": -0.2255,
+        "point": -0.0956
+      },
+      "f1_model_only": {
+        "high": -0.0563,
+        "low": -0.2354,
+        "point": -0.1462
+      },
+      "minuend": "qwen-zeroshot",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.105,
+        "low": -0.1276,
+        "point": -0.0092
+      },
+      "f1_model_only": {
+        "high": 0.0493,
+        "low": -0.103,
+        "point": -0.0278
+      },
+      "minuend": "tfidf-lr",
+      "significant": false,
+      "subtrahend": "sonnet-4-6"
+    },
+    {
+      "e2e_part": "test",
+      "f1_end_to_end": {
+        "high": 0.1864,
+        "low": -0.0542,
+        "point": 0.0688
+      },
+      "f1_model_only": {
+        "high": 0.1827,
+        "low": 0.0099,
+        "point": 0.094
+      },
+      "minuend": "tfidf-lr",
+      "significant": true,
+      "subtrahend": "haiku-4-5"
     }
   ],
   "gate_views": [
@@ -3371,6 +3531,3048 @@
           "version": "v2"
         }
       ]
+    },
+    {
+      "alias": "mbert-base",
+      "author_subset": {
+        "f1": {
+          "high": 0.8421,
+          "low": 0.48,
+          "point": 0.6875
+        },
+        "fn": 6,
+        "fp": 4,
+        "n": 60,
+        "precision": {
+          "high": 0.9375,
+          "low": 0.5,
+          "point": 0.7333
+        },
+        "recall": {
+          "high": 0.8667,
+          "low": 0.4211,
+          "point": 0.6471
+        },
+        "tn": 39,
+        "tp": 11,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.8368,
+          "low": 0.7182,
+          "point": 0.7814
+        },
+        "fn": 23,
+        "fp": 24,
+        "n": 360,
+        "precision": {
+          "high": 0.8515,
+          "low": 0.6972,
+          "point": 0.7778
+        },
+        "recall": {
+          "high": 0.8598,
+          "low": 0.7043,
+          "point": 0.785
+        },
+        "tn": 229,
+        "tp": 84,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 1,
+            "cloudflare": 4,
+            "lucid": 1,
+            "microsoft": 3,
+            "nvidia": 2,
+            "oracle": 2,
+            "rivian": 1,
+            "tesla": 2
+          },
+          "by_gold_category": {
+            "leadership_org": 1,
+            "legal_regulatory": 1,
+            "partnership_customer": 1,
+            "product_business": 12,
+            "strategy_ma": 1
+          },
+          "by_has_description": {
+            "no": 14,
+            "yes": 2
+          },
+          "by_source": {
+            "hn": 14,
+            "rss": 2
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 16,
+        "fp": {
+          "by_company": {
+            "amazon": 1,
+            "amd": 1,
+            "byd": 3,
+            "cloudflare": 3,
+            "intel": 1,
+            "micron": 1,
+            "microsoft": 2,
+            "nvidia": 7,
+            "oracle": 1,
+            "tesla": 3,
+            "tsmc": 2
+          },
+          "by_gold_category": {
+            "consumer_content": 5,
+            "market_commentary": 1,
+            "opinion_no_news": 6,
+            "other_not_relevant": 2,
+            "passing_mention": 10,
+            "stale_rehash": 1
+          },
+          "by_has_description": {
+            "no": 10,
+            "yes": 15
+          },
+          "by_source": {
+            "hn": 10,
+            "rss": 15
+          }
+        },
+        "fp_total": 25,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.07 (student)",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "rivian",
+            "gold_category": "product_business",
+            "pair_id": "0f22736b990a05ab:rivian",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.03 (student)",
+            "source": "hn",
+            "title": "Rivian Autonomy and AI Day 2026"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "partnership_customer",
+            "pair_id": "108e5fbac7b03522:amazon",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.09 (student)",
+            "source": "hn",
+            "title": "Amazon CloudFront Helped Deliver Grand Theft Auto VI to Players"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.18 (student)",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "29951db1a645e20c:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.02 (student)",
+            "source": "hn",
+            "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "541fd20e95598b3b:microsoft",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.04 (student)",
+            "source": "hn",
+            "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "71b097f3623f51b2:microsoft",
+            "predicted_category": "opinion_no_news",
+            "rationale": "p_relevant=0.06 (student)",
+            "source": "hn",
+            "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "76b20a45316b1548:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.00 (student)",
+            "source": "hn",
+            "title": "Oracle24Shell by Xint"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "0da5b4cfb3f87b6b:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.39 (student)",
+            "source": "hn",
+            "title": "Open-IOV Broke Nvidia's Enterprise VGPU Paywall with Stock Drivers"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0ef5cc48eaab5c67:tesla",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.42 (student)",
+            "source": "rss",
+            "title": "Tesla caught running janky Cybercab test with dolls on milk crates"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "passing_mention",
+            "pair_id": "27ada534aab0a498:microsoft",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.63 (student)",
+            "source": "rss",
+            "title": "The state of CXL in 2026: What\u2019s in production, and what isn\u2019t"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2879cf6a3d3a5d6f:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.99 (student)",
+            "source": "rss",
+            "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "consumer_content",
+            "pair_id": "2a8720757ef8f17a:byd",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.64 (student)",
+            "source": "rss",
+            "title": "BYD takes N\u00fcrburgring production EV record back from Porsche in 6:50"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "opinion_no_news",
+            "pair_id": "2d4cb141579f5e5e:oracle",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.52 (student)",
+            "source": "hn",
+            "title": "It looks like Oracle VirtualBox is dead and abandoned"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2f401d812eb6c4f7:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.44 (student)",
+            "source": "rss",
+            "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds"
+          },
+          {
+            "company_id": "tsmc",
+            "gold_category": "passing_mention",
+            "pair_id": "332bacf1bf748bbe:tsmc",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.75 (student)",
+            "source": "hn",
+            "title": "SMIC says China trails TSMC by 5 to 6 years due to equipment export controls"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "local",
+      "latency_p50_ms": 8.9439,
+      "latency_p95_ms": 11.5561,
+      "local_s_per_1k_pairs": 4.5093,
+      "model_only": {
+        "f1": {
+          "high": 0.8681,
+          "low": 0.7589,
+          "point": 0.8161
+        },
+        "fn": 16,
+        "fp": 25,
+        "n": 360,
+        "precision": {
+          "high": 0.8532,
+          "low": 0.7083,
+          "point": 0.7845
+        },
+        "recall": {
+          "high": 0.9143,
+          "low": 0.7789,
+          "point": 0.8505
+        },
+        "tn": 228,
+        "tp": 91,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "seed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.757,
+              "low": 0.6111,
+              "point": 0.6907
+            },
+            "fn": 40,
+            "fp": 20,
+            "n": 360,
+            "precision": {
+              "high": 0.8526,
+              "low": 0.6829,
+              "point": 0.7701
+            },
+            "recall": {
+              "high": 0.7115,
+              "low": 0.5347,
+              "point": 0.6262
+            },
+            "tn": 233,
+            "tp": 67,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8368,
+              "low": 0.7182,
+              "point": 0.7814
+            },
+            "fn": 23,
+            "fp": 24,
+            "n": 360,
+            "precision": {
+              "high": 0.8515,
+              "low": 0.6972,
+              "point": 0.7778
+            },
+            "recall": {
+              "high": 0.8598,
+              "low": 0.7043,
+              "point": 0.785
+            },
+            "tn": 229,
+            "tp": 84,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8966,
+              "low": 0.74,
+              "point": 0.8257
+            },
+            "fn": 7,
+            "fp": 12,
+            "n": 180,
+            "precision": {
+              "high": 0.8889,
+              "low": 0.6809,
+              "point": 0.7895
+            },
+            "recall": {
+              "high": 0.9512,
+              "low": 0.7627,
+              "point": 0.8654
+            },
+            "tn": 116,
+            "tp": 45,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8085,
+              "low": 0.6,
+              "point": 0.7083
+            },
+            "fn": 18,
+            "fp": 10,
+            "n": 180,
+            "precision": {
+              "high": 0.8864,
+              "low": 0.6486,
+              "point": 0.7727
+            },
+            "recall": {
+              "high": 0.7826,
+              "low": 0.5283,
+              "point": 0.6538
+            },
+            "tn": 118,
+            "tp": 34,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8889,
+              "low": 0.729,
+              "point": 0.8148
+            },
+            "fn": 8,
+            "fp": 12,
+            "n": 180,
+            "precision": {
+              "high": 0.8868,
+              "low": 0.6786,
+              "point": 0.7857
+            },
+            "recall": {
+              "high": 0.94,
+              "low": 0.7451,
+              "point": 0.8462
+            },
+            "tn": 116,
+            "tp": 44,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.88,
+              "low": 0.7216,
+              "point": 0.807
+            },
+            "fn": 9,
+            "fp": 13,
+            "n": 180,
+            "precision": {
+              "high": 0.8776,
+              "low": 0.6721,
+              "point": 0.7797
+            },
+            "recall": {
+              "high": 0.9286,
+              "low": 0.7288,
+              "point": 0.8364
+            },
+            "tn": 112,
+            "tp": 46,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7765,
+              "low": 0.5591,
+              "point": 0.6735
+            },
+            "fn": 22,
+            "fp": 10,
+            "n": 180,
+            "precision": {
+              "high": 0.8889,
+              "low": 0.6389,
+              "point": 0.7674
+            },
+            "recall": {
+              "high": 0.7273,
+              "low": 0.4706,
+              "point": 0.6
+            },
+            "tn": 115,
+            "tp": 33,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8315,
+              "low": 0.6506,
+              "point": 0.7477
+            },
+            "fn": 15,
+            "fp": 12,
+            "n": 180,
+            "precision": {
+              "high": 0.8793,
+              "low": 0.6522,
+              "point": 0.7692
+            },
+            "recall": {
+              "high": 0.8431,
+              "low": 0.6038,
+              "point": 0.7273
+            },
+            "tn": 113,
+            "tp": 40,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "mbert-large",
+      "author_subset": {
+        "f1": {
+          "high": 0.85,
+          "low": 0.4667,
+          "point": 0.6875
+        },
+        "fn": 6,
+        "fp": 4,
+        "n": 60,
+        "precision": {
+          "high": 0.9412,
+          "low": 0.5,
+          "point": 0.7333
+        },
+        "recall": {
+          "high": 0.8667,
+          "low": 0.4118,
+          "point": 0.6471
+        },
+        "tn": 39,
+        "tp": 11,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.8482,
+          "low": 0.7254,
+          "point": 0.7882
+        },
+        "fn": 27,
+        "fp": 16,
+        "n": 360,
+        "precision": {
+          "high": 0.9032,
+          "low": 0.7586,
+          "point": 0.8333
+        },
+        "recall": {
+          "high": 0.8269,
+          "low": 0.6667,
+          "point": 0.7477
+        },
+        "tn": 237,
+        "tp": 80,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 1,
+            "cloudflare": 4,
+            "lucid": 1,
+            "microsoft": 4,
+            "nvidia": 5,
+            "oracle": 1,
+            "tesla": 3
+          },
+          "by_gold_category": {
+            "leadership_org": 1,
+            "legal_regulatory": 4,
+            "operations_supply": 2,
+            "partnership_customer": 1,
+            "product_business": 10,
+            "strategy_ma": 1
+          },
+          "by_has_description": {
+            "no": 16,
+            "yes": 3
+          },
+          "by_source": {
+            "hn": 16,
+            "rss": 3
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 19,
+        "fp": {
+          "by_company": {
+            "amd": 1,
+            "byd": 1,
+            "cloudflare": 3,
+            "intel": 2,
+            "micron": 1,
+            "microsoft": 1,
+            "nvidia": 5,
+            "oracle": 1,
+            "tesla": 3,
+            "tsmc": 1
+          },
+          "by_gold_category": {
+            "consumer_content": 3,
+            "market_commentary": 1,
+            "opinion_no_news": 7,
+            "other_not_relevant": 3,
+            "passing_mention": 3,
+            "stale_rehash": 2
+          },
+          "by_has_description": {
+            "no": 10,
+            "yes": 9
+          },
+          "by_source": {
+            "hn": 10,
+            "rss": 9
+          }
+        },
+        "fp_total": 19,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.00 (student)",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "partnership_customer",
+            "pair_id": "108e5fbac7b03522:amazon",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.07 (student)",
+            "source": "hn",
+            "title": "Amazon CloudFront Helped Deliver Grand Theft Auto VI to Players"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.10 (student)",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "29951db1a645e20c:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.00 (student)",
+            "source": "hn",
+            "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "71b097f3623f51b2:microsoft",
+            "predicted_category": "stale_rehash",
+            "rationale": "p_relevant=0.01 (student)",
+            "source": "hn",
+            "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "legal_regulatory",
+            "pair_id": "7918e14c7f3aec75:nvidia",
+            "predicted_category": "opinion_no_news",
+            "rationale": "p_relevant=0.15 (student)",
+            "source": "hn",
+            "title": "Jensen Huang's plan to stop Nvidia chip diversion"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "7ea8c7c92c72c9d8:cloudflare",
+            "predicted_category": "opinion_no_news",
+            "rationale": "p_relevant=0.07 (student)",
+            "source": "hn",
+            "title": "Cloudflare says the world doesn't have enough CPUs to run agents, so it wants to"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "88dd9a508520f887:microsoft",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.00 (student)",
+            "source": "hn",
+            "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0ef5cc48eaab5c67:tesla",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.41 (student)",
+            "source": "rss",
+            "title": "Tesla caught running janky Cybercab test with dolls on milk crates"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "stale_rehash",
+            "pair_id": "152f965aeb235bb3:cloudflare",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.31 (student)",
+            "source": "hn",
+            "title": "A year in milliseconds: 2026 Radar Year in Review"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "consumer_content",
+            "pair_id": "200d7e2d77175a9d:microsoft",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.59 (student)",
+            "source": "hn",
+            "title": "Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "24127c506e5c1517:nvidia",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.55 (student)",
+            "source": "hn",
+            "title": "All you need for AI robot controller is Nvidia Jetson"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2879cf6a3d3a5d6f:nvidia",
+            "predicted_category": "partnership_customer",
+            "rationale": "p_relevant=0.87 (student)",
+            "source": "rss",
+            "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "consumer_content",
+            "pair_id": "2a8720757ef8f17a:byd",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.32 (student)",
+            "source": "rss",
+            "title": "BYD takes N\u00fcrburgring production EV record back from Porsche in 6:50"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "opinion_no_news",
+            "pair_id": "2d4cb141579f5e5e:oracle",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.32 (student)",
+            "source": "hn",
+            "title": "It looks like Oracle VirtualBox is dead and abandoned"
+          },
+          {
+            "company_id": "tsmc",
+            "gold_category": "passing_mention",
+            "pair_id": "332bacf1bf748bbe:tsmc",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.21 (student)",
+            "source": "hn",
+            "title": "SMIC says China trails TSMC by 5 to 6 years due to equipment export controls"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "local",
+      "latency_p50_ms": 15.0059,
+      "latency_p95_ms": 22.5553,
+      "local_s_per_1k_pairs": 11.4837,
+      "model_only": {
+        "f1": {
+          "high": 0.875,
+          "low": 0.7653,
+          "point": 0.8224
+        },
+        "fn": 19,
+        "fp": 19,
+        "n": 360,
+        "precision": {
+          "high": 0.8929,
+          "low": 0.75,
+          "point": 0.8224
+        },
+        "recall": {
+          "high": 0.8913,
+          "low": 0.7477,
+          "point": 0.8224
+        },
+        "tn": 234,
+        "tp": 88,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "seed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7558,
+              "low": 0.6051,
+              "point": 0.6848
+            },
+            "fn": 44,
+            "fp": 14,
+            "n": 360,
+            "precision": {
+              "high": 0.9012,
+              "low": 0.7313,
+              "point": 0.8182
+            },
+            "recall": {
+              "high": 0.6771,
+              "low": 0.4956,
+              "point": 0.5888
+            },
+            "tn": 239,
+            "tp": 63,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8482,
+              "low": 0.7254,
+              "point": 0.7882
+            },
+            "fn": 27,
+            "fp": 16,
+            "n": 360,
+            "precision": {
+              "high": 0.9032,
+              "low": 0.7586,
+              "point": 0.8333
+            },
+            "recall": {
+              "high": 0.8269,
+              "low": 0.6667,
+              "point": 0.7477
+            },
+            "tn": 237,
+            "tp": 80,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9123,
+              "low": 0.7586,
+              "point": 0.8411
+            },
+            "fn": 7,
+            "fp": 10,
+            "n": 180,
+            "precision": {
+              "high": 0.9194,
+              "low": 0.7083,
+              "point": 0.8182
+            },
+            "recall": {
+              "high": 0.9483,
+              "low": 0.7647,
+              "point": 0.8654
+            },
+            "tn": 118,
+            "tp": 45,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8103,
+              "low": 0.5977,
+              "point": 0.7097
+            },
+            "fn": 19,
+            "fp": 8,
+            "n": 180,
+            "precision": {
+              "high": 0.9268,
+              "low": 0.6667,
+              "point": 0.8049
+            },
+            "recall": {
+              "high": 0.7692,
+              "low": 0.5088,
+              "point": 0.6346
+            },
+            "tn": 120,
+            "tp": 33,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9109,
+              "low": 0.7579,
+              "point": 0.8381
+            },
+            "fn": 8,
+            "fp": 9,
+            "n": 180,
+            "precision": {
+              "high": 0.931,
+              "low": 0.7241,
+              "point": 0.8302
+            },
+            "recall": {
+              "high": 0.9375,
+              "low": 0.7419,
+              "point": 0.8462
+            },
+            "tn": 119,
+            "tp": 44,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8793,
+              "low": 0.7111,
+              "point": 0.8037
+            },
+            "fn": 12,
+            "fp": 9,
+            "n": 180,
+            "precision": {
+              "high": 0.9245,
+              "low": 0.72,
+              "point": 0.8269
+            },
+            "recall": {
+              "high": 0.8846,
+              "low": 0.6667,
+              "point": 0.7818
+            },
+            "tn": 116,
+            "tp": 43,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.76,
+              "low": 0.5361,
+              "point": 0.6593
+            },
+            "fn": 25,
+            "fp": 6,
+            "n": 180,
+            "precision": {
+              "high": 0.9444,
+              "low": 0.7,
+              "point": 0.8333
+            },
+            "recall": {
+              "high": 0.6721,
+              "low": 0.4118,
+              "point": 0.5455
+            },
+            "tn": 119,
+            "tp": 30,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8217,
+              "low": 0.6234,
+              "point": 0.7347
+            },
+            "fn": 19,
+            "fp": 7,
+            "n": 180,
+            "precision": {
+              "high": 0.9429,
+              "low": 0.7174,
+              "point": 0.8372
+            },
+            "recall": {
+              "high": 0.7759,
+              "low": 0.5283,
+              "point": 0.6545
+            },
+            "tn": 118,
+            "tp": 36,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "qwen-lora",
+      "author_subset": {
+        "f1": {
+          "high": 0.8,
+          "low": 0.3636,
+          "point": 0.6207
+        },
+        "fn": 8,
+        "fp": 3,
+        "n": 60,
+        "precision": {
+          "high": 1.0,
+          "low": 0.4667,
+          "point": 0.75
+        },
+        "recall": {
+          "high": 0.7647,
+          "low": 0.2963,
+          "point": 0.5294
+        },
+        "tn": 40,
+        "tp": 9,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.8543,
+          "low": 0.7333,
+          "point": 0.7959
+        },
+        "fn": 29,
+        "fp": 11,
+        "n": 360,
+        "precision": {
+          "high": 0.9412,
+          "low": 0.8022,
+          "point": 0.8764
+        },
+        "recall": {
+          "high": 0.8103,
+          "low": 0.6489,
+          "point": 0.729
+        },
+        "tn": 242,
+        "tp": 78,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "cloudflare": 6,
+            "lucid": 1,
+            "micron": 1,
+            "microsoft": 7,
+            "nvidia": 4,
+            "oracle": 4,
+            "tesla": 1
+          },
+          "by_gold_category": {
+            "leadership_org": 1,
+            "legal_regulatory": 3,
+            "operations_supply": 2,
+            "product_business": 18
+          },
+          "by_has_description": {
+            "no": 21,
+            "yes": 3
+          },
+          "by_source": {
+            "hn": 21,
+            "rss": 3
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 24,
+        "fp": {
+          "by_company": {
+            "amd": 1,
+            "byd": 1,
+            "intel": 1,
+            "micron": 1,
+            "nvidia": 6,
+            "oracle": 1,
+            "tesla": 2
+          },
+          "by_gold_category": {
+            "consumer_content": 1,
+            "market_commentary": 2,
+            "opinion_no_news": 6,
+            "other_not_relevant": 1,
+            "passing_mention": 2,
+            "stale_rehash": 1
+          },
+          "by_has_description": {
+            "no": 4,
+            "yes": 9
+          },
+          "by_source": {
+            "hn": 4,
+            "rss": 9
+          }
+        },
+        "fp_total": 13,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.01 (student)",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.02 (student)",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "29951db1a645e20c:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.10 (student)",
+            "source": "hn",
+            "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "3b76751c7775fdb5:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.11 (student)",
+            "source": "hn",
+            "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "541fd20e95598b3b:microsoft",
+            "predicted_category": "opinion_no_news",
+            "rationale": "p_relevant=0.46 (student)",
+            "source": "hn",
+            "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "operations_supply",
+            "pair_id": "6845ec5d489f48c7:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.58 (student)",
+            "source": "hn",
+            "title": "Microsoft 'NemesIIS' Vulnerability Exploited Within Hours of Disclosure"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "71b097f3623f51b2:microsoft",
+            "predicted_category": "stale_rehash",
+            "rationale": "p_relevant=0.04 (student)",
+            "source": "hn",
+            "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "76b20a45316b1548:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.15 (student)",
+            "source": "hn",
+            "title": "Oracle24Shell by Xint"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0ef5cc48eaab5c67:tesla",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.73 (student)",
+            "source": "rss",
+            "title": "Tesla caught running janky Cybercab test with dolls on milk crates"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2879cf6a3d3a5d6f:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.80 (student)",
+            "source": "rss",
+            "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "consumer_content",
+            "pair_id": "2a8720757ef8f17a:byd",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.73 (student)",
+            "source": "rss",
+            "title": "BYD takes N\u00fcrburgring production EV record back from Porsche in 6:50"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "opinion_no_news",
+            "pair_id": "2d4cb141579f5e5e:oracle",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.70 (student)",
+            "source": "hn",
+            "title": "It looks like Oracle VirtualBox is dead and abandoned"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "2f401d812eb6c4f7:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "p_relevant=0.71 (student)",
+            "source": "rss",
+            "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "38a899336c1baf23:tesla",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.76 (student)",
+            "source": "rss",
+            "title": "Tesla spent 2026 quietly quitting the car business"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "opinion_no_news",
+            "pair_id": "3a915d694b87ab4b:nvidia",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.98 (student)",
+            "source": "rss",
+            "title": "Nvidia may not be restarting RTX 3070 Ti production after all"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "opinion_no_news",
+            "pair_id": "59bd19eefa1ad08d:intel",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.78 (student)",
+            "source": "rss",
+            "title": "Leaked Intel Nova Lake \u2018die shot\u2019 shows off massive 144 MB game-boosting L3 cache"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "local",
+      "latency_p50_ms": 92.5298,
+      "latency_p95_ms": 120.2947,
+      "local_s_per_1k_pairs": 91.4652,
+      "model_only": {
+        "f1": {
+          "high": 0.8727,
+          "low": 0.7583,
+          "point": 0.8177
+        },
+        "fn": 24,
+        "fp": 13,
+        "n": 360,
+        "precision": {
+          "high": 0.9286,
+          "low": 0.7935,
+          "point": 0.8646
+        },
+        "recall": {
+          "high": 0.8511,
+          "low": 0.6983,
+          "point": 0.7757
+        },
+        "tn": 240,
+        "tp": 83,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "seed": 1,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7579,
+              "low": 0.6118,
+              "point": 0.6889
+            },
+            "fn": 45,
+            "fp": 11,
+            "n": 360,
+            "precision": {
+              "high": 0.9265,
+              "low": 0.7639,
+              "point": 0.8493
+            },
+            "recall": {
+              "high": 0.6723,
+              "low": 0.486,
+              "point": 0.5794
+            },
+            "tn": 242,
+            "tp": 62,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8543,
+              "low": 0.7333,
+              "point": 0.7959
+            },
+            "fn": 29,
+            "fp": 11,
+            "n": 360,
+            "precision": {
+              "high": 0.9412,
+              "low": 0.8022,
+              "point": 0.8764
+            },
+            "recall": {
+              "high": 0.8103,
+              "low": 0.6489,
+              "point": 0.729
+            },
+            "tn": 242,
+            "tp": 78,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.932,
+              "low": 0.7912,
+              "point": 0.8687
+            },
+            "fn": 9,
+            "fp": 4,
+            "n": 180,
+            "precision": {
+              "high": 0.9808,
+              "low": 0.8269,
+              "point": 0.9149
+            },
+            "recall": {
+              "high": 0.9259,
+              "low": 0.7174,
+              "point": 0.8269
+            },
+            "tn": 124,
+            "tp": 43,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8276,
+              "low": 0.6207,
+              "point": 0.7273
+            },
+            "fn": 20,
+            "fp": 4,
+            "n": 180,
+            "precision": {
+              "high": 0.9744,
+              "low": 0.7778,
+              "point": 0.8889
+            },
+            "recall": {
+              "high": 0.7541,
+              "low": 0.4898,
+              "point": 0.6154
+            },
+            "tn": 124,
+            "tp": 32,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9231,
+              "low": 0.7755,
+              "point": 0.8571
+            },
+            "fn": 10,
+            "fp": 4,
+            "n": 180,
+            "precision": {
+              "high": 0.9804,
+              "low": 0.8235,
+              "point": 0.913
+            },
+            "recall": {
+              "high": 0.9153,
+              "low": 0.6939,
+              "point": 0.8077
+            },
+            "tn": 124,
+            "tp": 42,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8478,
+              "low": 0.6667,
+              "point": 0.7692
+            },
+            "fn": 15,
+            "fp": 9,
+            "n": 180,
+            "precision": {
+              "high": 0.92,
+              "low": 0.7027,
+              "point": 0.8163
+            },
+            "recall": {
+              "high": 0.8333,
+              "low": 0.6034,
+              "point": 0.7273
+            },
+            "tn": 116,
+            "tp": 40,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7529,
+              "low": 0.5287,
+              "point": 0.6522
+            },
+            "fn": 25,
+            "fp": 7,
+            "n": 180,
+            "precision": {
+              "high": 0.9333,
+              "low": 0.6757,
+              "point": 0.8108
+            },
+            "recall": {
+              "high": 0.6727,
+              "low": 0.4062,
+              "point": 0.5455
+            },
+            "tn": 118,
+            "tp": 30,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8264,
+              "low": 0.6234,
+              "point": 0.7347
+            },
+            "fn": 19,
+            "fp": 7,
+            "n": 180,
+            "precision": {
+              "high": 0.9434,
+              "low": 0.7143,
+              "point": 0.8372
+            },
+            "recall": {
+              "high": 0.7742,
+              "low": 0.5238,
+              "point": 0.6545
+            },
+            "tn": 118,
+            "tp": 36,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "qwen-zeroshot",
+      "author_subset": {
+        "f1": {
+          "high": 0.7027,
+          "low": 0.3125,
+          "point": 0.5263
+        },
+        "fn": 7,
+        "fp": 11,
+        "n": 60,
+        "precision": {
+          "high": 0.7,
+          "low": 0.2692,
+          "point": 0.4762
+        },
+        "recall": {
+          "high": 0.8235,
+          "low": 0.3529,
+          "point": 0.5882
+        },
+        "tn": 32,
+        "tp": 10,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.722,
+          "low": 0.5776,
+          "point": 0.6545
+        },
+        "fn": 35,
+        "fp": 41,
+        "n": 360,
+        "precision": {
+          "high": 0.7248,
+          "low": 0.5495,
+          "point": 0.6372
+        },
+        "recall": {
+          "high": 0.7619,
+          "low": 0.5893,
+          "point": 0.6729
+        },
+        "tn": 212,
+        "tp": 72,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 3,
+            "cloudflare": 6,
+            "lucid": 1,
+            "microsoft": 5,
+            "nvidia": 4,
+            "oracle": 4,
+            "tesla": 5
+          },
+          "by_gold_category": {
+            "leadership_org": 4,
+            "legal_regulatory": 10,
+            "operations_supply": 2,
+            "product_business": 11,
+            "strategy_ma": 1
+          },
+          "by_has_description": {
+            "no": 23,
+            "yes": 5
+          },
+          "by_source": {
+            "hn": 23,
+            "rss": 5
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 28,
+        "fp": {
+          "by_company": {
+            "amazon": 6,
+            "amd": 13,
+            "arm": 8,
+            "asml": 3,
+            "byd": 7,
+            "cloudflare": 1,
+            "intel": 18,
+            "lucid": 1,
+            "micron": 10,
+            "microsoft": 7,
+            "nvidia": 10,
+            "rivian": 1,
+            "snowflake": 3,
+            "tesla": 5,
+            "tsmc": 6
+          },
+          "by_gold_category": {
+            "consumer_content": 14,
+            "market_commentary": 5,
+            "opinion_no_news": 11,
+            "other_not_relevant": 32,
+            "passing_mention": 23,
+            "stale_rehash": 1,
+            "wrong_entity": 13
+          },
+          "by_has_description": {
+            "no": 62,
+            "yes": 37
+          },
+          "by_source": {
+            "hn": 62,
+            "rss": 37
+          }
+        },
+        "fp_total": 99,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "tesla",
+            "gold_category": "legal_regulatory",
+            "pair_id": "03a3ad24f354e6fe:tesla",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.74 (student)",
+            "source": "rss",
+            "title": "Tesla loses California robotaxi secrecy fight, but the rules don\u2019t even apply to it yet"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "0743f7277f4899ce:cloudflare",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.11 (student)",
+            "source": "hn",
+            "title": "Clef 2"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "leadership_org",
+            "pair_id": "15c8ea96fae173ce:nvidia",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.11 (student)",
+            "source": "hn",
+            "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "operations_supply",
+            "pair_id": "1e29550d4d05dfd7:microsoft",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.47 (student)",
+            "source": "hn",
+            "title": "Yup, it's DNS. Azure DNS experiencing issues"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "legal_regulatory",
+            "pair_id": "1e9ecacea6772368:oracle",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.43 (student)",
+            "source": "hn",
+            "title": "Ellison blames hospital differences as lawmakers grill Oracle"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "3b76751c7775fdb5:oracle",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.71 (student)",
+            "source": "hn",
+            "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "legal_regulatory",
+            "pair_id": "45b75725e68439e5:nvidia",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.62 (student)",
+            "source": "hn",
+            "title": "New York\u2019s Attorney General Opens Investigation Into Nvidia"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "legal_regulatory",
+            "pair_id": "5dc9e910908e852c:amazon",
+            "predicted_category": "market_commentary",
+            "rationale": "p_relevant=0.75 (student)",
+            "source": "hn",
+            "title": "NYC Is Poised to Pass a Major Win for Amazon Workers"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "microsoft",
+            "gold_category": "passing_mention",
+            "pair_id": "057aecf9d54fd4a8:microsoft",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.91 (student)",
+            "source": "hn",
+            "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "other_not_relevant",
+            "pair_id": "08493342556f25b1:intel",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.94 (student)",
+            "source": "hn",
+            "title": "Qwen 4 lowers the barrier for local AI by offloading 20B params to SSD or RAM"
+          },
+          {
+            "company_id": "micron",
+            "gold_category": "market_commentary",
+            "pair_id": "088d52da4619913b:micron",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.96 (student)",
+            "source": "rss",
+            "title": "The Microverdi Is Europe\u2019s Tiny (And Cheap) Answer To The Slate Truck"
+          },
+          {
+            "company_id": "micron",
+            "gold_category": "wrong_entity",
+            "pair_id": "0c003fc01055d622:micron",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.92 (student)",
+            "source": "hn",
+            "title": "Using ESP32 and MicroPython for low-cost industrial sensor prototyping"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "passing_mention",
+            "pair_id": "0da5b4cfb3f87b6b:nvidia",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.95 (student)",
+            "source": "hn",
+            "title": "Open-IOV Broke Nvidia's Enterprise VGPU Paywall with Stock Drivers"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0de69c4881b2c376:microsoft",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.85 (student)",
+            "source": "hn",
+            "title": "Owning the learning loop: Continuous improvement down to the weights"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "other_not_relevant",
+            "pair_id": "0f1f3859357e8044:amazon",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.81 (student)",
+            "source": "hn",
+            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
+          },
+          {
+            "company_id": "intel",
+            "gold_category": "other_not_relevant",
+            "pair_id": "11e85af25c56b43f:intel",
+            "predicted_category": "financial_results",
+            "rationale": "p_relevant=0.82 (student)",
+            "source": "hn",
+            "title": "Artificial Intelligence in Editing (2025)"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "local",
+      "latency_p50_ms": 111.8336,
+      "latency_p95_ms": 275.6815,
+      "local_s_per_1k_pairs": 139.3622,
+      "model_only": {
+        "f1": {
+          "high": 0.6195,
+          "low": 0.4806,
+          "point": 0.5544
+        },
+        "fn": 28,
+        "fp": 99,
+        "n": 360,
+        "precision": {
+          "high": 0.5176,
+          "low": 0.3702,
+          "point": 0.4438
+        },
+        "recall": {
+          "high": 0.819,
+          "low": 0.6514,
+          "point": 0.7383
+        },
+        "tn": 154,
+        "tp": 79,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "seed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6598,
+              "low": 0.5,
+              "point": 0.5833
+            },
+            "fn": 51,
+            "fp": 29,
+            "n": 360,
+            "precision": {
+              "high": 0.7579,
+              "low": 0.5588,
+              "point": 0.6588
+            },
+            "recall": {
+              "high": 0.614,
+              "low": 0.431,
+              "point": 0.5234
+            },
+            "tn": 224,
+            "tp": 56,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.722,
+              "low": 0.5776,
+              "point": 0.6545
+            },
+            "fn": 35,
+            "fp": 41,
+            "n": 360,
+            "precision": {
+              "high": 0.7248,
+              "low": 0.5495,
+              "point": 0.6372
+            },
+            "recall": {
+              "high": 0.7619,
+              "low": 0.5893,
+              "point": 0.6729
+            },
+            "tn": 212,
+            "tp": 72,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6842,
+              "low": 0.4965,
+              "point": 0.5972
+            },
+            "fn": 9,
+            "fp": 49,
+            "n": 180,
+            "precision": {
+              "high": 0.5663,
+              "low": 0.3647,
+              "point": 0.4674
+            },
+            "recall": {
+              "high": 0.9216,
+              "low": 0.7143,
+              "point": 0.8269
+            },
+            "tn": 79,
+            "tp": 43,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7573,
+              "low": 0.5393,
+              "point": 0.6531
+            },
+            "fn": 20,
+            "fp": 14,
+            "n": 180,
+            "precision": {
+              "high": 0.825,
+              "low": 0.5667,
+              "point": 0.6957
+            },
+            "recall": {
+              "high": 0.7451,
+              "low": 0.4815,
+              "point": 0.6154
+            },
+            "tn": 114,
+            "tp": 32,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8348,
+              "low": 0.656,
+              "point": 0.75
+            },
+            "fn": 10,
+            "fp": 18,
+            "n": 180,
+            "precision": {
+              "high": 0.8182,
+              "low": 0.5882,
+              "point": 0.7
+            },
+            "recall": {
+              "high": 0.9091,
+              "low": 0.6923,
+              "point": 0.8077
+            },
+            "tn": 110,
+            "tp": 42,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6065,
+              "low": 0.406,
+              "point": 0.5106
+            },
+            "fn": 19,
+            "fp": 50,
+            "n": 180,
+            "precision": {
+              "high": 0.5222,
+              "low": 0.3182,
+              "point": 0.4186
+            },
+            "recall": {
+              "high": 0.7797,
+              "low": 0.5192,
+              "point": 0.6545
+            },
+            "tn": 75,
+            "tp": 36,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.6263,
+              "low": 0.3855,
+              "point": 0.5106
+            },
+            "fn": 31,
+            "fp": 15,
+            "n": 180,
+            "precision": {
+              "high": 0.7647,
+              "low": 0.4571,
+              "point": 0.6154
+            },
+            "recall": {
+              "high": 0.566,
+              "low": 0.3158,
+              "point": 0.4364
+            },
+            "tn": 110,
+            "tp": 24,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.661,
+              "low": 0.4368,
+              "point": 0.5556
+            },
+            "fn": 25,
+            "fp": 23,
+            "n": 180,
+            "precision": {
+              "high": 0.7018,
+              "low": 0.434,
+              "point": 0.566
+            },
+            "recall": {
+              "high": 0.6731,
+              "low": 0.4167,
+              "point": 0.5455
+            },
+            "tn": 102,
+            "tp": 30,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "tfidf-lr",
+      "author_subset": {
+        "f1": {
+          "high": 0.8387,
+          "low": 0.4444,
+          "point": 0.6667
+        },
+        "fn": 7,
+        "fp": 3,
+        "n": 60,
+        "precision": {
+          "high": 1.0,
+          "low": 0.5,
+          "point": 0.7692
+        },
+        "recall": {
+          "high": 0.8125,
+          "low": 0.3529,
+          "point": 0.5882
+        },
+        "tn": 40,
+        "tp": 10,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.8198,
+          "low": 0.6968,
+          "point": 0.7606
+        },
+        "fn": 26,
+        "fp": 25,
+        "n": 360,
+        "precision": {
+          "high": 0.8455,
+          "low": 0.6837,
+          "point": 0.7642
+        },
+        "recall": {
+          "high": 0.8365,
+          "low": 0.6768,
+          "point": 0.757
+        },
+        "tn": 228,
+        "tp": 81,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "amazon": 3,
+            "cloudflare": 2,
+            "micron": 1,
+            "microsoft": 5,
+            "nvidia": 2,
+            "oracle": 4,
+            "tesla": 3
+          },
+          "by_gold_category": {
+            "legal_regulatory": 5,
+            "operations_supply": 1,
+            "product_business": 13,
+            "strategy_ma": 1
+          },
+          "by_has_description": {
+            "no": 17,
+            "yes": 3
+          },
+          "by_source": {
+            "hn": 17,
+            "rss": 3
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 20,
+        "fp": {
+          "by_company": {
+            "byd": 3,
+            "cloudflare": 5,
+            "intel": 1,
+            "micron": 1,
+            "microsoft": 4,
+            "nvidia": 5,
+            "rivian": 1,
+            "tesla": 5
+          },
+          "by_gold_category": {
+            "consumer_content": 9,
+            "market_commentary": 2,
+            "opinion_no_news": 9,
+            "other_not_relevant": 1,
+            "passing_mention": 2,
+            "stale_rehash": 2
+          },
+          "by_has_description": {
+            "no": 13,
+            "yes": 12
+          },
+          "by_source": {
+            "hn": 13,
+            "rss": 12
+          }
+        },
+        "fp_total": 25,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.18 (student)",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "product_business",
+            "pair_id": "2545352db2d5eb33:tesla",
+            "predicted_category": "consumer_content",
+            "rationale": "p_relevant=0.20 (student)",
+            "source": "hn",
+            "title": "Introducing Powercore | Tesla Megapack"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "29951db1a645e20c:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.01 (student)",
+            "source": "hn",
+            "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "3b76751c7775fdb5:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.05 (student)",
+            "source": "hn",
+            "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "404391a986af0821:microsoft",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.11 (student)",
+            "source": "hn",
+            "title": "Classic Outlook just won: Microsoft extends support by 6 years"
+          },
+          {
+            "company_id": "amazon",
+            "gold_category": "legal_regulatory",
+            "pair_id": "5dc9e910908e852c:amazon",
+            "predicted_category": "passing_mention",
+            "rationale": "p_relevant=0.26 (student)",
+            "source": "hn",
+            "title": "NYC Is Poised to Pass a Major Win for Amazon Workers"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "71b097f3623f51b2:microsoft",
+            "predicted_category": "opinion_no_news",
+            "rationale": "p_relevant=0.21 (student)",
+            "source": "hn",
+            "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it"
+          },
+          {
+            "company_id": "oracle",
+            "gold_category": "product_business",
+            "pair_id": "76b20a45316b1548:oracle",
+            "predicted_category": "other_not_relevant",
+            "rationale": "p_relevant=0.00 (student)",
+            "source": "hn",
+            "title": "Oracle24Shell by Xint"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0ef5cc48eaab5c67:tesla",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.77 (student)",
+            "source": "rss",
+            "title": "Tesla caught running janky Cybercab test with dolls on milk crates"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "stale_rehash",
+            "pair_id": "152f965aeb235bb3:cloudflare",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.53 (student)",
+            "source": "hn",
+            "title": "A year in milliseconds: 2026 Radar Year in Review"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "consumer_content",
+            "pair_id": "200d7e2d77175a9d:microsoft",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.44 (student)",
+            "source": "hn",
+            "title": "Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory"
+          },
+          {
+            "company_id": "byd",
+            "gold_category": "consumer_content",
+            "pair_id": "2a8720757ef8f17a:byd",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.52 (student)",
+            "source": "rss",
+            "title": "BYD takes N\u00fcrburgring production EV record back from Porsche in 6:50"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "consumer_content",
+            "pair_id": "323c52f8fa8ca692:nvidia",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.77 (student)",
+            "source": "rss",
+            "title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code"
+          },
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "38a899336c1baf23:tesla",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.66 (student)",
+            "source": "rss",
+            "title": "Tesla spent 2026 quietly quitting the car business"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "opinion_no_news",
+            "pair_id": "3a915d694b87ab4b:nvidia",
+            "predicted_category": "product_business",
+            "rationale": "p_relevant=0.80 (student)",
+            "source": "rss",
+            "title": "Nvidia may not be restarting RTX 3070 Ti production after all"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "consumer_content",
+            "pair_id": "45285bd661254576:microsoft",
+            "predicted_category": "operations_supply",
+            "rationale": "p_relevant=0.46 (student)",
+            "source": "hn",
+            "title": "Microsoft: Users may need to reinstall Windows to fix update failures"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "local",
+      "latency_p50_ms": 0.5687,
+      "latency_p95_ms": 0.8678,
+      "local_s_per_1k_pairs": 0.2071,
+      "model_only": {
+        "f1": {
+          "high": 0.8509,
+          "low": 0.7333,
+          "point": 0.7945
+        },
+        "fn": 20,
+        "fp": 25,
+        "n": 360,
+        "precision": {
+          "high": 0.8544,
+          "low": 0.6992,
+          "point": 0.7768
+        },
+        "recall": {
+          "high": 0.8824,
+          "low": 0.7387,
+          "point": 0.8131
+        },
+        "tn": 228,
+        "tp": 87,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "seed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7353,
+              "low": 0.5824,
+              "point": 0.6631
+            },
+            "fn": 45,
+            "fp": 18,
+            "n": 360,
+            "precision": {
+              "high": 0.8649,
+              "low": 0.6835,
+              "point": 0.775
+            },
+            "recall": {
+              "high": 0.6697,
+              "low": 0.4854,
+              "point": 0.5794
+            },
+            "tn": 235,
+            "tp": 62,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8198,
+              "low": 0.6968,
+              "point": 0.7606
+            },
+            "fn": 26,
+            "fp": 25,
+            "n": 360,
+            "precision": {
+              "high": 0.8455,
+              "low": 0.6837,
+              "point": 0.7642
+            },
+            "recall": {
+              "high": 0.8365,
+              "low": 0.6768,
+              "point": 0.757
+            },
+            "tn": 228,
+            "tp": 81,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8807,
+              "low": 0.7222,
+              "point": 0.807
+            },
+            "fn": 6,
+            "fp": 16,
+            "n": 180,
+            "precision": {
+              "high": 0.8475,
+              "low": 0.6301,
+              "point": 0.7419
+            },
+            "recall": {
+              "high": 0.9623,
+              "low": 0.7903,
+              "point": 0.8846
+            },
+            "tn": 112,
+            "tp": 46,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.781,
+              "low": 0.5684,
+              "point": 0.6804
+            },
+            "fn": 19,
+            "fp": 12,
+            "n": 180,
+            "precision": {
+              "high": 0.8571,
+              "low": 0.6047,
+              "point": 0.7333
+            },
+            "recall": {
+              "high": 0.7667,
+              "low": 0.5098,
+              "point": 0.6346
+            },
+            "tn": 116,
+            "tp": 33,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8722,
+              "low": 0.7103,
+              "point": 0.7965
+            },
+            "fn": 7,
+            "fp": 16,
+            "n": 180,
+            "precision": {
+              "high": 0.8448,
+              "low": 0.625,
+              "point": 0.7377
+            },
+            "recall": {
+              "high": 0.9512,
+              "low": 0.7679,
+              "point": 0.8654
+            },
+            "tn": 112,
+            "tp": 45,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8642,
+              "low": 0.6852,
+              "point": 0.781
+            },
+            "fn": 14,
+            "fp": 9,
+            "n": 180,
+            "precision": {
+              "high": 0.9167,
+              "low": 0.7083,
+              "point": 0.82
+            },
+            "recall": {
+              "high": 0.8596,
+              "low": 0.6226,
+              "point": 0.7455
+            },
+            "tn": 116,
+            "tp": 41,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.7473,
+              "low": 0.5116,
+              "point": 0.6444
+            },
+            "fn": 26,
+            "fp": 6,
+            "n": 180,
+            "precision": {
+              "high": 0.9474,
+              "low": 0.6905,
+              "point": 0.8286
+            },
+            "recall": {
+              "high": 0.6545,
+              "low": 0.3878,
+              "point": 0.5273
+            },
+            "tn": 119,
+            "tp": 29,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8125,
+              "low": 0.6076,
+              "point": 0.72
+            },
+            "fn": 19,
+            "fp": 9,
+            "n": 180,
+            "precision": {
+              "high": 0.907,
+              "low": 0.6829,
+              "point": 0.8
+            },
+            "recall": {
+              "high": 0.7736,
+              "low": 0.5217,
+              "point": 0.6545
+            },
+            "tn": 116,
+            "tp": 36,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "alias": "teacher-opus",
+      "author_subset": {
+        "f1": {
+          "high": 0.8696,
+          "low": 0.4828,
+          "point": 0.7097
+        },
+        "fn": 6,
+        "fp": 3,
+        "n": 60,
+        "precision": {
+          "high": 1.0,
+          "low": 0.5455,
+          "point": 0.7857
+        },
+        "recall": {
+          "high": 0.8667,
+          "low": 0.4091,
+          "point": 0.6471
+        },
+        "tn": 40,
+        "tp": 11,
+        "undefined": false
+      },
+      "cost_per_1k_usd": null,
+      "cost_per_run_usd": null,
+      "end_to_end": {
+        "f1": {
+          "high": 0.9372,
+          "low": 0.8471,
+          "point": 0.8945
+        },
+        "fn": 18,
+        "fp": 3,
+        "n": 360,
+        "precision": {
+          "high": 1.0,
+          "low": 0.9271,
+          "point": 0.9674
+        },
+        "recall": {
+          "high": 0.8992,
+          "low": 0.76,
+          "point": 0.8318
+        },
+        "tn": 250,
+        "tp": 89,
+        "undefined": false
+      },
+      "errors": {
+        "fn": {
+          "by_company": {
+            "cloudflare": 3,
+            "lucid": 1,
+            "microsoft": 2,
+            "nvidia": 2,
+            "rivian": 1,
+            "tesla": 1
+          },
+          "by_gold_category": {
+            "legal_regulatory": 1,
+            "product_business": 9
+          },
+          "by_has_description": {
+            "no": 6,
+            "yes": 4
+          },
+          "by_source": {
+            "hn": 6,
+            "rss": 4
+          }
+        },
+        "fn_fail_closed": 0,
+        "fn_total": 10,
+        "fp": {
+          "by_company": {
+            "cloudflare": 1,
+            "nvidia": 1,
+            "tesla": 1
+          },
+          "by_gold_category": {
+            "opinion_no_news": 2,
+            "other_not_relevant": 1
+          },
+          "by_has_description": {
+            "no": 1,
+            "yes": 2
+          },
+          "by_source": {
+            "hn": 1,
+            "rss": 2
+          }
+        },
+        "fp_total": 3,
+        "n_scored": 360,
+        "n_unscored": 0,
+        "worst_fn": [
+          {
+            "company_id": "nvidia",
+            "gold_category": "product_business",
+            "pair_id": "024c18b09de82eac:nvidia",
+            "predicted_category": "passing_mention",
+            "rationale": "Subject is a third-party video utility; Nvidia SDK mentioned only as a component, not the principal subject.",
+            "source": "rss",
+            "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "0743f7277f4899ce:cloudflare",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Title-only, ambiguous: 'Clef 2' developer doc gives no identifiable Cloudflare development.",
+            "source": "hn",
+            "title": "Clef 2"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "29951db1a645e20c:microsoft",
+            "predicted_category": "other_not_relevant",
+            "rationale": "Routine Microsoft IIS security patch guidance; no business-moving development, fails event test.",
+            "source": "hn",
+            "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "legal_regulatory",
+            "pair_id": "3072b29a16d30201:nvidia",
+            "predicted_category": "market_commentary",
+            "rationale": "Chip stock rally ahead of hearing; no new Nvidia event yet, stock move only.",
+            "source": "rss",
+            "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling"
+          },
+          {
+            "company_id": "rivian",
+            "gold_category": "product_business",
+            "pair_id": "6e1c13041794456b:rivian",
+            "predicted_category": "consumer_content",
+            "rationale": "Hands-on review of Rivian's Point-to-Point driver assist versus Tesla FSD; consumer software review per edge rule.",
+            "source": "rss",
+            "title": "Rivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD"
+          },
+          {
+            "company_id": "microsoft",
+            "gold_category": "product_business",
+            "pair_id": "71b097f3623f51b2:microsoft",
+            "predicted_category": "passing_mention",
+            "rationale": "OpenType governance move and history; Microsoft is one of three companies listed, not the principal subject.",
+            "source": "hn",
+            "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "product_business",
+            "pair_id": "a31a550b7fe080ec:cloudflare",
+            "predicted_category": "opinion_no_news",
+            "rationale": "Engineering blog sharing lessons building inference engine; explainer without business-moving fact.",
+            "source": "hn",
+            "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+          },
+          {
+            "company_id": "lucid",
+            "gold_category": "product_business",
+            "pair_id": "ac76a8b6ce33d8cb:lucid",
+            "predicted_category": "consumer_content",
+            "rationale": "First-drive review of a consumer vehicle is consumer_content, no business event signaled.",
+            "source": "rss",
+            "title": "First Drive: Lucid\u2019s 1070hp Gravity GT-S is a gorgeous supercar family hauler"
+          }
+        ],
+        "worst_fp": [
+          {
+            "company_id": "tesla",
+            "gold_category": "opinion_no_news",
+            "pair_id": "0ef5cc48eaab5c67:tesla",
+            "predicted_category": "product_business",
+            "rationale": "New reported fact on Tesla Cybercab testing practices; product development of robotaxi, title ambiguous.",
+            "source": "rss",
+            "title": "Tesla caught running janky Cybercab test with dolls on milk crates"
+          },
+          {
+            "company_id": "nvidia",
+            "gold_category": "opinion_no_news",
+            "pair_id": "83c889d3c912283d:nvidia",
+            "predicted_category": "legal_regulatory",
+            "rationale": "Senate hearing on the Nvidia scandal and Megaspeed blacklisting delay; regulatory scrutiny tied to Nvidia.",
+            "source": "rss",
+            "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019"
+          },
+          {
+            "company_id": "cloudflare",
+            "gold_category": "other_not_relevant",
+            "pair_id": "ddaaf9106a6cc173:cloudflare",
+            "predicted_category": "product_business",
+            "rationale": "Title-only, ambiguous: likely Cloudflare model release on Hugging Face; product launch.",
+            "source": "hn",
+            "title": "Cloudflare Clef 2"
+          }
+        ]
+      },
+      "format_fail_rate": 0.0,
+      "kind": "labeler",
+      "latency_p50_ms": null,
+      "latency_p95_ms": null,
+      "model_only": {
+        "f1": {
+          "high": 0.9681,
+          "low": 0.9011,
+          "point": 0.9372
+        },
+        "fn": 10,
+        "fp": 3,
+        "n": 360,
+        "precision": {
+          "high": 1.0,
+          "low": 0.9326,
+          "point": 0.97
+        },
+        "recall": {
+          "high": 0.9551,
+          "low": 0.8505,
+          "point": 0.9065
+        },
+        "tn": 250,
+        "tp": 97,
+        "undefined": false
+      },
+      "n_failed": 0,
+      "status_counts": {
+        "budget_exceeded": 0,
+        "error": 0,
+        "invalid_output": 0,
+        "ok": 360,
+        "refused": 0
+      },
+      "views": [
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8384,
+              "low": 0.7052,
+              "point": 0.7778
+            },
+            "fn": 37,
+            "fp": 3,
+            "n": 360,
+            "precision": {
+              "high": 1.0,
+              "low": 0.9077,
+              "point": 0.9589
+            },
+            "recall": {
+              "high": 0.7396,
+              "low": 0.5635,
+              "point": 0.6542
+            },
+            "tn": 250,
+            "tp": 70,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9372,
+              "low": 0.8471,
+              "point": 0.8945
+            },
+            "fn": 18,
+            "fp": 3,
+            "n": 360,
+            "precision": {
+              "high": 1.0,
+              "low": 0.9271,
+              "point": 0.9674
+            },
+            "recall": {
+              "high": 0.8992,
+              "low": 0.76,
+              "point": 0.8318
+            },
+            "tn": 250,
+            "tp": 89,
+            "undefined": false
+          },
+          "part": "all",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 1.0,
+              "low": 0.9492,
+              "point": 0.9808
+            },
+            "fn": 1,
+            "fp": 1,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.94,
+              "point": 0.9808
+            },
+            "recall": {
+              "high": 1.0,
+              "low": 0.9344,
+              "point": 0.9808
+            },
+            "tn": 127,
+            "tp": 51,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9024,
+              "low": 0.7333,
+              "point": 0.8222
+            },
+            "fn": 15,
+            "fp": 1,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.9167,
+              "point": 0.9737
+            },
+            "recall": {
+              "high": 0.8302,
+              "low": 0.5918,
+              "point": 0.7115
+            },
+            "tn": 127,
+            "tp": 37,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 1.0,
+              "low": 0.9333,
+              "point": 0.9709
+            },
+            "fn": 2,
+            "fp": 1,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.9388,
+              "point": 0.9804
+            },
+            "recall": {
+              "high": 1.0,
+              "low": 0.9038,
+              "point": 0.9615
+            },
+            "tn": 127,
+            "tp": 50,
+            "undefined": false
+          },
+          "part": "dev",
+          "version": "v2"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.9492,
+              "low": 0.8235,
+              "point": 0.8932
+            },
+            "fn": 9,
+            "fp": 2,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.8936,
+              "point": 0.9583
+            },
+            "recall": {
+              "high": 0.9259,
+              "low": 0.7321,
+              "point": 0.8364
+            },
+            "tn": 123,
+            "tp": 46,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "none"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8235,
+              "low": 0.6216,
+              "point": 0.7333
+            },
+            "fn": 22,
+            "fp": 2,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.8529,
+              "point": 0.9429
+            },
+            "recall": {
+              "high": 0.7241,
+              "low": 0.4688,
+              "point": 0.6
+            },
+            "tn": 123,
+            "tp": 33,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v1"
+        },
+        {
+          "metrics": {
+            "f1": {
+              "high": 0.8913,
+              "low": 0.7158,
+              "point": 0.8125
+            },
+            "fn": 16,
+            "fp": 2,
+            "n": 180,
+            "precision": {
+              "high": 1.0,
+              "low": 0.878,
+              "point": 0.9512
+            },
+            "recall": {
+              "high": 0.8226,
+              "low": 0.5806,
+              "point": 0.7091
+            },
+            "tn": 123,
+            "tp": 39,
+            "undefined": false
+          },
+          "part": "test",
+          "version": "v2"
+        }
+      ]
     }
   ],
   "n_author_corrections": 5,
@@ -3398,6 +6600,341 @@
   "split_counts": {
     "dev": 180,
     "test": 180
+  },
+  "students": {
+    "curve": [
+      {
+        "alias": "mbert-base",
+        "f1_mean": 0.6831,
+        "n_runs": 3,
+        "train_n": 500
+      },
+      {
+        "alias": "mbert-base",
+        "f1_mean": 0.7503,
+        "n_runs": 3,
+        "train_n": 1000
+      },
+      {
+        "alias": "mbert-base",
+        "f1_mean": 0.8,
+        "n_runs": 3,
+        "train_n": 2000
+      },
+      {
+        "alias": "mbert-base",
+        "f1_mean": 0.805,
+        "n_runs": 3,
+        "train_n": 3368
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1_mean": 0.7723,
+        "n_runs": 3,
+        "train_n": 500
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1_mean": 0.7926,
+        "n_runs": 3,
+        "train_n": 1000
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1_mean": 0.7797,
+        "n_runs": 3,
+        "train_n": 2000
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1_mean": 0.7945,
+        "n_runs": 3,
+        "train_n": 3368
+      }
+    ],
+    "feed_slices": [
+      {
+        "alias": "haiku-4-5",
+        "f1": {
+          "high": 0.9091,
+          "low": 0.6,
+          "point": 0.7778
+        },
+        "kind": "api",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "sonnet-4-6",
+        "f1": {
+          "high": 0.9362,
+          "low": 0.6667,
+          "point": 0.8205
+        },
+        "kind": "api",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "mbert-base",
+        "f1": {
+          "high": 0.913,
+          "low": 0.6667,
+          "point": 0.8085
+        },
+        "kind": "local",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "mbert-large",
+        "f1": {
+          "high": 0.9412,
+          "low": 0.6897,
+          "point": 0.8372
+        },
+        "kind": "local",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "qwen-lora",
+        "f1": {
+          "high": 0.9388,
+          "low": 0.6923,
+          "point": 0.8372
+        },
+        "kind": "local",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "qwen-zeroshot",
+        "f1": {
+          "high": 0.7241,
+          "low": 0.4231,
+          "point": 0.5862
+        },
+        "kind": "local",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1": {
+          "high": 0.9123,
+          "low": 0.6341,
+          "point": 0.7907
+        },
+        "kind": "local",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "teacher-opus",
+        "f1": {
+          "high": 1.0,
+          "low": 0.8571,
+          "point": 0.9474
+        },
+        "kind": "labeler",
+        "n": 48,
+        "n_relevant": 20,
+        "slice": "unseen"
+      },
+      {
+        "alias": "haiku-4-5",
+        "f1": {
+          "high": 0.76,
+          "low": 0.5827,
+          "point": 0.6809
+        },
+        "kind": "api",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "sonnet-4-6",
+        "f1": {
+          "high": 0.8837,
+          "low": 0.7568,
+          "point": 0.8228
+        },
+        "kind": "api",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "mbert-base",
+        "f1": {
+          "high": 0.8774,
+          "low": 0.755,
+          "point": 0.8182
+        },
+        "kind": "local",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "mbert-large",
+        "f1": {
+          "high": 0.877,
+          "low": 0.7518,
+          "point": 0.8187
+        },
+        "kind": "local",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "qwen-lora",
+        "f1": {
+          "high": 0.8714,
+          "low": 0.7451,
+          "point": 0.8125
+        },
+        "kind": "local",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "qwen-zeroshot",
+        "f1": {
+          "high": 0.6239,
+          "low": 0.4651,
+          "point": 0.5463
+        },
+        "kind": "local",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1": {
+          "high": 0.8553,
+          "low": 0.7237,
+          "point": 0.7955
+        },
+        "kind": "local",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      },
+      {
+        "alias": "teacher-opus",
+        "f1": {
+          "high": 0.9697,
+          "low": 0.8931,
+          "point": 0.9349
+        },
+        "kind": "labeler",
+        "n": 312,
+        "n_relevant": 87,
+        "slice": "seen"
+      }
+    ],
+    "seed_stats": [
+      {
+        "alias": "mbert-base",
+        "f1_by_seed": [
+          0.8161,
+          0.8139,
+          0.7623
+        ],
+        "headline_seed": 0,
+        "mean": 0.7974,
+        "sd": 0.0304,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "alias": "mbert-large",
+        "f1_by_seed": [
+          0.8224,
+          0.8073,
+          0.8203
+        ],
+        "headline_seed": 0,
+        "mean": 0.8167,
+        "sd": 0.0082,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "alias": "qwen-lora",
+        "f1_by_seed": [
+          0.7861,
+          0.8177,
+          0.8421
+        ],
+        "headline_seed": 1,
+        "mean": 0.8153,
+        "sd": 0.0281,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "alias": "qwen-zeroshot",
+        "f1_by_seed": [
+          0.5544
+        ],
+        "headline_seed": 0,
+        "mean": 0.5544,
+        "sd": 0.0,
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "alias": "tfidf-lr",
+        "f1_by_seed": [
+          0.7945
+        ],
+        "headline_seed": 0,
+        "mean": 0.7945,
+        "sd": 0.0,
+        "seeds": [
+          0
+        ]
+      }
+    ],
+    "teacher": {
+      "g_f1": 0.9372,
+      "g_n": 360,
+      "g_precision": 0.97,
+      "g_recall": 0.9065,
+      "k_kappa_binary": 0.9361,
+      "k_kappa_category": 0.8774,
+      "k_n": 480,
+      "k_raw_binary": 0.9729
+    },
+    "training_feeds": [
+      "arstechnica",
+      "electrek",
+      "techcrunch"
+    ]
   },
   "synthetic": false
 }

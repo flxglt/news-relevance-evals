@@ -1,0 +1,108 @@
+{
+  "G_vs_golden": {
+    "f1": 0.9371980676328503,
+    "kappa_binary": 0.9118975903614458,
+    "kappa_category": 0.7192347317035597,
+    "n": 360,
+    "n_relevant": 107,
+    "precision": 0.97,
+    "raw_binary": 0.9638888888888889,
+    "raw_category": 0.775,
+    "recall": 0.9065420560747663
+  },
+  "K_vs_T": {
+    "kappa_binary": 0.9361414712022595,
+    "kappa_category": 0.8774406728747373,
+    "n": 480,
+    "n_binary_disagreements": 13,
+    "per_company": {
+      "amazon": {
+        "kappa_binary": 1.0,
+        "n": 63,
+        "raw_binary": 1.0
+      },
+      "amd": {
+        "kappa_binary": 0.7797833935018053,
+        "n": 61,
+        "raw_binary": 0.9344262295081968
+      },
+      "arm": {
+        "kappa_binary": 0.0,
+        "n": 17,
+        "raw_binary": 0.9411764705882353
+      },
+      "asml": {
+        "kappa_binary": 1.0,
+        "n": 9,
+        "raw_binary": 1.0
+      },
+      "byd": {
+        "kappa_binary": 0.9484978540772531,
+        "n": 48,
+        "raw_binary": 0.9791666666666666
+      },
+      "cloudflare": {
+        "kappa_binary": 1.0,
+        "n": 37,
+        "raw_binary": 1.0
+      },
+      "intel": {
+        "kappa_binary": 0.9145860709592645,
+        "n": 65,
+        "raw_binary": 0.9846153846153847
+      },
+      "lucid": {
+        "kappa_binary": 1.0,
+        "n": 4,
+        "raw_binary": 1.0
+      },
+      "micron": {
+        "kappa_binary": 0.8405797101449277,
+        "n": 33,
+        "raw_binary": 0.9696969696969697
+      },
+      "microsoft": {
+        "kappa_binary": 0.8935574229691876,
+        "n": 38,
+        "raw_binary": 0.9473684210526315
+      },
+      "nvidia": {
+        "kappa_binary": 1.0,
+        "n": 37,
+        "raw_binary": 1.0
+      },
+      "oracle": {
+        "kappa_binary": 1.0,
+        "n": 12,
+        "raw_binary": 1.0
+      },
+      "rivian": {
+        "kappa_binary": 0.6000000000000001,
+        "n": 10,
+        "raw_binary": 0.8
+      },
+      "snowflake": {
+        "kappa_binary": 1.0,
+        "n": 4,
+        "raw_binary": 1.0
+      },
+      "tesla": {
+        "kappa_binary": 0.9387755102040816,
+        "n": 36,
+        "raw_binary": 0.9722222222222222
+      },
+      "tsmc": {
+        "kappa_binary": 1.0,
+        "n": 6,
+        "raw_binary": 1.0
+      }
+    },
+    "raw_binary": 0.9729166666666667,
+    "raw_binary_ci": [
+      0.9542182140060458,
+      0.9841054026486611
+    ],
+    "raw_category": 0.89375
+  },
+  "n_T": 4080
+}

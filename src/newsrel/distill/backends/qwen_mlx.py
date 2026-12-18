@@ -45,6 +45,7 @@ LORA_KEYS = ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_a
 LORA_CFG: dict[str, Any] = {"rank": 16, "scale": 2.0, "dropout": 0.05, "keys": LORA_KEYS}
 LORA_LR = 1e-4
 LORA_BATCH = 8
+LORA_MICRO_BATCH = 2
 LORA_EPOCHS = 2
 LORA_EVAL_EVERY = 100
 MAX_TOKENS = 512
@@ -367,7 +368,33 @@ def train(
             iters,
             eval_every,
         )
+    if limit is None and iters is None:
+        _update_manifest(paths)
     return out
+
+
+def _update_manifest(paths: Paths) -> int | None:
+    """Headline seed = best val weighted F1 among the trained LoRA seeds (val only), the same rule
+    as the BERT backend; written to `evals/students/manifest.json`."""
+    best: tuple[float, int] | None = None
+    for seed in _trained_seeds(paths):
+        meta = json.loads((paths.artifacts(LORA, seed) / "meta.json").read_text(encoding="utf-8"))
+        f1 = float(meta["val_weighted_f1"])
+        if best is None or f1 > best[0]:
+            best = (f1, seed)
+    if best is None:
+        return None
+    mpath = paths.students / "manifest.json"
+    manifest: dict[str, Any] = {}
+    if mpath.is_file():
+        manifest = json.loads(mpath.read_text(encoding="utf-8"))
+    seeds = {str(k): int(v) for k, v in manifest.get("headline_seeds", {}).items()}
+    seeds[LORA] = best[1]
+    manifest["headline_seeds"] = dict(sorted(seeds.items()))
+    mpath.parent.mkdir(parents=True, exist_ok=True)
+    mpath.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"{LORA}: headline seed {best[1]} (val weighted F1 {best[0]:.4f}) -> {mpath}", flush=True)
+    return best[1]
 
 
 def _train_zeroshot(
@@ -454,7 +481,7 @@ def _train_lora(
     import mlx.nn as nn
     import mlx.optimizers as optim
     import numpy as np
-    from mlx.utils import tree_flatten
+    from mlx.utils import tree_flatten, tree_map
     from mlx_lm.tuner.utils import linear_to_lora_layers
 
     mx.random.seed(seed)
@@ -512,11 +539,23 @@ def _train_lora(
         if len(order) < LORA_BATCH:
             order = list(rng.permutation(len(examples))) + order
         take, order = order[:LORA_BATCH], order[LORA_BATCH:]
-        toks, plen, total = _batch([examples[i] for i in take])
-        loss, grads = loss_and_grad(model, toks, plen, total)
-        opt.update(model, grads)
-        mx.eval(model.parameters(), opt.state, loss)
-        run_loss += float(loss.item())
+        # Gradient accumulation over micro-batches: one full batch of 8 x 512 tokens x 151k-vocab
+        # logits is a single multi-GB Metal command buffer that macOS's GPU watchdog kills
+        # ("Impacting Interactivity"). Same effective batch, smaller command buffers.
+        acc: Any = None
+        step_loss = 0.0
+        n_micro = 0
+        for j in range(0, len(take), LORA_MICRO_BATCH):
+            toks, plen, total = _batch([examples[i] for i in take[j : j + LORA_MICRO_BATCH]])
+            loss, grads = loss_and_grad(model, toks, plen, total)
+            acc = grads if acc is None else tree_map(lambda a, b: a + b, acc, grads)
+            mx.eval(acc, loss)
+            step_loss += float(loss.item())
+            n_micro += 1
+        acc = tree_map(lambda g, k=n_micro: g / k, acc)
+        opt.update(model, acc)
+        mx.eval(model.parameters(), opt.state)
+        run_loss += step_loss / n_micro
         run_n += 1
         if it % 10 == 0 or it == iters:
             el = time.perf_counter() - t0

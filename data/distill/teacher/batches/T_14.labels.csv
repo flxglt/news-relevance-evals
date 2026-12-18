@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+70b9e131c6f32efc:byd,legal_regulatory,high,BYD named; model banned in Europe pending copyright case is legal/regulatory exposure.
+c6b251e6bc22ed60:amazon,other_not_relevant,high,Amazon not named; Paramount-Warner antitrust ruling fails subject test.
+0e3c2eabf8caaf52:amazon,operations_supply,low,"Amazon principal subject; new delivery-driver camera glasses are an operational change; title-only, ambiguous."
+c09b59f51aeba6ef:amd,other_not_relevant,high,AMD not mentioned; White House press ban fails subject test.
+9168c62bb1a977a4:tsmc,passing_mention,high,TSMC is one item in a conference roundup list.
+222c598dc67fd386:amazon,other_not_relevant,high,Amazon not named; Oura lawsuit fails subject test.
+00966e929bc249e3:tesla,other_not_relevant,low,"Subject is Reddit moderation of a post; no Tesla business event; title-only, ambiguous."
+9810dc823d51cf3e:tesla,legal_regulatory,high,Congressman pressing DOT on Tesla FSD is regulatory scrutiny naming Tesla.
+133a4090629476fa:micron,other_not_relevant,high,Micron not mentioned; Excel video fails subject test.
+236ddd81d66bf283:tesla,product_business,low,"Tesla granted patent for FSD camera wiper, a company-specific technology development."
+82094c6df45cca8a:microsoft,product_business,low,Microsoft extension now on Cursor is a minor product availability change; limited business impact.
+6b30ff9129e450c0:micron,other_not_relevant,high,Micron not mentioned; microphone preamp video fails subject test.
+e05f3cb6c658ab31:amd,other_not_relevant,high,AMD not mentioned; AI-math declaration fails subject test.
+20e226f1441b03b2:byd,other_not_relevant,high,BYD not mentioned; wildfire article fails subject test.
+e7f3ccc78b72b9c7:amd,other_not_relevant,high,AMD not mentioned; AI and engineers essay fails subject test.
+db6c86728ecfa7bf:intel,other_not_relevant,high,Intel not mentioned; Helsing military intelligence product fails subject test.
+1e8c11bf85628ebf:nvidia,other_not_relevant,high,Nvidia not named; hobby renderer project fails subject test.
+adbdae0fe1200794:amazon,leadership_org,low,Amazon workers under internal investigation for speech is a labor/organizational issue.
+36a0c7ea791997ab:cloudflare,consumer_content,high,How-to tutorial using Cloudflare Workers; consumer_content exclusion.
+7c2a6262436b4988:intel,other_not_relevant,high,Intel not mentioned; old Safari tracking post fails subject test.
+70c5f38550057b73:intel,other_not_relevant,high,Intel not mentioned; generic LLM cost essay fails subject test.
+a1f33342d6bc9734:asml,other_not_relevant,high,ASML not mentioned; data center blocking story fails subject test.
+b87d2fce7ba90824:oracle,product_business,low,"Oracle releases new MySQL Workbench version; product launch, title-only, ambiguous impact."
+555b120e4a7b3221:amd,other_not_relevant,high,AMD not mentioned; compiler release fails subject test.
+af3f87dfee1cbaa4:amazon,other_not_relevant,high,Amazon not mentioned; technical-English standard explainer fails subject test.
+e1b5f02c6ab12242:tesla,operations_supply,high,Tesla winding down Cybertruck production is a production change.
+f5982ff7e2a28c89:arm,other_not_relevant,high,Arm not mentioned; id Software layoffs fail subject test.
+da17ceef305c5eba:amazon,operations_supply,low,Amazon named; reported practice of destroying rare books for AI training is a new operational fact.
+68bbdef0a78ad987:amd,passing_mention,high,Intel is subject; AMD only a comparison point.
+535bd3c9271f8fc2:intel,other_not_relevant,high,Intel not mentioned; school AI ban fails subject test.
+dc1644b434886141:micron,other_not_relevant,high,Micron not mentioned; micro-utilities site fails subject test.
+6e8cc9b87ab71176:byd,other_not_relevant,high,BYD not mentioned; download manager project fails subject test.
+820e17bd437a4c07:nvidia,passing_mention,high,Groq fundraising is subject; Nvidia deal is an aside.
+f913c43440fe71c4:arm,other_not_relevant,high,Arm not mentioned; airport tug story fails subject test.
+29af2e771d7c5c7e:byd,other_not_relevant,high,BYD not mentioned; EIA electronics data fails subject test.
+3edacba82f9b35c2:nvidia,opinion_no_news,low,"Nvidia developer blog essay with no reported event; title-only, ambiguous."
+7d8cce573d546fea:tesla,passing_mention,high,Rivian CEO interview; Tesla Cybertruck is one aside among several.
+652b33439af0cd12:tesla,market_commentary,high,"Tesla stock drop affecting Musk's wealth, no new Tesla event."
+4af62ef64a884118:intel,other_not_relevant,high,Intel not mentioned; business intelligence product fails subject test.
+8d178ea4e16be1f9:cloudflare,product_business,low,"Cloudflare announces OHTTP gateway on its blog, a product launch; title-only."
+1a8b80efdcc1d588:tsmc,other_not_relevant,low,"TSMC not named in headline; choke-point technology piece fails subject test; title-only, ambiguous."
+d1705aed5606f1bf:rivian,financial_results,high,Rivian raised guidance for second time on R2 sales; financial_results.
+a4b4d6c87ec78de7:amd,consumer_content,low,Gaming upscaling feature running on AMD Radeon GPUs is consumer gaming content.
+6542ce5d76091104:amd,other_not_relevant,low,AMD technical developer blog post on a GPU library; no business-moving event.
+1575b3e965fa6ada:rivian,consumer_content,high,First-drive review of Rivian R2 is consumer review content.
+353e8892c8f88323:tesla,product_business,high,"Tesla sets Cybercab launch date, a vehicle product roadmap event."
+2840b000a3b44e64:byd,product_business,high,BYD launching updated Seagull EV model next week; vehicle launch.
+745d87aa6b8fa792:microsoft,passing_mention,low,WhatsApp app performance is subject; Microsoft Windows component only context.
+0455a92abba608d1:amd,other_not_relevant,low,"Academic attack research on AMD SEV-SNP; no company business, legal or operations event."
+3c8e8b525052d307:rivian,other_not_relevant,low,Promo for Rivian CEO conference talk; no new company development reported.
+b65d543502279e00:amazon,other_not_relevant,high,Amazon not named; Rivian lawsuit fails subject test for Amazon.
+bf0d0543da0efbb5:micron,market_commentary,high,"Micron stock move driven by rival news, no new Micron event."
+d493892e40d2c8d1:amd,other_not_relevant,high,AMD not mentioned; Gemini model analysis fails subject test.
+a817ee5a84db0553:arm,other_not_relevant,high,Arm not mentioned; UN climate report fails subject test.
+de292c9adbb5d95d:tesla,product_business,low,"Tesla unveiled new rare-earth-free Cybercab motor; product development, analysis framing."
+1955891644ef5324:amd,passing_mention,low,Hobby project to run macOS on AMD hardware; AMD is only the platform.
+19d1fd566bf986a6:intel,other_not_relevant,high,Intel not mentioned; Trump AI remark fails subject test.
+66917d896edcc514:amd,other_not_relevant,high,AMD not mentioned; ALPR tracker story fails subject test.
+e305506b0c206aee:tesla,market_commentary,low,Preview of investor reaction to Tesla cash burn with no new reported fact.
+3273cffbbf030a83:amazon,opinion_no_news,high,First-person essay by Amazon SVP on AI coding; no company event.
+ea7ccf98ea2cb509:amd,product_business,low,AMD re-engineers and reissues Ryzen 7 5800X3D processor; product change.
+6003e993bb343f50:nvidia,opinion_no_news,high,"WSJ opinion piece on Nvidia scandal, no new reported fact."
+c84a2c1b07252120:amazon,opinion_no_news,high,Opinion video arguing Amazon should follow same rules; no new fact.
+cbf25a083bef77e1:byd,product_business,high,BYD unveils flagship electric truck lineup targeting Europe; product launch with business impact.
+47f52aa565d83c9c:nvidia,other_not_relevant,high,Nvidia not named; remote GPU project fails subject test.
+d99e568c2aae8c41:cloudflare,passing_mention,low,Open-source tool using Cloudflare R2; Cloudflare not the subject.
+ed433ba899f7953d:amd,product_business,high,AMD launches Helios rack systems to rival Nvidia; product with business impact.
+e23109a8678dc0ca:nvidia,other_not_relevant,high,Nvidia not mentioned; tiny LM project fails subject test.
+74acc2b2ae450893:nvidia,operations_supply,low,Nvidia using AI agents in chip engineering is an internal operations change; title-only.
+20c431536ee3672d:intel,partnership_customer,high,Apple to make chips in US with Intel is a named customer deal.
+217733c3dc73793a:tesla,legal_regulatory,high,Dutch regulator RDW approves changes to Tesla driver assistance; regulatory action.
+57ef7dac51151071:intel,other_not_relevant,high,Intel not mentioned; intelligence dashboard fails subject test.
+0dad5c206899e144:tesla,legal_regulatory,high,New Jersey bill would effectively ban Tesla's camera-only Robotaxi; regulatory exposure.
+1ede18676678a3f9:tesla,consumer_content,high,Tesla in-car visualization software update is consumer product content.
+0d06e9793e123e02:micron,other_not_relevant,high,"Micro Center retailer story; Micron not mentioned, fails subject test."
+3a4fcaafda018b4e:oracle,operations_supply,low,Critical PeopleSoft 0-day breaching hundreds of Oracle customers; security incident akin to outage.
+516679a1e62bfe4d:nvidia,passing_mention,high,Omarchy Linux release is subject; Nvidia support is an aside.
+ece6ed622dbab529:micron,other_not_relevant,high,"Microsoft buyouts; Micron not mentioned, fails subject test."
+6f3ffdbdc8d1a66f:amazon,operations_supply,high,Amazon AI data center power plant is a data center/capex operations story.
+041550bcece801ee:byd,product_business,high,"BYD launches Dolphin G, its first Europe-specific car; vehicle launch."
+1bbc4f16f4a13e43:amazon,other_not_relevant,high,Amazon not mentioned; e-bike law story fails subject test.
+69b1d7d36853bfee:intel,wrong_entity,high,"Intel here means intelligence bureau, not Intel Corporation."
+91dcce9be21c42b5:amd,passing_mention,low,Third-party tool running a model on AMD Strix Halo; AMD only the platform.
+b3e57df19893842b:byd,operations_supply,high,BYD expanding its EV shipping fleet is supply chain/logistics operations.
+c6f55d97099eac88:micron,other_not_relevant,high,Micron not mentioned; Joy-Con project fails subject test.
+940b542808337faa:microsoft,operations_supply,high,Daylong global Microsoft cloud outage; operations_supply outage.
+a0ee6cc6b2e86050:microsoft,opinion_no_news,high,Microsoft dev blog essay on product risk; no new reported fact.
+b346dd12448d2c98:amd,consumer_content,low,Technical how-to on GEMM optimization for AMD GPUs; how-to content.
+4e2c53c4770e3157:microsoft,leadership_org,low,"Microsoft corporate post on company transformation likely reorganization; title-only, ambiguous."
+dcb0ba08d26671f7:cloudflare,operations_supply,low,Cloudflare network performance issue in two cities; minor outage.
+7937df720c2cd039:rivian,strategy_ma,high,Rivian acquires world model startup Third Dimension; acquisition.
+163c0b25a559b674:byd,other_not_relevant,high,BYD not mentioned; Apple leadership story fails subject test.
+2741a6ed71ea4caf:tesla,consumer_content,high,Personal reaction video on Tesla Roadster is consumer content.
+d9e1377434f87b32:microsoft,product_business,low,"Microsoft announces .NET 11 platform release; product launch, title-only."
+c2817770015c41a5:cloudflare,passing_mention,low,Third-party tool monitoring Cloudflare colos; Cloudflare not the subject.
+a2083ccb99486aad:tesla,product_business,high,Tesla Cybercab pricing with $299 monthly fee and resale limits; pricing with business impact.
+1d6440c5c31065ca:intel,other_not_relevant,high,Intel not mentioned; social intelligence benchmark fails subject test.
+0a45cb10b8d8828e:intel,opinion_no_news,low,Interview with Intel Xeon product director; no new reported event.
+6c6dcd5755957aed:byd,other_not_relevant,high,BYD not mentioned; tokenized cattle loans fail subject test.
+fe27d37958d6113d:lucid,operations_supply,high,Lucid EV output falls to two-year low; production numbers.
+d0eb9df225f3789a:cloudflare,partnership_customer,high,Cloudflare teams up with major browsers; named partnership.
+c1f9d72d051cc68c:snowflake,operations_supply,low,Snowflake's internal Jira compromised via AI autofix; security incident at company.
+ff37cab30f4d2e9b:intel,opinion_no_news,low,Technical architecture explainer on Intel Wildcat Lake; no new business event.
+be9e0f15801e6120:amazon,consumer_content,high,Deals roundup from Amazon sale; deals/discounts exclusion.
+d7aa0a93a9174eb4:oracle,financial_results,high,S&P downgrades Oracle credit rating; credit ratings are financial_results.
+e1eb60d78f10e9e0:amd,passing_mention,low,Third-party CUDA-on-AMD project; AMD hardware only context.
+bb1450f68b7de247:amazon,passing_mention,high,SpaceX IPO is subject; Amazon only a valuation comparison.
+6b2ddadac8c5326e:amd,other_not_relevant,high,AMD not mentioned; Apple Intelligence support page fails subject test.
+f3ff59feec16c18e:amazon,consumer_content,high,Fire TV Stick 4K remote review is consumer product content.
+684cc5b0667a44a2:tesla,consumer_content,low,Video explainer on Tesla Roadster feature is consumer/entertainment content.
+19e3411e1322f83e:snowflake,other_not_relevant,high,Snowflake not mentioned; database agent tool fails subject test.
+09e8b2cf68fde5aa:nvidia,consumer_content,low,Nvidia product documentation page; how-to content with no business event.
+4331631463bb3e35:amazon,other_not_relevant,high,Amazon not mentioned; NASA astronaut applications fail subject test.
+3ad27b315698bf3b:amd,passing_mention,high,Nvidia Vera benchmarks are subject; AMD EPYC is a comparison item.
+669f3ebc43693702:amd,other_not_relevant,high,AMD not mentioned; police privacy story fails subject test.
+243a8d68d4cb28ee:amd,other_not_relevant,low,Minor AMD Vivado support-forum change; no business-moving event.
+966dead773ddaca2:cloudflare,consumer_content,high,How-to on serving Brotli via Cloudflare and Nginx; how-to exclusion.
+8e49d5b984ac952e:intel,other_not_relevant,high,Intel not mentioned; OpenAI author remarks fail subject test.
+25df659110db7fb1:tesla,leadership_org,high,Tesla head of quality departs to Stellantis; executive change.
+4ea07101daf1d60e:nvidia,opinion_no_news,low,Explainer on Nvidia research findings about agent harnesses; no business event.

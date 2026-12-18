@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+c9bb69b60c5f789c:intel,wrong_entity,high,'Intelligence' collides with Intel; Intel the company is not mentioned.
+1d5f3fab22836c94:intel,wrong_entity,high,'Super intelligent' collides with Intel; the company is not the subject.
+9e176c48748f3d4d:microsoft,consumer_content,low,"Third-party Windows/Office activation tool; how-to content, no Microsoft business event."
+3fa81885b90271b8:amazon,operations_supply,low,Planned Amazon data center and its emissions; company-specific data center operations news.
+696532856019c4fd:microsoft,passing_mention,low,Twilio status incident is the subject; Microsoft 365 named only as cause of delivery failures.
+32d1f1d5af44eeef:intel,wrong_entity,high,'intelligence' collides with Intel; the company is not mentioned.
+c7f260b7a4f5df0f:rivian,passing_mention,low,Podcast roundup of e-bike news; Rivian bike is one item among several.
+03da35de36c79de3:micron,wrong_entity,high,'Microsoft' FoxPro collides with Micron; Micron not mentioned.
+7916989a4561f89f:amd,passing_mention,low,Third-party Show HN project targeting AMD GPUs; AMD is not the subject.
+18067b3a659e1d89:nvidia,legal_regulatory,low,Blacklisted Chinese firm buying Nvidia chips; export-control exposure naming Nvidia directly.
+b162de8832b726a6:micron,wrong_entity,high,Microsoft Aspire Dashboard post collides with Micron; Micron not mentioned.
+5a32dc2152daddd6:rivian,passing_mention,high,EV raffle; Rivian R1S is one item in a list of prize options.
+3436b97d40aa0e21:amazon,consumer_content,high,Prime Day gift card promotion; deals/discounts content.
+e8bfb647d2b043fe:intel,product_business,low,"Title-only, ambiguous: Intel roadmap to integrate DRAM with CPU; product roadmap rule."
+f3081e7282decccb:tesla,consumer_content,low,"Third-party review channel teardown of Cybercab tech; review content, no new company event."
+7ff60b70aadb43be:amazon,consumer_content,low,Prime Day dates and deals focus; deals event content per consumer rule.
+2139142b9a1c8e73:amd,partnership_customer,high,AMD and Cerebras jointly launch inference solution; named partnership.
+7c4b0b59f8f9b5f0:amd,consumer_content,high,Modders porting DLSS to Radeon GPUs; gaming/consumer content.
+31bb370b2d74de69:rivian,opinion_no_news,high,Speculative question headline about Rivian self-driving; no new reported fact.
+b3485982142c28ae:micron,other_not_relevant,high,Browser fingerprinting extension; Micron not mentioned at all.
+f742dd8f85228b4e:intel,wrong_entity,high,Maritime 'intelligence' startup collides with Intel; Intel not mentioned.
+e3e71b588b88d685:microsoft,opinion_no_news,high,Nadella's opinion post on AI safety; CEO commentary without a company event.
+12591f180dac7dd5:byd,other_not_relevant,high,eBPF performance blog; BYD not mentioned.
+8f7b8f26c2945dc1:microsoft,operations_supply,low,Microsoft scrambling to patch exploits found by Anthropic; company-specific security operations strain.
+583b73dfef74e8be:amazon,other_not_relevant,high,Nvidia board/CEO story; Amazon not mentioned.
+49e5246d7a25b9fe:tesla,leadership_org,high,"Tesla ends 1,021-day union strike by buying out strikers; labor action rule."
+1bb5ddd370402c75:micron,stale_rehash,low,"Retro-computing piece on an old Micron RAM part; retrospective, no new event."
+30a01fef55745d4a:tesla,legal_regulatory,low,Tesla confirms FSD active in fatal crash per its regulator report; safety/legal exposure.
+f7cc0e90b941b17f:intel,other_not_relevant,high,Essay on Jonathan Swift and AI; Intel not mentioned.
+867da0ababa88e5f:intel,wrong_entity,high,Anki 'Intelligent' flashcards collides with Intel; company not mentioned.
+1a2f43f4c73b5306:intel,wrong_entity,high,'Content Intelligence' SaaS tool collides with Intel; company not mentioned.
+0c9f8245b04a8906:byd,other_not_relevant,high,LLM math survey paper; BYD not mentioned.
+7dc800fedaf7f619:tsmc,passing_mention,high,TSMC is one of four companies in an industry transistor-stacking comparison.
+596d0298ba51f22b:tsmc,other_not_relevant,high,Python codec project; TSMC not mentioned.
+53703fa97df0699b:nvidia,passing_mention,high,Micron is the subject; Nvidia only a comparison benchmark.
+f067118e6ea3e54a:amd,other_not_relevant,high,US healthcare cost story; AMD not mentioned.
+76052896ed5fc980:microsoft,leadership_org,low,Nadella explains buyouts offered to 60K employees; workforce reduction per leadership_org.
+05a31158a3f5ede9:intel,passing_mention,high,Linus Torvalds using AI is the subject; Intel GPU driver an aside.
+898aaad41b300954:amazon,other_not_relevant,low,Anecdote of Amazon overspending on a coding task; no business-moving event fits a relevant category.
+b15508cac0d421a8:amd,consumer_content,high,Inference speed benchmark on AMD Strix Halo; hobbyist/how-to content.
+1c95d822526419e3:micron,wrong_entity,high,Microsoft IE mode support note collides with Micron; Micron not mentioned.
+8abf77e2e8985b8b:amd,opinion_no_news,low,"Title-only, ambiguous: video accusing AMD over researcher rules; commentary without reported fact."
+9177780b3967f065:tesla,opinion_no_news,low,Commentary on a question Tesla skipped on its earnings call; no new company development.
+5416ca2d2c8ceb9b:rivian,financial_results,high,Rivian beats Q2 deliveries and raises full-year outlook; guidance rule.
+29f9fe6d0b225e64:intel,wrong_entity,high,'Intellectual' collides with Intel; company not mentioned.
+4da0467d34166d26:cloudflare,opinion_no_news,low,"Title-only, ambiguous: Cloudflare blog reaffirming free tier; no new reported change."
+303e21b508a23b0c:cloudflare,product_business,low,Cloudflare among three named setting 2029 post-quantum deadline; product roadmap commitment.
+d85b1e214e36147e:amazon,passing_mention,high,Secretspec release lists AWS Parameter Store as one integration.
+3c30493240837781:amd,passing_mention,high,Apple M6 is subject; AMD one item in a comparison.
+5a14c19442fd8319:intel,wrong_entity,high,'Intelligent' backoff queues collides with Intel; company not mentioned.
+89893d5f73c77515:cloudflare,operations_supply,low,Cloudflare discloses Workers AI cache exposure incident; company operational/security incident.
+19bafc66506ab7da:microsoft,legal_regulatory,high,Shareholders sue Microsoft over stock wipeout; lawsuit rule.
+010abefa0fafcbd4:nvidia,product_business,high,Nvidia launches DGX Spark 64GB developer system; product launch.
+255123402cbfb230:amazon,other_not_relevant,high,"DRAM collusion suit names Samsung, SK Hynix, Micron; Amazon not mentioned."
+27801dd40316ca34:byd,other_not_relevant,high,Climate science story; BYD not mentioned.
+4c4dce735e8ae75f:amazon,other_not_relevant,high,Anthropic agent control story; Amazon not mentioned.
+dab0a4234381753d:micron,other_not_relevant,high,Proxmox microVM project; Micron not mentioned.
+199b2c2a5427c84d:amazon,legal_regulatory,low,Amazon-owned Zoox Nevada permit cap expiring; regulatory change for Amazon subsidiary.
+f916d2c3db8ad607:tesla,operations_supply,high,Tesla winding down Cybertruck production; production change per operations_supply.
+4c0ddcd32ac27699:arm,opinion_no_news,high,"Arm CEO comments on chip shortage slowing AI; commentary, no Arm event."
+ba3cfba7029c2a02:arm,passing_mention,low,Nvidia's product is the subject; Arm architecture only mentioned.
+465514de9e8c0b78:amazon,product_business,low,"Amazon launches new Echo device lineup; company hardware launch, though consumer-facing."
+f920c916bcad5af1:tesla,product_business,low,Tesla open-sourcing Model S/X design and software; company product decision.
+867a2d670b62b9d1:amazon,passing_mention,high,'AWS for Biology' is a metaphor for a startup; Amazon not the subject.
+effcb19529443682:amd,strategy_ma,high,AMD to acquire World Labs; acquisition rule.
+e20d6a6a842ae60b:rivian,product_business,high,"Rivian van gets bigger battery and AWD, now delivering; product launch."
+60d9205a8ea9bab9:amazon,other_not_relevant,high,Tesla/Wisk Aero episode; Amazon not mentioned.
+e03353903d201c88:byd,other_not_relevant,high,Anthropic training program; BYD not mentioned.
+e4887ae13cdf3e0d:amazon,consumer_content,high,"AWS Bedrock AgentCore how-to post; how-to content, no business event."
+4e8997a72cc2a92e:tesla,opinion_no_news,low,"Title-only, ambiguous: personal blog post critical of Tesla; opinion without reported fact."
+c93bd43ca9b62628:amazon,other_not_relevant,high,Mobile malware story; Amazon not mentioned.
+ff0f90b1e8ef18f0:cloudflare,product_business,high,Cloudflare policy forcing AI crawlers to separate or be blocked; pricing/policy with business impact.
+099709e8603eadc2:oracle,opinion_no_news,low,"Title-only, ambiguous: blog critique of Oracle AI data centers; opinion piece."
+8e052671b28c4160:amazon,passing_mention,low,OpenAI hire is the subject; Amazon only as former employer.
+af2b06903d0064f7:amazon,other_not_relevant,high,Logitech tariff lawsuit; Amazon not mentioned.
+10c4a372ddd57fe1:rivian,passing_mention,low,Podcast roundup; Rivian R2 first drive is one item among several.
+4c49d7863f69f98b:intel,consumer_content,high,LibreELEC Dolby Vision support on Intel CPUs; enthusiast/consumer content.
+953379735cd890ba:intel,wrong_entity,high,'Cult of Intelligence' collides with Intel; company not mentioned.
+652db4f7c7ee9780:intel,other_not_relevant,high,AI essay; Intel not mentioned.
+f87810ebcc5edb4b:microsoft,product_business,low,Microsoft Entra ID retiring SMS/voice auth; enterprise product roadmap change.
+1c24f9710df3f8ac:byd,other_not_relevant,high,Personal essay on London; BYD not mentioned.
+88d658c879cc5e15:micron,wrong_entity,high,Microsoft SideWinder retrospective collides with Micron; Micron not mentioned.
+4a4ac6dd3283dd06:amazon,other_not_relevant,high,METR assessment of Anthropic; Amazon not mentioned.
+431ced77545ae06e:nvidia,consumer_content,high,Nvidia developer blog technique for JAX training; how-to content.
+e4d1692622cb5aa5:byd,other_not_relevant,high,NYT sues Brave; BYD not mentioned.
+54505b08791b1185:microsoft,partnership_customer,low,GPT 5.6 named preferred model for Microsoft Copilot amid breakup chatter; partnership rule.
+870ec387f429b9cc:tesla,legal_regulatory,high,Federal regulators investigating Tesla Cybercab; investigation rule.
+9fb01428937de9ca:intel,other_not_relevant,high,DuckDuckGo AI error story; Intel not mentioned.
+b750a2ea9e7c7b76:nvidia,passing_mention,high,Competitor Etched is the subject; Nvidia named only as comparison.
+91664f2d614a88f2:amazon,other_not_relevant,high,Tweet about GPT model naming; Amazon not mentioned.
+7b53ae1d45f6ed65:amd,opinion_no_news,low,"Title-only, ambiguous: tweet praising AMD memory parallelism; opinion, no event."
+8c8608987e1105c0:amd,other_not_relevant,high,Handwriting transformer project; AMD not mentioned.
+af4a5c0b85cc6988:microsoft,stale_rehash,high,Retrospective on Clippy's history; stale rehash rule.
+33f907c9beeecd3a:intel,wrong_entity,high,'Intelligence' in Block essay title collides with Intel; company not mentioned.
+9042dfdf00b8e58b:rivian,opinion_no_news,low,"Rivian CEO interview predicting self-driving prices fall; commentary, no concrete pricing change."
+e7edc38b0e2c5a86:amd,other_not_relevant,high,Airbus fuel tank news; AMD not mentioned.
+e0b303eb1716abcd:intel,legal_regulatory,high,Shareholders sue Intel after stock plunge; lawsuit rule.
+ec57c99a6a096767:nvidia,opinion_no_news,low,Explainer on open questions in Nvidia Megaspeed probe; no new reported fact.
+177dd03271cc9aec:nvidia,opinion_no_news,low,Speculation on whether Huang keeps CEO job; rumor/opinion without new fact.
+928d0db555b8fd06:amd,strategy_ma,high,AMD acquires World Labs; acquisition rule.
+6b0f89569a4346e9:byd,other_not_relevant,high,Mollie payments product; BYD not mentioned.
+988a104add030022:byd,product_business,high,BYD plans all-solid-state batteries in EVs by 2027; product roadmap.
+f8f9efa18bd863b9:byd,other_not_relevant,high,AI-written filesystem project; BYD not mentioned.
+bc83a4cce45412b8:intel,passing_mention,high,Valve SteamOS is the subject; Intel-based device only an aside.
+199641ee3974f94d:amazon,other_not_relevant,high,Ford EV pickup story; Amazon not mentioned.
+127404d663fbe623:cloudflare,passing_mention,low,Third-party project built on Cloudflare Workers; Cloudflare not the subject.
+6971fd58b3c24079:oracle,other_not_relevant,low,Routine Oracle CVE security advisory; no business-moving event fits a relevant category.
+68dfb7cd14f88c58:amazon,passing_mention,high,Anthropic IPO filing is the subject; Amazon only an analogy.
+87d8ed6aa2b0187c:amazon,other_not_relevant,high,California broadband policy fight; Amazon not mentioned.
+7265390185b08ab3:byd,other_not_relevant,high,Essay; BYD not mentioned.
+fce6110206a7fba8:micron,wrong_entity,high,Microsoft Windows update bug collides with Micron; Micron not mentioned.
+e553d8386811d118:nvidia,consumer_content,low,"DuckDB benchmark on Nvidia Vera hardware; benchmark content, Nvidia not the subject."
+942e89faf12a7c00:cloudflare,other_not_relevant,low,"Cloudflare Radar eclipse traffic report; data observation, no Cloudflare business event."
+1d3feaec83f621d2:amd,product_business,low,AMD admits driver bug wearing out SSDs; admitted product defect with business impact.
+99cac6101745519c:cloudflare,other_not_relevant,low,Cloudflare engineering blog on internal cdnjs migration; no business-moving event.
+d6dfe4311fff94c4:rivian,passing_mention,low,Industry trend piece; Rivian one of three automakers in a list.
+82111c2e9731d986:byd,other_not_relevant,high,Developer moving to Cloudflare; BYD not mentioned.
+525f31d4b5d05230:amazon,other_not_relevant,high,SOC 2 tool Show HN; Amazon not mentioned.
+df6233cd77743b18:amd,other_not_relevant,high,Open-source game; AMD not mentioned.
+f5c07ab67284658b:micron,wrong_entity,high,Microsoft Edge ad blocker change collides with Micron; Micron not mentioned.

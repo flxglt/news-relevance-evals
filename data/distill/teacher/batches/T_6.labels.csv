@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+3b069222ecbd3b59:intel,wrong_entity,high,"Matched on 'intelligence'; story is about Nvidia CEO espionage, Intel never named."
+1b408b88a924317d:micron,wrong_entity,high,'microfeed' substring match; not Micron Technology.
+71b1c305005a8584:intel,financial_results,high,"Intel named subject announcing a $15B stock offering, a capital raise."
+9db801779344e55c:microsoft,product_business,low,"Title-only, ambiguous: Microsoft AI image model launch ranked on leaderboard; product launch."
+86c919da36bb57b9:amd,other_not_relevant,low,Technical microarchitecture analysis of a disabled feature; no business-moving company event.
+97d8a1a9c72a6d1d:microsoft,strategy_ma,low,Microsoft pitching own AI models to Wall Street signals a major strategic shift versus OpenAI.
+c5ac08262949d9f9:byd,product_business,high,BYD preparing a new EV model launch; new vehicle model is product_business.
+98be0e19cdf38616:amazon,other_not_relevant,high,"xAI and Minnesota nudify-app ban; Amazon not named, fails subject test."
+5d75ccd1dc2a0b13:intel,wrong_entity,high,Matched on 'intelligence' in an arXiv paper title; not Intel.
+2f55eb0a81877617:micron,wrong_entity,high,"Microsoft Surface Duo; 'micro' substring, not Micron Technology."
+091bfd336020dc1a:amazon,other_not_relevant,high,"Zig programming post; Amazon not named, fails subject test."
+992f18aa66fb7e5c:intel,wrong_entity,high,CIA intelligence article; not Intel the company.
+b5f4b3eac930fe04:microsoft,stale_rehash,high,'(2025)' repost of an older Microsoft data-center water story.
+e7444d511f036a27:amazon,other_not_relevant,high,"UK VPN age-gate policy; Amazon not named, fails subject test."
+4e481bd0ae091d09:byd,product_business,high,BYD reveals new Dolphin G supermini designed for Europe; new vehicle model.
+736458221de22826:amazon,operations_supply,low,Amazon's satellites await launches on Falcon 9 and Ariane 6; deployment operations bottleneck.
+3e383c5eac6db924:tesla,financial_results,high,Tesla revenue up 26% but spending and capex rise; earnings disclosure.
+0f76c11f8e3a807a:byd,other_not_relevant,high,Book on electronic music history; BYD not named.
+ebe929d703df5159:amazon,operations_supply,low,AWS cooling failure named as cause of Coinbase outage; outage is operations_supply.
+ce1eabe6c8abbfee:intel,product_business,high,Intel releases 14A PDK to foundry customers; foundry roadmap product milestone.
+b0ff7ff167326d54:amd,other_not_relevant,high,"Apple Intelligence macOS tip; AMD not named, fails subject test."
+bd14a38b7d5acb6b:cloudflare,opinion_no_news,low,"Cloudflare engineering blog explaining a DNS cache optimization; explainer, no business event."
+fddabbccc1d40c50:byd,legal_regulatory,low,BYD fixing wrong wheels for free after supplier error; recall-like remedy.
+81fffcc1b24a89ce:amd,other_not_relevant,high,AMD developer programming guide documentation; no new company development.
+51160e5436f7fdeb:microsoft,other_not_relevant,high,Microsoft threat research on a malware backdoor; not a change at the company.
+2779e33e9577d211:intel,wrong_entity,high,'Intelligent MFA' from FusionAuth; not Intel.
+ace6d535c1ce5b05:nvidia,partnership_customer,low,"Title-only, ambiguous: named Nvidia-Palantir collaboration on Nemotron model."
+b65d5e468ccff3c1:arm,other_not_relevant,high,"GM development virtualization piece; Arm not named, fails subject test."
+6741bab183ddc6bf:byd,other_not_relevant,high,Atari history guest post; BYD not named.
+243669ff409bc4c1:microsoft,other_not_relevant,low,TypeScript 7 developer tool release; free tooling without clear business impact.
+dcebb298ca45c115:oracle,other_not_relevant,low,OpenJDK contribution policy on generative AI; no business-moving event for Oracle.
+9779bc700713b6b7:arm,leadership_org,high,Arm CEO Rene Haas approached for Nvidia CEO role; executive change risk at Arm.
+de939e172fb01e7c:cloudflare,opinion_no_news,low,"Title-only, ambiguous: Cloudflare blog on agent permissions, likely explainer rather than launch."
+f40e7a077aca4973:snowflake,opinion_no_news,high,Snowflake blog explainer on Postgres count(distinct); no company event.
+43d5c28dd39f9f53:byd,legal_regulatory,high,Pentagon names BYD on China-military list; government designation directly naming the company.
+e3580d92eda311aa:amd,strategy_ma,high,AMD acquiring World Labs for $8.2B; acquisition.
+da5be5bb258d7048:intel,financial_results,high,"Stock move with named cause: disappointing Q4 outlook; classify by cause, guidance."
+2ce627ef990a1eaa:amd,product_business,low,"Title-only, ambiguous: AMD Instinct-based local AI coding system launch with MI325X GPUs."
+54afbe82fe462f0f:amd,other_not_relevant,high,Roman ruins discovery; AMD not named.
+4a3e4e088f27105e:oracle,passing_mention,high,Oracle database one item in a multi-database planner statistics comparison.
+17bc166e2388d508:amazon,other_not_relevant,high,Sony exits Blu-ray market; Amazon not named.
+795d8cfe8f0e6e9d:cloudflare,passing_mention,high,Show HN project hosted on Cloudflare Workers; Cloudflare not the subject.
+742c3177a7207f6d:cloudflare,consumer_content,high,How-to for pointing a Cloudflare domain to Netlify.
+6afb04b77a18960b:lucid,passing_mention,high,Volkswagen EV story; Lucid Air only a comparison.
+b97e05d78edd6568:amazon,passing_mention,high,SpaceX valuation story; Amazon only a comparison point.
+823e2a6ccff487cb:microsoft,consumer_content,low,"Microsoft graphics shader delivery feature for gaming; consumer/developer content, no business impact."
+5959d90a903f0d4c:intel,wrong_entity,high,'Tender Intelligence' Show HN; not Intel.
+9c891814f1962a34:cloudflare,product_business,low,Cloudflare open-sources an OS for AI agents; product launch.
+1daba1fef77bcd40:byd,product_business,high,"BYD launches flagship SUV with record 150,000 preorders; vehicle launch with volume signal."
+5ebe36eceddbd917:byd,operations_supply,high,"Denza Z9 GT deliveries top 10,000; delivery numbers."
+5a8cd468006e53d3:micron,wrong_entity,high,'Microcontrollers' match; not Micron Technology.
+fb2df543288b275a:microsoft,passing_mention,low,Helion's funding round is the subject; Microsoft is only the named customer.
+a40ea712c7d3cc60:oracle,other_not_relevant,low,Title-only: AI universal income opinion; Oracle not named in metadata.
+dc492811613c1e3b:tesla,product_business,low,"Title-only, ambiguous: Tesla Roadster 2 unveiled; new vehicle model."
+aa85490aad9cbc0b:cloudflare,product_business,low,Cloudflare announces R2 Data Catalog pricing; pricing change for a product.
+7cb2da21c69face5:intel,wrong_entity,high,Cohere 'document intelligence'; not Intel.
+23ca69079bce1b3d:amazon,partnership_customer,low,"Amazon to deploy 3,000+ Tata electric trucks; named supply deal."
+5f646a7dedd2b515:arm,wrong_entity,high,'Alarm' app; not Arm.
+b578309b83f7cbc1:amd,other_not_relevant,low,AMD Linux driver feature submission; engineering detail without business impact.
+2b3e4616a63ec29d:intel,wrong_entity,high,'Intelligence' of coding agents; not Intel.
+b6d7d4e92f35af71:micron,wrong_entity,high,Microsoft AI diagnosis tool; not Micron Technology.
+b333f8d834317d4d:intel,leadership_org,high,Intel announces leadership appointment at Intel Foundry; executive change.
+90a8322fa54571d4:cloudflare,consumer_content,high,How-to blog setup using Cloudflare Pages.
+6984aa882aa00d24:intel,opinion_no_news,low,"Conference talk on compiler technique for Intel GPUs; technical explainer, no company event."
+1e694cb28b844be1:amd,passing_mention,high,Hashing benchmark blog; AMD Zen 5 is just the test hardware.
+0da996ede3d827be:amd,opinion_no_news,low,"Title-only, ambiguous: analysis of AMD rackscale roadmap revenue, likely commentary not new fact."
+cdcf07dcba3628ae:amd,passing_mention,high,Intel bLLC is the subject; AMD V-Cache only the comparison.
+2482cc8b329a8f7a:oracle,consumer_content,high,Oracle Data Pump export script how-to.
+8267b3984017fb35:amazon,wrong_entity,high,Amazon river oil discovery; not Amazon the company.
+7519497821dc6c09:micron,other_not_relevant,high,Reverse geocoding Show HN; Micron not named.
+fef1788f236a7666:intel,wrong_entity,high,'Signal Intelligence'; not Intel.
+4698316e05e6f93d:nvidia,opinion_no_news,low,State-media commentary on Nvidia and China; no new reported company fact.
+4b674ca2411f9672:nvidia,legal_regulatory,high,Nvidia accused over Anna's Archive deal; legal exposure accusation.
+a2bca2d44e96ee5a:oracle,opinion_no_news,high,Oracle blog explainer on Linux jiffies; no company event.
+ce5a639895bff281:microsoft,opinion_no_news,high,Microsoft devblog jargon explainer; no company event.
+a7083fbd7e3d5812:intel,other_not_relevant,high,Resource manager Show HN; Intel not named.
+ab5bda3c1caa0d35:asml,passing_mention,low,Nikon pricing strategy is the subject; ASML is the competitor referenced.
+f442604fce6583fd:arm,other_not_relevant,high,Google carbon credit deal; Arm not named.
+d462c63efe82847e:amazon,other_not_relevant,high,Hugging Face post-mortem merely hosted on S3; Amazon not the subject.
+7160d989c9c62d11:amd,other_not_relevant,high,ChatGPT outage; AMD not named.
+871775f229ffaba1:amazon,passing_mention,low,'Amazon of composite parts' is an analogy; startup raise is the subject.
+9370cb0969b33bae:byd,financial_results,high,BYD Q2 profit up 30%; earnings.
+ab135b9af29a99f3:byd,other_not_relevant,high,EU order against Meta on WhatsApp; BYD not named.
+4aa489ee2a12fc59:nvidia,legal_regulatory,high,Nvidia CEO to testify at Senate hearing over spy affair; government investigation.
+09d4a75afd6f6a3f:micron,wrong_entity,high,Rant about Microsoft; not Micron Technology.
+a332da1f632206ec:amazon,other_not_relevant,high,NASA Mars rover image; Amazon not named.
+3ad27b315698bf3b:intel,passing_mention,high,Nvidia Vera benchmarks; Intel Xeon only a comparison.
+23228bd9a1f44cf8:microsoft,operations_supply,high,Microsoft 365 outage blamed on maintenance bug; outage.
+c485002c2d393b9b:intel,passing_mention,low,AMD's sales expectation is the subject; Intel is the comparison.
+780caa8efe66e203:cloudflare,product_business,high,Cloudflare launches Kitesurf agent browser; new product launch.
+a27c4314010d9517:amazon,other_not_relevant,high,OpenAI-Apple trade secrets case; Amazon not named.
+b84a296e8ddd0167:intel,other_not_relevant,high,AI-generated viruses research; Intel not named.
+e6077e10f16ce2d8:nvidia,passing_mention,low,"Title-only, ambiguous: GitHub inference engine for DGX Spark, likely third-party project."
+3e21ee8ea4cfca32:micron,other_not_relevant,high,DuckDuckGo sunglasses tweet; Micron not named.
+2c81f88ee75d4fd2:intel,wrong_entity,high,Apple Intelligence at WWDC; not Intel.
+57b16e74c0d21cbf:intel,other_not_relevant,low,Intel Linux driver orphaned; maintainer detail without business impact.
+a9aebb5ea4e116b6:microsoft,stale_rehash,high,Retrospective on historic BASIC pricing; no new development.
+233c779271f04199:cloudflare,other_not_relevant,high,Wikipedia visualization Show HN; Cloudflare not the subject.
+aa992209b7d3da76:tesla,legal_regulatory,high,Finland grants Tesla regulatory approval for hands-free driving.
+96f1ba48201d54cf:micron,wrong_entity,high,Microsoft 365 attack story; not Micron Technology.
+58891964f6e185e0:tesla,opinion_no_news,high,Opinion on Tesla product launches since Straubel left; no new fact.
+4503902dd7bf9ed9:intel,other_not_relevant,high,Essay on AI and minds; Intel not named.
+5246eb11de1cdec3:asml,opinion_no_news,high,Substack essay using ASML machine as metaphor; no company news.
+b0d2bfc0e41a5b81:amd,passing_mention,low,Third-party packet-processing project using AMD GPUs; AMD not the actor.
+51de871c28910293:intel,wrong_entity,high,'Cheap intelligence' essay; not Intel.
+155344b35b168897:amd,other_not_relevant,low,"AMD-related KVM security flaw; vulnerability report, not a rubric business event."
+770262036241cab2:intel,financial_results,high,Stock move with named cause: fastest revenue growth in 15 years; classify as results.
+6c49c6c8d15e63e4:micron,wrong_entity,high,Microsoft Store app listing; not Micron Technology.
+5001c6ed8f6a7484:oracle,opinion_no_news,low,"Oracle blog on post-quantum crypto in JDK; technical explainer, no business impact."
+3e3cca584fb61f71:intel,other_not_relevant,high,Pope and AGI story; Intel not named.
+85562504895b93fd:amd,other_not_relevant,low,Linux driver enablement for AMD APUs; engineering detail without business impact.
+f8ee12d99ac42a16:cloudflare,passing_mention,high,Show HN library for Cloudflare Workflows; Cloudflare not the subject.
+02e76e7bb346eee4:amd,passing_mention,low,PyTorch Monarch port to AMD GPUs; PyTorch project is the actor.
+5f716a4d20b89dc3:tesla,market_commentary,high,Combined market cap loss with no named cause; stock move.
+781357d67257688f:intel,other_not_relevant,high,HN comment analyzer Show HN; Intel not named.
+80e47dadde43a2d0:microsoft,leadership_org,high,Microsoft laying off majority of id Software; layoffs.
+14a51f689f1a70f9:byd,other_not_relevant,high,Nvidia CEO spy ties; BYD not named.
+9507e63bd34bba49:intel,legal_regulatory,high,Shareholders sue Intel and its executives; lawsuit.
+4081b5a90f698ca7:micron,wrong_entity,high,Phone 'microphones' match; not Micron Technology.
+d42e66b7339a8003:microsoft,other_not_relevant,low,"Windows Defender zero-day patch and researcher feud; security bug, not a rubric business event."

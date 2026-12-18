@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+b30466a26f5a17d9:oracle,opinion_no_news,high,Speculative opinion piece about the AI bubble with no new reported Oracle event.
+d731cea09b2f3c6c:tesla,strategy_ma,low,"Title-only, ambiguous: CEO endorses possible Tesla-SpaceX merger, a strategic shift statement rather than an agreed deal."
+9a2a8021fdfb35e4:amazon,passing_mention,high,"Third-party project built on AWS; Amazon is a platform aside, not the subject."
+cee4a7557c2951ee:amazon,legal_regulatory,high,Amazon user agreement change to curb class-action suits is a company-specific legal development.
+10d56a3e64b8d771:tesla,passing_mention,high,Tesla is one item in a list of automakers switching materials; fails subject test.
+329cbfc4f494d910:arm,other_not_relevant,high,Article on pharma patents does not mention Arm; fails subject test.
+1b13717d9c608686:lucid,leadership_org,high,"Lucid layoffs of 1,500 workers are a company-specific layoff event."
+4ba703fe885c8ff8:amd,other_not_relevant,high,Tweet about AI research has no connection to AMD; fails subject test.
+5477663cc98dfa3e:rivian,partnership_customer,low,"Named Rivian partnership with ChargeScape for utility charging programs, though consumer-framed."
+c3b0ed374d416807:byd,other_not_relevant,high,OpenAI product post unrelated to BYD; fails subject test.
+8838cf89f7db62ce:arm,other_not_relevant,high,Garmin and Waze partnership does not involve Arm; fails subject test.
+402e19a2fa2b837c:tsmc,financial_results,high,"TSMC raising sales and spending outlook is guidance, a financial results event."
+065144e75a24a915:tesla,legal_regulatory,low,"Title-only, ambiguous: FSD misbehaving in official Danish approval video bears on regulatory approval."
+94540e9234bcb391:amd,strategy_ma,high,AMD acquiring chip startup Taalas is an acquisition.
+39d1fd974f3f9c42:tesla,passing_mention,high,Chinese automakers are the subject; Tesla is a comparison aside.
+9a45877dde242400:nvidia,other_not_relevant,high,A dataset repository listing reports no company-specific business development.
+b1793068c6a68f80:intel,wrong_entity,high,"""Intelligence"" essay matches Intel by name only; different thing."
+505bc3cc8430eb20:byd,operations_supply,high,BYD flagship SUV sales volumes are production/delivery numbers for the company.
+5de982ffb8b213e6:tesla,opinion_no_news,high,Speculative question post about the Roadster with no reported fact.
+023c26794da220d9:asml,passing_mention,low,Musk and SpaceX IPO are the subject; ASML is merely the event host.
+69b8ce2c7ffe3566:lucid,leadership_org,high,Lucid cutting 18% of staff and a production shift is a layoff event.
+9b8ef67f47b0cbe8:intel,partnership_customer,low,"Title-only, ambiguous: report of government pushing an Apple-Intel chipmaking deal, a potential customer deal."
+a7e75224cd2d17fe:amazon,other_not_relevant,high,Polymarket lawsuit does not involve Amazon; fails subject test.
+38883355cf8fd4a5:amazon,other_not_relevant,high,Unrelated Show HN product with no Amazon subject.
+1b5357648ec350fa:oracle,product_business,high,Oracle Cloud halving free-tier resources is a pricing change with business impact.
+68f27b3d6a21f806:amazon,product_business,low,"Title-only, ambiguous: AWS announcing a new Lambda capability is a cloud product launch."
+40157885e708c02b:intel,wrong_entity,high,"""Intellectual property"" essay matches Intel by name only."
+5287101e3f6815b6:micron,wrong_entity,high,PostgreSQL post on Microsoft site matched Micron by name fragment only.
+394c2cd3805c0f6b:intel,consumer_content,high,Product review of a Xeon workstation chip is consumer content.
+7f7305c3c8d98c1d:microsoft,other_not_relevant,high,Third-party browser extension listing; Microsoft is not the subject.
+7fe1d26864899599:nvidia,passing_mention,low,"Trump's trading profits are the subject; Nvidia is the stock traded, no new company event."
+0b30c0821593c304:amd,other_not_relevant,high,Independent driver-hacking blog post reports no AMD business development.
+cf62474a33d2d5a6:intel,wrong_entity,high,"""Intelligence"" in OpenAI story matches Intel by name only."
+deac7be7df58e2e4:cloudflare,passing_mention,high,"Third-party database built on Cloudflare; Cloudflare is the platform, not the subject."
+dedf2896ecdb4ab5:microsoft,product_business,low,"Microsoft's new AI diagnostic system results are a company product/research development, though impact unclear."
+e1a80e08038602ac:rivian,legal_regulatory,high,Investigation into Rivian R1 suspension failures is a regulatory probe.
+2bb4be0eb7d633cf:amd,product_business,low,"Title-only, ambiguous: AMD releasing an open language model is a minor product launch."
+a52b1f87b3b70a46:amazon,other_not_relevant,high,Kalshi Utah trading halt does not involve Amazon.
+559b89dfb99f77d3:amazon,passing_mention,high,Anthropic IPO is the subject; Amazon appears as one of several partners.
+4537047ca39a7433:nvidia,consumer_content,low,"Title-only, ambiguous: GPU firmware performance complaint on Linux is consumer product content."
+0788fb8018607ef2:cloudflare,opinion_no_news,low,"Title-only, ambiguous: blog explainer on post-quantum privacy without a new company event."
+d95679ea2861f6ee:snowflake,opinion_no_news,high,Technical explainer about Postgres features with no Snowflake business event.
+2ab7cfd2b22039bb:amazon,consumer_content,high,Shopping assistant scam-detection feature is consumer product news without business impact.
+cfd2835eb4dcf4c1:micron,wrong_entity,high,"""Amicro"" library matches Micron by name fragment only."
+c8c8aca1e82ed433:byd,operations_supply,low,BYD sales overtaking Ford is a volume milestone; CEO ambition is secondary.
+2ba497006c12d147:tesla,operations_supply,low,"Title-only, ambiguous: robotaxi collision tally reflects operational safety data, from a blog."
+124b7308bd296626:nvidia,product_business,low,"Nvidia sending GPUs to the moon is a company product deployment, modest business impact."
+6fc747e017e3662e:asml,opinion_no_news,high,Explainer on what a law means for ASML; no new reported company fact.
+04a210821efae77a:cloudflare,passing_mention,high,Third-party router for Cloudflare Workers; Cloudflare is not the subject.
+989d39632f0c3a32:amd,strategy_ma,high,AMD acquiring World Labs for $8.2 billion is an acquisition.
+2b74849083121d6a:amazon,other_not_relevant,high,Disney and Character.AI deal does not involve Amazon.
+736f69178c624d24:cloudflare,operations_supply,low,"Cloudflare status page reports a regional service outage, an operations event, though localized."
+bbffb3caeffafb11:nvidia,opinion_no_news,high,Speculative listicle on consequences of Huang's ouster; no new reported fact.
+744a88a7a541a028:tesla,passing_mention,high,Xpeng is the subject; Tesla FSD is a comparison benchmark.
+615f0b284d0b9575:tesla,opinion_no_news,low,"Title-only, ambiguous: speculative video about flying Tesla cars without a reported fact."
+db7b9e6fe248e314:oracle,other_not_relevant,low,OpenAI marketing case study about Oracle usage; no new deal or company event.
+7605f1f1389bc1aa:intel,other_not_relevant,high,AI agent trends report does not mention Intel; fails subject test.
+af71a5cc40079265:asml,wrong_entity,high,ASM assembly-language port matches ASML by name fragment only.
+4718e112d36f9329:byd,product_business,low,BYD launching a production SUV model with new feature is a vehicle launch.
+5b5e3632f97dc139:byd,other_not_relevant,high,Modal inference engineering post unrelated to BYD.
+a49624dbc4554997:amd,other_not_relevant,high,HTTP/3 interception guide unrelated to AMD.
+0392b4ef49346b20:amd,other_not_relevant,high,Linux driver code cleanup is not a business-moving AMD development.
+ef7ae416a5cb1e5d:nvidia,opinion_no_news,high,Opinion essay framing Nvidia's role with no new reported fact.
+6188e40d00fbf0a6:micron,wrong_entity,high,Microsoft and Amazon story matched Micron by name fragment only.
+5eb206bfed634709:nvidia,legal_regulatory,high,California probe of Nvidia for potential criminal violations is an investigation.
+fe292d163ea13003:micron,other_not_relevant,high,Unrelated Show HN calling product; no Micron subject.
+228751da29db69bb:intel,wrong_entity,high,"""Intelligence levels"" page matches Intel by name only."
+8624d9ed75f93de2:tesla,consumer_content,low,Explanation of a vehicle design choice is consumer product content without clear business impact.
+f4122823d3fa431a:byd,product_business,high,BYD unveiling a new ultra-luxury EV model is a product launch.
+c272473cad6048ca:amd,strategy_ma,high,AMD buying Fei-Fei Li's AI startup for $8B is an acquisition.
+ab46f175c6ba19a9:intel,wrong_entity,high,"BYD ""intelligent"" system story matched Intel by name only."
+7efdad52829fe16b:oracle,passing_mention,high,PostgreSQL migration tool; Oracle database is only referenced as a source.
+a2369955cc83f4fb:intel,wrong_entity,high,"""Artificial intelligence"" story about OpenAI matched Intel by name only."
+0a812f9910bad807:intel,wrong_entity,high,"""Threat-intel"" product matches Intel by name only."
+bb27561db5d10d50:tsmc,strategy_ma,high,TSMC investing $1B in Anthropic and OpenAI is an investment by the company.
+2ef2a51633bd33c4:tesla,product_business,high,Cybercab subscription fee and purchase price is a pricing disclosure with business impact.
+c7b9bbd9a42a0f45:arm,wrong_entity,high,"PayPal's venture ""arm"" matches Arm Holdings by name only."
+fd486fe9bc3e8240:amazon,other_not_relevant,high,Suno funding round does not involve Amazon.
+a2b285c6ece8e8d4:intel,wrong_entity,high,"""Artificial Intelligence"" journal matches Intel by name only."
+30cac9ba211ece91:amd,consumer_content,low,Technical how-to guide on GPU occupancy; no new AMD event.
+2491f4cd3638d340:tsmc,operations_supply,high,TSMC planning $100B more US investment is fab capex.
+a68a1f520f3d51d1:byd,other_not_relevant,high,Story about Nvidia CEO and spying does not involve BYD.
+2ca19f5574e8ae00:byd,other_not_relevant,high,Security opinion essay unrelated to BYD.
+860468c0dd90efeb:nvidia,opinion_no_news,high,Developer blog explainer on model co-design; no new business event.
+3f0b66747b2be0de:tesla,passing_mention,high,BYD's charging rollout is the subject; Tesla is the comparison.
+21d49ad28d170d9b:amazon,other_not_relevant,high,Personal digitization project unrelated to Amazon.
+ef707af5ebff3aa9:microsoft,legal_regulatory,high,Class-action lawsuit over a Microsoft outage is a legal development.
+dee710a90df03dde:amazon,leadership_org,high,Amazon fighting a union contract at a Canadian warehouse is a labor action.
+50dd601e574c3570:intel,wrong_entity,high,"""Global Intelligence"" tool matches Intel by name only."
+748b014141cbf682:intel,other_not_relevant,low,"Linux driver patch is engineering detail, not a business-moving Intel development."
+0511b0246eaab921:amazon,consumer_content,high,Hobbyist Echo Button integration is consumer content.
+8b44f048b961f283:amd,other_not_relevant,low,Third-party kernel benchmark repo; no new AMD company event.
+1dcbbcc5aef0d57d:intel,other_not_relevant,high,Teacher arrest story does not involve Intel.
+fa3be6b020a0d422:rivian,product_business,low,Rivian product roadmap adding AI agents to vehicles; business impact modest.
+11303fb964d543b1:byd,other_not_relevant,high,Slack security story unrelated to BYD.
+1eadab632b918a82:microsoft,operations_supply,low,"Title-only, ambiguous: Microsoft security compromise forcing a service shutdown is an operational incident."
+009d8c1544438b24:cloudflare,passing_mention,high,Third-party framework for Cloudflare Workers; Cloudflare not the subject.
+7126e04a0ff14004:snowflake,opinion_no_news,high,Explainer on PostgreSQL 19 with no Snowflake business event.
+8e79a0cfb7df4f4c:byd,other_not_relevant,high,Namecheap outage unrelated to BYD.
+9d245f2e4d140c68:micron,wrong_entity,high,Microsoft Mesa encoding story matched Micron by name fragment only.
+fe31b49bb537286f:micron,wrong_entity,high,Microsoft Copilot worm story matched Micron by name fragment only.
+3cd57dcdcb896879:byd,product_business,low,First look at an upcoming larger BYD model is a product roadmap item.
+0b45f59f051e7f02:amazon,other_not_relevant,high,India e-rickshaw market story does not involve Amazon.
+760902527d5f990a:amd,product_business,low,"AMD launching new budget Ryzen CPUs is a new chip release, consumer-framed."
+c77e145b0a214567:tsmc,passing_mention,low,"TSMC is one item in a list of price-hike speculation, labeled ""next""."
+8613209c1a880b9a:amd,other_not_relevant,high,Google Android age checks unrelated to AMD.
+73dfe2b9bf486272:byd,product_business,low,BYD testing an upcoming minivan ahead of debut is a product roadmap sighting.
+e9cd5d40408ec48c:micron,wrong_entity,high,Microsoft Rust guide matched Micron by name fragment only.
+8a96066a097b9968:arm,other_not_relevant,high,Pesticide research unrelated to Arm.
+1c2c0d2950492775:tsmc,operations_supply,high,TSMC pledging $100B to expand US production is fab capex.
+b9858b8fa3905fe7:microsoft,other_not_relevant,high,Blog analysis of a building-footprint dataset; no Microsoft business event.
+f381b157945aa258:microsoft,leadership_org,high,Microsoft offering voluntary exits to 60k staff is a workforce reduction.
+a7f2148ff00f9d90:microsoft,passing_mention,low,"Anthropic product setting change; Microsoft 365 is the integrated product, not the subject."
+d78d3f1038c5d429:amazon,other_not_relevant,high,Google attestation opinion piece unrelated to Amazon.
+1df691ef1d5cede5:tsmc,legal_regulatory,low,"Title-only, ambiguous: suspending shipments to Chinese customers most likely reflects export-control compliance."
+d2fbf1bbd1d6a7eb:tesla,passing_mention,low,Tata Electronics breach is the subject; Tesla is one of two named affected parties.
+c328fc7ad12d2f91:intel,consumer_content,high,Benchmark of Intel laptop chip for local inference is review content.
+bc6e3a5f9288f7f1:byd,other_not_relevant,high,Undersea cable proposal unrelated to BYD.
+e43a7475b9370d9e:amazon,other_not_relevant,high,Google AI training lawsuit does not involve Amazon.
+88b99dd41fbac466:micron,wrong_entity,high,"""Microscale"" probes research matches Micron by name fragment only."

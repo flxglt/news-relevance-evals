@@ -1,0 +1,121 @@
+pair_id,category,confidence,rationale
+3712f307db70d30a:intel,wrong_entity,high,'Intellect' is not Intel; wrong entity by name fragment.
+6480f5f35ea8adf1:amazon,other_not_relevant,low,"Local consumer complaint about used items bought on Amazon; no company-level business event, title-only, ambiguous."
+50859c75c7f8644a:micron,wrong_entity,low,Microsoft Access feature; Micron matched only via 'micro' fragment; wrong entity.
+fa39a3ff9e1196c5:cloudflare,product_business,high,Cloudflare sets new AI-crawler policy with deadline; company-specific product/policy change with business impact.
+7515110d3761d312:microsoft,product_business,high,Microsoft unveils new agent-focused OS project; new product roadmap development.
+86f8848310f2e643:nvidia,leadership_org,high,Huang discusses returning as Nvidia CEO; executive leadership change at company.
+053a05dcd6b7a6a7:byd,product_business,low,"BYD flagship EV launch reaches 4,000 sales in 19 days; launch volumes signal business impact."
+9aa357ecfe3fc2d1:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+c2801ba0c8477617:rivian,product_business,low,"Rivian spinout ALSO begins delivering delayed e-bikes; product shipping, though spinout is principal subject."
+d19c0455e93732e9:snowflake,legal_regulatory,low,Guilty plea in criminal case over Snowflake customer data theft; legal development directly tied to the company.
+0fdd3e14f861acf5:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+1775d37e49b52ae8:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+6509a1124b9d725e:arm,other_not_relevant,high,Company not named in title or description; fails subject test.
+2d2c4dc2bb834278:rivian,operations_supply,high,Rivian Q3 production and delivery numbers with R2 ramp; production numbers rule.
+84433c84e07ea968:amazon,consumer_content,high,Black Friday deals roundup; deals/discounts are consumer content.
+bfdb03f8015d9ed3:amd,product_business,low,"AMD Helios rack component shown at OCP; product roadmap detail, title-only, ambiguous."
+778066fca87ac979:nvidia,strategy_ma,low,Nvidia weighs cosigning loan for Nscale data center; potential financial commitment by the company.
+e7b1e613bafb1633:amd,product_business,low,"AMD Versal HBM product line page; product news, title-only, ambiguous."
+ea06acd8ce9737ae:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+4871d909c3b19dfa:byd,product_business,low,"BYD pickup prototype spotted testing; upcoming vehicle model signal, title-only spy shot."
+ee9a62fd8eb7a40d:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+d277940ad4e288ff:cloudflare,passing_mention,high,Third-party open-source project deployed on Cloudflare; company not the subject.
+e81c70abe55da578:amd,other_not_relevant,high,Company not named in title or description; fails subject test.
+f25b5989dfcf4ab4:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+85960e5448556cfc:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+ba17fbe9ce6288a0:amazon,product_business,low,Amazon's Twitch changes default AI-training policy for streamer content; company policy change with business impact.
+052aa5e8b4acc33f:nvidia,product_business,high,Nvidia enters CPU market with AI agent PCs; new product line with clear business impact.
+28fb7fd6bd998231:amazon,passing_mention,high,"Third-party tool for AWS cost checks; AWS is context, not subject."
+a2b73d144e48ee9e:microsoft,operations_supply,high,Microsoft adds 420 acres to data center expansion; data center capex rule.
+b3a632e520de378d:cloudflare,passing_mention,high,Third-party library running on Cloudflare Workers; company not the subject.
+668bd4e07cf5dfe3:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+cb033a01a7cb1291:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+8d7fa5224471b630:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+8277d1ce56f2d135:intel,wrong_entity,high,'Artificial Intelligence' is not Intel; wrong entity by name fragment.
+8c0868af543da8cf:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+e6acc52432bafff9:byd,product_business,high,BYD reveals interior of next-generation flagship Tang SUV; new vehicle model rule.
+04850acfbbf92b1d:byd,product_business,high,BYD previews new Qin Max EV ahead of launch; new vehicle model rule.
+a8a72a106aa972ee:intel,consumer_content,low,"Benchmark of a CPU kernel feature's performance; review-style content, title-only, ambiguous."
+2aa37a98962f4ba0:tsmc,strategy_ma,high,TSMC buys stake in Anthropic for $500M; investment by the company.
+0eaf71bbea874356:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+88b0e4d2d7699913:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+408f47dd203edee6:amd,wrong_entity,low,"'amd64' is an instruction-set name in a Go benchmark, not AMD company news."
+8cce78ce605891fc:amd,other_not_relevant,high,Company not named in title or description; fails subject test.
+ee26644d7a594ab0:oracle,opinion_no_news,low,Reddit speculation that Oracle 'might' charge for free tier; rumor without reported fact.
+5c8256ccc12e3a0d:tesla,legal_regulatory,low,Cybercab crashes on file with NHTSA analyzed; regulatory safety exposure for Tesla.
+77d15477ec165401:tesla,passing_mention,high,Alef's promotional stunt is the subject; Tesla only the foil.
+a6c50d4d76a6d903:micron,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+d05d4569f7f9222d:micron,wrong_entity,high,Microsoft story; Micron matched only via 'micro' fragment; wrong entity.
+441a1d3816c0de01:micron,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+d2a6470cec0f9d09:tsmc,other_not_relevant,high,Company not named in title or description; fails subject test.
+0385fae2ddacdeb6:microsoft,opinion_no_news,low,"Personal blog complaint about Defender uploads; no new company-level development, title-only."
+a6a8fb633a9500dc:micron,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+d1bceba2d794e264:microsoft,partnership_customer,high,Microsoft winding down Oracle cloud capacity deal; contract/customer loss rule.
+c692c6e6a52f889a:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+285d5348bb10bccb:amd,partnership_customer,high,AMD and Anthropic sign chips-and-investment deal; named supply agreement.
+c1d08d8b2cba4ac9:intel,product_business,high,Intel Diamond Rapids Xeon specifications disclosed; next-gen chip product rule.
+20d62013f2123b22:oracle,product_business,low,"Oracle cuts Always Free ARM limits; pricing change with business impact, title-only."
+a4b974dff0ef0ead:cloudflare,product_business,low,"Cloudflare product feature for routing traffic to private apps; title-only, ambiguous."
+176b7641548d91e0:rivian,strategy_ma,high,Rivian acquires startup Third Dimension; acquisition rule.
+1d5564055abd0b90:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+0024447fc25449e9:asml,legal_regulatory,high,ASML denies EUV sale to China amid US concern; export-control exposure naming the company.
+b225b649a1b9710a:amd,product_business,low,AMD Versal Premium Gen2 presented at Hot Chips; product roadmap detail.
+c4a59bbe1d8c01e4:amd,opinion_no_news,low,Interview with AMD executive about Venice; no new reported fact in metadata.
+1ee69a5447f343d5:amd,partnership_customer,low,AMD co-unveils quantum error correction platform with IBM and Oak Ridge; named partnership.
+3f226234f7d9e185:micron,wrong_entity,low,Microsoft Copilot feature; Micron matched only via 'micro' domain fragment; wrong entity.
+daa935866d7174ec:amd,other_not_relevant,high,"Essay title pun on 'Zen'; AMD not named, fails subject test."
+eceb07001bb23beb:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+abba8804e2bb6b3e:amazon,passing_mention,low,"AiFi is the subject; AWS only the platform, title-only, ambiguous."
+5b57ffdfb2943bda:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+c3745df1a4b49ca6:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+084672a31aec9df2:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+d19dd550efd252a2:micron,opinion_no_news,low,Q&A with Micron executive; interview without a reported new fact.
+1bcc696b0aa89fe1:amd,consumer_content,low,Kernel optimization how-to guide for AMD GPUs; how-to content rule.
+3ff3230f8c3e7b8c:amazon,product_business,low,"AWS changes signup to prevent surprise bills; pricing/billing product change, title-only."
+947552134076ad50:amazon,passing_mention,high,"Price comparison across AWS, Azure and Hetzner; comparison fails subject test."
+a2d7e96ffddace3d:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+16a78840dc08f1bc:amd,other_not_relevant,low,"Researcher blog on unfixed AMD RCE; no rubric event category fits, title-only, ambiguous."
+7d0e1ef21b5caf70:tesla,opinion_no_news,low,Waymo commentary implicitly rebuking Tesla's approach; opinion without Tesla development.
+ef4ce3447849e12f:rivian,consumer_content,high,Rivian software update adds Pet Cam; consumer product feature rule.
+d5fbb1c6cf6729d3:amd,consumer_content,high,Mini PC review on Phoronix; review content rule.
+6a383769ec0636c9:intel,partnership_customer,high,Apple to partner with Intel on US chip design and production; named partnership.
+8f7806f0ce293829:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+61c0d6797a202eac:tesla,legal_regulatory,low,Tesla retroactively altered FSD purchase contracts; legal exposure development.
+d0923a9bc1280676:nvidia,opinion_no_news,high,Speculative list of possible Nvidia CEO successors; speculation without new fact.
+76fc8e92fe846b20:cloudflare,other_not_relevant,low,"Cloudflare event marketing page; no company development, title-only."
+015e99c3a0b357f8:amd,other_not_relevant,high,Company not named in title or description; fails subject test.
+f24679f48485debf:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+fefaeb8dded98943:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+bdf6e38a98a6301a:byd,product_business,low,"BYD preparing new midsize SUV under sub-brand, spotted testing; upcoming vehicle model."
+7e7b33932a1ae159:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+d3491d6f12c50e39:nvidia,passing_mention,high,Groq funding is the subject; Nvidia mentioned only as hardware.
+8257f557b6f62577:snowflake,opinion_no_news,high,Explainer on Snowflake's cost; opinion/explainer without new fact.
+9a2275768e036eaa:micron,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+ae5203792a9d9086:amazon,other_not_relevant,high,Company not named in title or description; fails subject test.
+b873f8dd0aeae42b:intel,wrong_entity,high,Name matches only as a word fragment of a different thing; company not involved.
+4fa2fd1313d0cfef:arm,other_not_relevant,high,Company not named in title or description; fails subject test.
+8bb23661c5702597:nvidia,leadership_org,high,Nvidia CEO Jensen Huang resigns; executive change rule.
+4ed73dbd6a9f94a7:microsoft,operations_supply,low,"Possible Microsoft Clarity outage; outage rule, title-only, ambiguous."
+705ca8186e48cf2d:cloudflare,product_business,low,Cloudflare open-sources its AI agent workspace; product launch.
+e459d30385aa8f49:cloudflare,consumer_content,high,How-to guide for free blog hosting; how-to rule.
+89ef334c4e3bca01:byd,product_business,high,BYD cuts Denza Z9 GT price with new trim; pricing change with business impact.
+834123b660774d69:amazon,opinion_no_news,high,Essay contrasting Costco with Amazon; opinion without new Amazon development.
+6e2f54bce1c01978:micron,other_not_relevant,high,Company not named in title or description; fails subject test.
+5078c31eb868470e:rivian,legal_regulatory,high,Rivian sues US government for tariff refund; lawsuit rule.
+3a189bb72b229eef:microsoft,operations_supply,low,"Microsoft packages compromised with credential stealer again; security incident akin to outage, closest operations rule."
+f204311fb07abc9a:microsoft,passing_mention,high,Microsoft one of several bounty payers listed; list fails subject test.
+353dd9ae44065218:microsoft,financial_results,high,Microsoft discloses $10B revenue from OpenAI; revenue disclosure rule.
+297a8b5b279e5916:intel,operations_supply,high,Intel invests €5B in European manufacturing; fab capex rule.
+15faff6eae70c6ad:rivian,operations_supply,low,Rivian rises to #2 US EV brand by sales; sales volume data.
+7ebc3aca15b55f8a:amd,consumer_content,high,Community wiki for AMD Strix Halo hardware; how-to content rule.
+acef9f7240e088d5:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+7648720b0216823a:nvidia,strategy_ma,high,Nvidia exits China chip sales; major strategic shift rule.
+4235e57f59e7a347:amd,consumer_content,low,Linux driver HDMI 2.1 support; consumer-facing product feature.
+b898bf00014d48c5:cloudflare,product_business,high,Cloudflare's own roundup of Birthday Week launches; product launches rule.
+95606a56512b2041:byd,other_not_relevant,high,Company not named in title or description; fails subject test.
+7b0db41b4332c86e:cloudflare,stale_rehash,low,"One-year retrospective blog about interns; retrospective rule, title-only."
+33a0483307191e73:intel,wrong_entity,high,'Chinese intelligence' is not Intel; story is about Nvidia.
+4f49f4f34f9b4293:intel,other_not_relevant,high,Company not named in title or description; fails subject test.
+fa654f5efda442d6:oracle,partnership_customer,high,Cerebras and Oracle partner to bring inference to OCI; named partnership.
+1ddf2cd8cb9cf8c7:cloudflare,operations_supply,low,"Cloudflare incident status page; outage rule, title-only, ambiguous."
