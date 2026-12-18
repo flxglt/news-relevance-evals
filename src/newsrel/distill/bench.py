@@ -102,8 +102,7 @@ def _headline_seed(root: Path, alias: str, available: Sequence[int]) -> int:
 
 def _torch_memory() -> tuple[Callable[[], dict[str, float]], Callable[[], None]]:
     def mem() -> dict[str, float]:
-        import torch
-
+        torch: Any = importlib.import_module("torch")  # optional `distill` group; not in CI
         out: dict[str, float] = {}
         if torch.backends.mps.is_available():
             out["mps_driver_allocated"] = torch.mps.driver_allocated_memory() / 2**20
@@ -115,14 +114,12 @@ def _torch_memory() -> tuple[Callable[[], dict[str, float]], Callable[[], None]]
 
 def _mlx_memory() -> tuple[Callable[[], dict[str, float]], Callable[[], None]]:
     def peak() -> float:
-        import mlx.core as mx
-
+        mx: Any = importlib.import_module("mlx.core")  # optional `distill` group; not in CI
         fn = getattr(mx, "get_peak_memory", None) or mx.metal.get_peak_memory
         return float(fn())
 
     def reset() -> None:
-        import mlx.core as mx
-
+        mx: Any = importlib.import_module("mlx.core")
         fn = getattr(mx, "reset_peak_memory", None) or mx.metal.reset_peak_memory
         fn()
 
